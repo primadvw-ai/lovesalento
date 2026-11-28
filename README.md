@@ -1,6 +1,6 @@
-# Lovelignano
+# Lovesalento
 
-Portale indipendente di Lignano Sabbiadoro (lovelignano.eu), del network Lovegarda.
+Portale indipendente del Salento (lovesalento.eu), del network Lovegarda.
 
 - Astro 5, sito statico pubblicato su Cloudflare Pages (build: `npm run build`, cartella `dist`).
 - `scripts/aggregate.mjs` raccoglie eventi, notizie e meteo dalle fonti in `src/data/sources.json`.

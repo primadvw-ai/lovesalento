@@ -1,0 +1,31 @@
+{
+ "updated": "2026-11-28T10:00:00.000Z",
+ "points": [
+  {
+   "id": "lecce",
+   "name": "Lecce",
+   "lat": 40.3529,
+   "lon": 18.1743,
+   "temp": 15,
+   "code": 1,
+   "wind": 12,
+   "gust": 20,
+   "dir": 0,
+   "dirName": "N",
+   "time": "2026-11-28T10:00"
+  },
+  {
+   "id": "otranto",
+   "name": "Otranto",
+   "lat": 40.1437,
+   "lon": 18.4914,
+   "temp": 15,
+   "code": 1,
+   "wind": 12,
+   "gust": 20,
+   "dir": 0,
+   "dirName": "N",
+   "time": "2026-11-28T10:00"
+  }
+ ]
+}

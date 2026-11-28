@@ -1,0 +1,25 @@
+{
+ "_note": "Elenco curato a mano da fonti ufficiali. Mercati settimanali e mercatini di Natale del Salento da completare e verificare con i Comuni (date 2026 della Fiera dei Pupi non ancora pubblicate al 28/11/2026).",
+ "updated": "2026-11-28",
+ "page": {
+  "brand": "Lovesalento",
+  "email": "info@lovesalento.eu",
+  "title": {
+   "it": "Mercati nel Salento.",
+   "fr": "Marchés dans le Salento.",
+   "en": "Markets in Salento."
+  },
+  "intro": {
+   "it": "I mercati del Salento giorno per giorno e i mercatini di Natale di Lecce.",
+   "fr": "Les marchés du Salento jour par jour et les marchés de Noël de Lecce.",
+   "en": "Salento's markets day by day and the Christmas markets in Lecce."
+  },
+  "weeklyLater": {
+   "it": "Giorni, luoghi e orari dei mercati settimanali di Lecce, Otranto, Gallipoli e Leuca arrivano qui a breve, verificati con i Comuni.",
+   "fr": "Les jours, lieux et horaires des marchés hebdomadaires de Lecce, Otrante, Gallipoli et Leuca arrivent ici très bientôt, vérifiés auprès des communes.",
+   "en": "Days, places and times of the weekly markets in Lecce, Otranto, Gallipoli and Leuca are coming here soon, checked with the town councils."
+  }
+ },
+ "christmas": [],
+ "markets": []
+}

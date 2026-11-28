@@ -1,0 +1,98 @@
+{
+ "_note": "Spazio In evidenza in collaborazione con GetYourGuide (affiliazione). Prezzi non indicati: si vedono su GetYourGuide.",
+ "partnerId": "WYIJT6O",
+ "pricesChecked": null,
+ "themes": [
+  {
+   "q": "Salento",
+   "img": "/img/hero-2.jpg",
+   "cat": "spiagge",
+   "place": "Salento",
+   "t": {
+    "it": "Salento, tour e attività",
+    "fr": "Salento, visites et activités",
+    "en": "Salento, tours and activities"
+   },
+   "s": {
+    "it": "Barche, grotte ed escursioni",
+    "fr": "Bateaux, grottes et excursions",
+    "en": "Boats, caves and excursions"
+   },
+   "dur": {
+    "it": "1-8 ore",
+    "fr": "1-8 heures",
+    "en": "1-8 hours"
+   }
+  },
+  {
+   "q": "Lecce",
+   "img": "/img/loc-lecce.jpg",
+   "cat": "cultura",
+   "place": "Lecce",
+   "t": {
+    "it": "Lecce barocca",
+    "fr": "Lecce baroque",
+    "en": "Baroque Lecce"
+   },
+   "s": {
+    "it": "Visite guidate e degustazioni",
+    "fr": "Visites guidées et dégustations",
+    "en": "Guided tours and tastings"
+   },
+   "dur": {
+    "it": "2-4 ore",
+    "fr": "2-4 heures",
+    "en": "2-4 hours"
+   }
+  },
+  {
+   "q": "Alberobello",
+   "img": "/img/gyg-alberobello.jpg",
+   "cat": "cultura",
+   "place": "Alberobello",
+   "t": {
+    "it": "Alberobello e la Valle d'Itria",
+    "fr": "Alberobello et la vallée d'Itria",
+    "en": "Alberobello and the Itria Valley"
+   },
+   "s": {
+    "it": "I trulli e i borghi bianchi",
+    "fr": "Les trulli et les villages blancs",
+    "en": "Trulli and white towns"
+   },
+   "dur": {
+    "it": "1 giorno",
+    "fr": "1 jour",
+    "en": "1 day"
+   }
+  },
+  {
+   "q": "Matera",
+   "img": "/img/gyg-matera.jpg",
+   "cat": "cultura",
+   "place": "Matera",
+   "t": {
+    "it": "Matera e i Sassi",
+    "fr": "Matera et les Sassi",
+    "en": "Matera and the Sassi"
+   },
+   "s": {
+    "it": "Gite in giornata e visite guidate",
+    "fr": "Excursions à la journée et visites guidées",
+    "en": "Day trips and guided tours"
+   },
+   "dur": {
+    "it": "1 giorno",
+    "fr": "1 jour",
+    "en": "1 day"
+   }
+  }
+ ],
+ "places": {
+  "lecce": "Lecce",
+  "otranto": "Otranto",
+  "gallipoli": "Gallipoli",
+  "castro": "Castro",
+  "santa-maria-di-leuca": "Santa Maria di Leuca"
+ }
+}

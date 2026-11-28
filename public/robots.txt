@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lovesalento.eu/sitemap-index.xml

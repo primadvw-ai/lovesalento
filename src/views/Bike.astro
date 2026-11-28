@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { t, url, SEO, type Lang } from '../lib/i18n';
+import { routes, CATS, CAT, DIFF, oneWay, routePath, fmtKm } from '../lib/bike';
+import { crumbs } from '../lib/seo';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const T = t(lang);
+const L = (o: Record<Lang, string>) => o[lang];
+const jsonld = crumbs([{ name: 'Lovesalento', url: url(lang) }, { name: T.nav.bike, url: alternates[lang] }]);
+const intro = L({
+  it: `${routes.length} percorsi nel Salento: da Lecce al mare di San Cataldo, lo Ionio di Gallipoli, i laghi Alimini e le due litoranee da Otranto a Castro e da Castro a Leuca. Per ognuno trovi distanza, dislivello e difficoltà, il tracciato, il profilo e la traccia GPX.`,
+  fr: `${routes.length} itinéraires dans le Salento : de Lecce à la mer de San Cataldo, la mer Ionienne de Gallipoli, les lacs Alimini et les deux routes côtières d’Otrante à Castro et de Castro à Leuca. Pour chacun : distance, dénivelé, difficulté, tracé, profil et trace GPX.`,
+  en: `${routes.length} routes in Salento: from Lecce to the sea at San Cataldo, Gallipoli’s Ionian coast, the Alimini lakes and the two coast roads from Otranto to Castro and from Castro to Leuca. Each comes with distance, climbing, difficulty, route outline, elevation profile and GPX track.`,
+});
+const kmLabel = (r: any) => `${fmtKm(r.km, lang)} km${oneWay(r) ? ' ' + L({ it: 'solo andata', fr: 'aller simple', en: 'one way' }) : ''}`;
+---
+<Base lang={lang} title={SEO.bike[lang].t} description={SEO.bike[lang].d} image="/img/hero-2.jpg" alternates={alternates} current="bike" jsonld={jsonld}>
+  <PageHead eyebrow={L({ it: 'Percorsi in bici', fr: 'Itinéraires à vélo', en: 'Bike routes' })} title={L({ it: 'Il Salento in bici, tra due mari.', fr: 'Le Salento à vélo, entre deux mers.', en: 'Salento by bike, between two seas.' })} intro={intro} crumbs={[['Lovesalento', url(lang)], [T.nav.bike, '']]}>
+    <nav class="bk-chips" aria-label={T.nav.bike}>
+      {CATS.map((c) => <a class="chip" href={`#${c}`}>{CAT[c].label[lang]} <small>{routes.filter((r) => r.cat === c).length}</small></a>)}
+    </nav>
+  </PageHead>
+  <div class="wrap bk-page">
+    {CATS.map((c) => (
+      <section class="bk-cat" id={c}>
+        <div class="bk-cat-head">
+          <div>
+            <div class="eyebrow">{CAT[c].label[lang]}</div>
+            <h2>{CAT[c].claim[lang]}</h2>
+            <p>{CAT[c].intro[lang]}</p>
+          </div>
+        </div>
+        <div class="bk-grid">
+          {routes.filter((r) => r.cat === c).map((r) => { const p = routePath(r.poly, 320, 200, 18); return (
+            <a class="bk-card" href={url(lang, 'bike', r.slug)}>
+              <div class="bk-map">
+                <svg viewBox="0 0 320 200" aria-hidden="true"><path d={p.d} />{p.start && <circle cx={p.start[0]} cy={p.start[1]} r="5" />}</svg>
+                <span class="bk-n">{String(r.n).padStart(2, '0')}</span>
+              </div>
+              <div class="bk-body">
+                <span class={`bk-diff d-${r.diff}`}>{DIFF[r.diff][lang]}</span>
+                <h3>{r.name}</h3>
+                <div class="bk-stats"><span>{kmLabel(r)}</span><span>↗ {r.gain} m</span></div>
+                <p>{r.start.split(',')[0]}{r.family ? L({ it: ' · per famiglie', fr: ' · en famille', en: ' · family-friendly' }) : ''}</p>
+              </div>
+            </a>
+          ); })}
+        </div>
+      </section>
+    ))}
+    <aside class="bk-info">
+      <div>
+        <h2>{L({ it: 'Pedalare in sicurezza', fr: 'Rouler en sécurité', en: 'Ride safely' })}</h2>
+        <ul>
+          <li>{L({ it: 'Casco sempre, e bici controllata prima di partire: freni, luci e gomme.', fr: 'Toujours le casque, et un vélo vérifié avant de partir : freins, éclairage et pneus.', en: 'Always wear a helmet and check your bike before setting off: brakes, lights and tyres.' })}</li>
+          <li>{L({ it: 'Luci accese e catarifrangenti, soprattutto al tramonto e sulle strade di collina.', fr: 'Éclairage allumé et catadioptres, surtout au coucher du soleil et sur les routes de colline.', en: 'Lights on and reflectors, especially at sunset and on hill roads.' })}</li>
+          <li>{L({ it: 'Segnala ogni manovra, mantieni la distanza e niente telefono durante la marcia.', fr: 'Signalez chaque manœuvre, gardez vos distances et pas de téléphone en roulant.', en: 'Signal every move, keep your distance and no phone while riding.' })}</li>
+          <li>{L({ it: 'Porta con te acqua, un kit di riparazione e i documenti.', fr: 'Emportez de l’eau, un kit de réparation et vos papiers.', en: 'Carry water, a repair kit and your ID.' })}</li>
+        </ul>
+      </div>
+      <div>
+        <h2>{L({ it: 'Bici, caldo e vento', fr: 'Vélo, chaleur et vent', en: 'Bikes, heat and wind' })}</h2>
+        <p>{L({ it: 'In estate pedala al mattino presto o verso sera, con molta acqua: lungo la costa l’ombra è poca. Il vento cambia tutto: con la tramontana la costa adriatica è più faticosa. Nelle località di mare trovi noleggi di bici ed e-bike.', fr: 'En été, roulez tôt le matin ou en fin de journée, avec beaucoup d’eau : l’ombre est rare sur la côte. Le vent change tout : avec la tramontane, la côte adriatique est plus difficile. Les stations balnéaires ont des loueurs de vélos et de vélos électriques.', en: 'In summer ride early in the morning or towards evening, with plenty of water: there is little shade on the coast. The wind changes everything: in a tramontana the Adriatic coast is harder going. Seaside towns have bike and e-bike rentals.' })}</p>
+        <p><a class="lnk" href={url(lang, 'notizie', 'come-arrivare-in-salento')}>{L({ it: 'Treni e come arrivare', fr: 'Trains et accès', en: 'Trains and getting there' })} →</a><br /><a class="lnk" href={url(lang, 'esperienze')}>{L({ it: 'Cosa fare nel Salento', fr: 'Que faire dans le Salento', en: 'Things to do in Salento' })} →</a></p>
+      </div>
+    </aside>
+    <p class="verify">{L({ it: 'Tracciati calcolati su dati © OpenStreetMap contributors (ODbL). ', fr: 'Itinéraires calculés à partir des données © OpenStreetMap contributors (ODbL). ', en: 'Routes calculated from © OpenStreetMap contributors data (ODbL). ' })}{L({ it: 'Le condizioni di strade, ciclabili e sentieri cambiano con meteo e stagioni: prima di partire verifica il percorso e le tue capacità.', fr: 'L’état des routes, pistes cyclables et sentiers change selon la météo et les saisons : avant de partir, vérifiez l’itinéraire et vos capacités.', en: 'Road, cycle path and trail conditions change with weather and seasons: check the route and your own ability before setting off.' })}</p>
+  </div>
+  <Newsletter lang={lang} />
+</Base>

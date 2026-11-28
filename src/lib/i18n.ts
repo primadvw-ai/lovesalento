@@ -412,6 +412,11 @@ export const SEO: Record<string, Record<Lang, { t: string; d: string }>> = {
     fr: { t: 'Salento : que voir', d: 'Lecce, Otrante, Gallipoli, Castro et Santa Maria di Leuca : que voir dans le Salento, avec les événements à venir.' },
     en: { t: 'Salento: what to see', d: 'Lecce, Otranto, Gallipoli, Castro and Santa Maria di Leuca: what to see in Salento, with upcoming events.' },
   },
+  bike: {
+    it: { t: 'Il Salento in bici: percorsi, GPX e QR', d: 'Lecce–San Cataldo, Gallipoli, i laghi Alimini e le litoranee Otranto–Castro e Castro–Leuca: percorsi con tracciato, profilo e traccia GPX.' },
+    fr: { t: 'Le Salento à vélo : itinéraires, GPX et QR', d: 'Lecce–San Cataldo, Gallipoli, les lacs Alimini et les routes côtières Otrante–Castro et Castro–Leuca : itinéraires avec tracé, profil et trace GPX.' },
+    en: { t: 'Salento by bike: routes, GPX and QR', d: 'Lecce–San Cataldo, Gallipoli, the Alimini lakes and the Otranto–Castro and Castro–Leuca coast roads: routes with outline, profile and GPX track.' },
+  },
   partner: {
     it: { t: 'Diventa partner di Lovesalento', d: 'Hotel, masserie, ristoranti, lidi e operatori del Salento: una scheda in italiano, francese e inglese con link diretto alla vostra prenotazione, senza commissioni.' },
     fr: { t: 'Devenir partenaire de Lovesalento', d: 'Hôtels, masserias, restaurants, plages et prestataires du Salento : une fiche en italien, français et anglais avec lien direct vers votre réservation, sans commission.' },

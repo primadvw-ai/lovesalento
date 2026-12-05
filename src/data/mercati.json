@@ -1,6 +1,6 @@
 {
- "_note": "Elenco curato a mano da fonti ufficiali. Mercati settimanali e mercatini di Natale del Salento da completare e verificare con i Comuni (date 2026 della Fiera dei Pupi non ancora pubblicate al 28/11/2026).",
- "updated": "2026-11-28",
+ "_note": "Elenco curato a mano da fonti ufficiali. Mercati settimanali e mercatini di Natale del Salento da completare e verificare con i Comuni (date 2026 della Fiera dei Pupi non ancora pubblicate al 28/11/2026). Mercati settimanali da fonti pubbliche (Pro Loco Gallipoli, guide del Salento aggiornate 2026): luoghi da verificare con i Comuni, alcuni mercati sono stati spostati di recente.",
+ "updated": "2026-12-05",
  "page": {
   "brand": "Lovesalento",
   "email": "info@lovesalento.eu",
@@ -21,5 +21,216 @@
   }
  },
  "christmas": [],
- "markets": []
+ "markets": [
+  {
+   "day": 1,
+   "town": "Lecce",
+   "where": "",
+   "sponda": "lecce",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 5,
+   "town": "Lecce",
+   "where": "",
+   "sponda": "lecce",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 4,
+   "town": "Galatina",
+   "where": "Via Vittorio Emanuele",
+   "sponda": "lecce",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 2,
+   "town": "Copertino",
+   "where": "Zona Gelsi",
+   "sponda": "lecce",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 3,
+   "town": "Otranto",
+   "where": "Via Madonna del Passo",
+   "sponda": "adriatico",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "7.30-12.30"
+  },
+  {
+   "day": 3,
+   "town": "Melendugno",
+   "where": "Via Campo Sportivo",
+   "sponda": "adriatico",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 6,
+   "town": "Maglie",
+   "where": "Area mercatale di via Portaluri",
+   "sponda": "adriatico",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 4,
+   "town": "Santa Cesarea Terme",
+   "where": "",
+   "sponda": "adriatico",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 4,
+   "town": "Castro",
+   "where": "Piazza Salvatore Allende",
+   "sponda": "adriatico",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 3,
+   "town": "Gallipoli",
+   "where": "Via Vittorio Alfieri",
+   "sponda": "ionio",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 5,
+   "town": "Nardò",
+   "where": "",
+   "sponda": "ionio",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 4,
+   "town": "Porto Cesareo",
+   "where": "Lungomare Ponente",
+   "sponda": "ionio",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 6,
+   "town": "Ugento",
+   "where": "Piazza Italia",
+   "sponda": "ionio",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 1,
+   "town": "Torre San Giovanni",
+   "where": "",
+   "sponda": "ionio",
+   "type": "settimanale",
+   "weeks": null,
+   "season": "giu-set",
+   "hours": "7-13"
+  },
+  {
+   "day": 2,
+   "town": "Tricase",
+   "where": "",
+   "sponda": "capo",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 4,
+   "town": "Castrignano del Capo",
+   "where": "",
+   "sponda": "capo",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 0,
+   "town": "Santa Maria di Leuca",
+   "where": "Lungomare",
+   "sponda": "capo",
+   "type": "settimanale",
+   "weeks": null,
+   "season": "giu-set",
+   "hours": null
+  },
+  {
+   "day": 2,
+   "town": "Morciano di Leuca",
+   "where": "Villetta comunale, via Fratelli Bandiera",
+   "sponda": "capo",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 5,
+   "town": "Specchia",
+   "where": "Via XXV Aprile",
+   "sponda": "capo",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": null
+  },
+  {
+   "day": 1,
+   "town": "Torre Vado",
+   "where": "Lungomare",
+   "sponda": "capo",
+   "type": "serale",
+   "weeks": null,
+   "season": "giu-set",
+   "hours": "18-24"
+  },
+  {
+   "day": 5,
+   "town": "Torre Vado",
+   "where": "Lungomare",
+   "sponda": "capo",
+   "type": "serale",
+   "weeks": null,
+   "season": "giu-set",
+   "hours": "18-24"
+  }
+ ]
 }

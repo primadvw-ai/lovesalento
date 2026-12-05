@@ -114,7 +114,7 @@ const anchors = [xmas.length && ['natale', L({ it: 'Mercatini di Natale', fr: 'M
               {list.map((m: any) => { const p = placeFor(m.town); return (
                 <div class="mk-row" data-sp={m.sponda} data-day={String(d)} data-season={seasonAttr(m.season)} data-weeks={m.weeks && m.weeks !== 'alterne' ? m.weeks : undefined}>
                   <b>{p ? <a href={url(lang, 'localita', p.slug)}>{m.town}</a> : m.town}</b>
-                  <span>{m.where} · {(SPONDE as any)[m.sponda][lang]}</span>
+                  <span>{m.where ? m.where + ' · ' : ''}{(SPONDE as any)[m.sponda][lang]}</span>
                   {typeLabel(m) && <em>{typeLabel(m)}</em>}
                 </div>
               ); })}

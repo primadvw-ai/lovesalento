@@ -57,7 +57,7 @@ export const WEEKDAYS = {
 export const LOCALE: Record<Lang, string> = { it: 'it-IT', fr: 'fr-FR', en: 'en-GB' };
 
 const it = {
-  claim: 'Il portale indipendente del Salento',
+  claim: 'Il portale del Salento',
   nav: { esperienze: 'Esperienze', notizie: 'Notizie', eventi: 'Eventi', mercati: 'Mercati', localita: 'Località', bike: 'In bici', golf: 'Golf', wedding: 'Wedding', nightlife: 'By night', partner: 'Diventa partner' },
   book: "Prenota un'esperienza",
   search: 'Cerca',
@@ -110,7 +110,7 @@ const it = {
     invalid: 'Inserisci un indirizzo email valido, ad esempio nome@esempio.it.',
   },
   footer: {
-    about: 'Il portale indipendente di del Salento: esperienze, eventi, notizie e luoghi tra il mare e i borghi.',
+    about: 'Il portale di del Salento: esperienze, eventi, notizie e luoghi tra il mare e i borghi.',
     colLake: 'Salento', colInfo: 'Lovesalento', about2: 'Chi siamo', advertise: 'Pubblicità', contact: 'Contatti', privacy: 'Privacy e cookie', credits: 'Crediti fotografici',
     sponsored: 'I contenuti sponsorizzati sono sempre segnalati',
   },
@@ -140,7 +140,7 @@ const it = {
   about: {
     title: 'Chi siamo',
     body: [
-      'Lovesalento è un portale indipendente dedicato al Salento: Lecce, Otranto, Gallipoli, Castro, Santa Maria di Leuca e i paesi dell’entroterra. Fa parte del network di Lovegarda, il portale del Lago di Garda.',
+      'Lovesalento è un portale dedicato al Salento: Lecce, Otranto, Gallipoli, Castro, Santa Maria di Leuca e i paesi dell’entroterra. Fa parte del network di Lovegarda, il portale del Lago di Garda.',
       'Raccogliamo ogni giorno eventi, sagre e mercati dai siti ufficiali dei comuni e degli enti turistici, segnaliamo attività della zona e scriviamo guide in italiano, francese e inglese per chi il Salento lo vuole vivere davvero.',
       'Non siamo un ente pubblico né un consorzio turistico: i contenuti sponsorizzati sono sempre segnalati come tali.',
     ],
@@ -167,7 +167,7 @@ const it = {
 type Dict = typeof it;
 
 const fr: Dict = {
-  claim: 'Le portail indépendant du Salento',
+  claim: 'Le portail du Salento',
   nav: { esperienze: 'Expériences', notizie: 'Actualités', eventi: 'Événements', mercati: 'Marchés', localita: 'Lieux', bike: 'À vélo', golf: 'Golf', wedding: 'Mariage', nightlife: 'By night', partner: 'Devenir partenaire' },
   book: 'Réserver une expérience',
   search: 'Rechercher',
@@ -215,7 +215,7 @@ const fr: Dict = {
     invalid: 'Saisissez une adresse e-mail valide, par exemple nom@exemple.fr.',
   },
   footer: {
-    about: 'Le portail indépendant du Salento : expériences, événements, actualités et lieux entre mer et villages.',
+    about: 'Le portail du Salento : expériences, événements, actualités et lieux entre mer et villages.',
     colLake: 'Salento', colInfo: 'Lovesalento', about2: 'À propos', advertise: 'Publicité', contact: 'Contact', privacy: 'Confidentialité et cookies', credits: 'Crédits photo',
     sponsored: 'Les contenus sponsorisés sont toujours signalés',
   },
@@ -245,7 +245,7 @@ const fr: Dict = {
   about: {
     title: 'À propos',
     body: [
-      'Lovesalento est un portail indépendant consacré au Salento : Lecce, Otrante, Gallipoli, Castro, Santa Maria di Leuca et les villages de l’intérieur. Il fait partie du réseau Lovegarda, le portail du lac de Garde.',
+      'Lovesalento est un portail consacré au Salento : Lecce, Otrante, Gallipoli, Castro, Santa Maria di Leuca et les villages de l’intérieur. Il fait partie du réseau Lovegarda, le portail du lac de Garde.',
       'Chaque jour, nous rassemblons fêtes, marchés et événements depuis les sites officiels des communes et des offices de tourisme, présentons les professionnels du secteur et écrivons des guides en italien, français et anglais pour ceux qui veulent vraiment vivre le Salento.',
       'Nous ne sommes ni un organisme public ni un office de tourisme : les contenus sponsorisés sont toujours signalés comme tels.',
     ],
@@ -270,7 +270,7 @@ const fr: Dict = {
 };
 
 const en: Dict = {
-  claim: 'The independent guide to Salento',
+  claim: 'The guide to Salento',
   nav: { esperienze: 'Experiences', notizie: 'News', eventi: 'Events', mercati: 'Markets', localita: 'Places', bike: 'By bike', golf: 'Golf', wedding: 'Wedding', nightlife: 'By night', partner: 'Become a partner' },
   book: 'Book an experience',
   search: 'Search',
@@ -318,7 +318,7 @@ const en: Dict = {
     invalid: 'Enter a valid email address, for example name@example.com.',
   },
   footer: {
-    about: 'The independent guide to Salento: experiences, events, news and places between the sea and the hill villages.',
+    about: 'The guide to Salento: experiences, events, news and places between the sea and the hill villages.',
     colLake: 'Salento', colInfo: 'Lovesalento', about2: 'About', advertise: 'Advertising', contact: 'Contact', privacy: 'Privacy and cookies', credits: 'Photo credits',
     sponsored: 'Sponsored content is always labelled',
   },
@@ -348,7 +348,7 @@ const en: Dict = {
   about: {
     title: 'About',
     body: [
-      'Lovesalento is an independent guide to Salento: Lecce, Otranto, Gallipoli, Castro, Santa Maria di Leuca and the inland villages. It is part of the Lovegarda network, the Lake Garda portal.',
+      'Lovesalento is a guide to Salento: Lecce, Otranto, Gallipoli, Castro, Santa Maria di Leuca and the inland villages. It is part of the Lovegarda network, the Lake Garda portal.',
       'Every day we collect festivals, markets and events from the official municipal and tourist board websites, feature local businesses and write guides in Italian, French and English for people who want to truly live Salento.',
       'We are neither a public body nor a tourist board: sponsored content is always labelled as such.',
     ],

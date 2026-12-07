@@ -101,7 +101,7 @@ const VERSION = { type: 'object', properties: { title: { type: 'string' }, summa
 const ARTICLE_SCHEMA = { type: 'object', properties: { it: VERSION, fr: VERSION, en: VERSION, category: { type: 'string', enum: ['eventi', 'notizie', 'cultura', 'enogastronomia', 'natura'] }, town: { type: ['string', 'null'] } }, required: ['it', 'fr', 'en', 'category'] };
 const CHOICE_SCHEMA = { type: 'object', properties: { scelte: { type: 'array', items: { type: 'integer' } } }, required: ['scelte'] };
 
-const EDITOR = `Sei la redazione di Lovesalento (lovesalento.eu), portale indipendente sul Salento (Lecce, Otranto, Gallipoli, Castro, Santa Maria di Leuca e i paesi dell'entroterra), per chi lo visita e per chi ci vive, in italiano, francese e inglese.`;
+const EDITOR = `Sei la redazione di Lovesalento (lovesalento.eu), portale sul Salento (Lecce, Otranto, Gallipoli, Castro, Santa Maria di Leuca e i paesi dell'entroterra), per chi lo visita e per chi ci vive, in italiano, francese e inglese.`;
 
 async function choose(cands, n) {
   const list = cands.map((c, i) => `${i}. [${c.sourceName}${c.town ? ', ' + c.town : ''}] ${c.title}\n   ${(c.excerpt || '').slice(0, 280)}`).join('\n');

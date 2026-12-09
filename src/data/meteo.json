@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-09T01:50:09.825Z",
+ "updated": "2026-12-09T23:25:53.693Z",
  "points": [
   {
    "id": "lecce",
    "name": "Lecce",
    "lat": 40.3529,
    "lon": 18.1743,
-   "temp": 4.3,
+   "temp": 7.4,
    "code": 3,
-   "wind": 5.4,
-   "gust": 11.2,
-   "dir": 274,
-   "dirName": "O",
-   "time": "2026-12-09T02:45"
+   "wind": 6.9,
+   "gust": 15.1,
+   "dir": 174,
+   "dirName": "S",
+   "time": "2026-12-10T00:15"
   },
   {
    "id": "otranto",
    "name": "Otranto",
    "lat": 40.1437,
    "lon": 18.4914,
-   "temp": 5.8,
-   "code": 2,
-   "wind": 10.2,
-   "gust": 20.5,
-   "dir": 280,
-   "dirName": "O",
-   "time": "2026-12-09T02:45"
+   "temp": 8.1,
+   "code": 3,
+   "wind": 7.5,
+   "gust": 20.9,
+   "dir": 197,
+   "dirName": "S",
+   "time": "2026-12-10T00:15"
   }
  ]
 }

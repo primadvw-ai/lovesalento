@@ -11,9 +11,9 @@ const T = t(lang);
 const L = (o: Record<Lang, string>) => o[lang];
 const jsonld = crumbs([{ name: 'Lovesalento', url: url(lang) }, { name: T.nav.bike, url: alternates[lang] }]);
 const intro = L({
-  it: `${routes.length} percorsi nel Salento: da Lecce al mare di San Cataldo, lo Ionio di Gallipoli, i laghi Alimini e le due litoranee da Otranto a Castro e da Castro a Leuca. Per ognuno trovi distanza, dislivello e difficoltà, il tracciato, il profilo e la traccia GPX.`,
-  fr: `${routes.length} itinéraires dans le Salento : de Lecce à la mer de San Cataldo, la mer Ionienne de Gallipoli, les lacs Alimini et les deux routes côtières d’Otrante à Castro et de Castro à Leuca. Pour chacun : distance, dénivelé, difficulté, tracé, profil et trace GPX.`,
-  en: `${routes.length} routes in Salento: from Lecce to the sea at San Cataldo, Gallipoli’s Ionian coast, the Alimini lakes and the two coast roads from Otranto to Castro and from Castro to Leuca. Each comes with distance, climbing, difficulty, route outline, elevation profile and GPX track.`,
+  it: `${routes.length} percorsi nel Salento, tra Adriatico, Ionio ed entroterra: il mare di Lecce, le litoranee da Otranto a Leuca, il finis terrae del Capo, Porto Selvaggio e Porto Cesareo, Otranto e la Grecìa Salentina. Per ognuno trovi distanza, dislivello e difficoltà, il tracciato, il profilo e la traccia GPX.`,
+  fr: `${routes.length} itinéraires dans le Salento, entre Adriatique, mer Ionienne et arrière-pays : la mer de Lecce, les routes côtières d’Otrante à Leuca, le finis terrae du Capo, Porto Selvaggio et Porto Cesareo, Otrante et la Grecìa Salentina. Pour chacun : distance, dénivelé, difficulté, tracé, profil et trace GPX.`,
+  en: `${routes.length} routes in Salento, between the Adriatic, the Ionian and the inland: Lecce’s seaside, the coast roads from Otranto to Leuca, the finis terrae of the Cape, Porto Selvaggio and Porto Cesareo, Otranto and the Grecìa Salentina. Each comes with distance, climbing, difficulty, route outline, elevation profile and GPX track.`,
 });
 const kmLabel = (r: any) => `${fmtKm(r.km, lang)} km${oneWay(r) ? ' ' + L({ it: 'solo andata', fr: 'aller simple', en: 'one way' }) : ''}`;
 ---

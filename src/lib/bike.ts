@@ -1,7 +1,7 @@
 import type { Lang } from './i18n';
 import bikeData from '../data/bike.json';
 
-export type BikeCat = 'mare' | 'litoranea';
+export type BikeCat = 'mare' | 'litoranea' | 'ionio' | 'entroterra';
 export type Diff = 'easy' | 'mid' | 'hard';
 export interface BikeRoute {
   cat: BikeCat; n: number; name: string; slug: string; diff: Diff; km: number; gain: number;
@@ -12,11 +12,13 @@ export interface BikeRoute {
   poly: [number, number][] | null; prof: [number, number][] | null;
 }
 export const routes = bikeData as unknown as BikeRoute[];
-export const CATS: BikeCat[] = ['mare', 'litoranea'];
+export const CATS: BikeCat[] = ['mare', 'litoranea', 'ionio', 'entroterra'];
 
 export const CAT: Record<BikeCat, { label: Record<Lang, string>; claim: Record<Lang, string>; intro: Record<Lang, string>; map: string }> = {
   mare: { label: { it: 'Mare e lagune', fr: 'Mer et lagunes', en: 'Sea and lagoons' }, claim: { it: 'Percorsi facili verso il mare', fr: 'Des itinéraires faciles vers la mer', en: 'Easy routes to the sea' }, intro: { it: 'Da Lecce a San Cataldo, lo Ionio di Gallipoli e i laghi Alimini: strade quasi pianeggianti.', fr: 'De Lecce à San Cataldo, la mer Ionienne de Gallipoli et les lacs Alimini : des routes presque plates.', en: 'Lecce to San Cataldo, Gallipoli’s Ionian coast and the Alimini lakes: almost flat roads.' }, map: '' },
   litoranea: { label: { it: 'Litoranea', fr: 'Route côtière', en: 'Coast road' }, claim: { it: 'La costa alta da Otranto a Leuca', fr: 'La côte haute d’Otrante à Leuca', en: 'The high coast from Otranto to Leuca' }, intro: { it: 'La strada panoramica a picco sul mare, con saliscendi continui: la più bella del Salento in bici.', fr: 'La route panoramique à pic sur la mer, aux montées et descentes continues : la plus belle du Salento à vélo.', en: 'The panoramic road high above the sea, with constant ups and downs: the finest ride in Salento.' }, map: '' },
+  ionio: { label: {"it": "Costa ionica", "fr": "Côte ionienne", "en": "Ionian coast"}, claim: {"it": "Lo Ionio dei parchi e delle torri", "fr": "La mer Ionienne des parcs et des tours", "en": "The Ionian sea of parks and towers"}, intro: {"it": "Porto Selvaggio, le dune di Porto Cesareo e il litorale da Leuca a Torre San Giovanni: strade quasi piane, tra riserve naturali e torri costiere.", "fr": "Porto Selvaggio, les dunes de Porto Cesareo et le littoral de Leuca à Torre San Giovanni : des routes presque plates, entre réserves naturelles et tours côtières.", "en": "Porto Selvaggio, the dunes of Porto Cesareo and the coast from Leuca to Torre San Giovanni: almost flat roads between nature reserves and coastal towers."}, map: '' },
+  entroterra: { label: {"it": "Entroterra", "fr": "Arrière-pays", "en": "Inland"}, claim: {"it": "Ulivi, muretti a secco e borghi griki", "fr": "Oliviers, murets en pierre sèche et villages grecs", "en": "Olive groves, dry-stone walls and Griko villages"}, intro: {"it": "Le strade di campagna intorno a Otranto e nella Grecìa Salentina: poco traffico, dolmen, menhir e paesi dove si parla ancora il griko.", "fr": "Les routes de campagne autour d’Otrante et dans la Grecìa Salentina : peu de circulation, dolmens, menhirs et villages où l’on parle encore le griko.", "en": "Country roads around Otranto and in the Grecìa Salentina: little traffic, dolmens, menhirs and villages where Griko is still spoken."}, map: '' },
 };
 
 export const DIFF: Record<Diff, Record<Lang, string>> = {
@@ -31,6 +33,12 @@ export const NOTES: Record<string, Record<Lang, string>> = {
   alimini: { it: 'Sola andata, su strade costiere con traffico estivo.', fr: 'Aller simple, sur des routes côtières fréquentées en été.', en: 'One way, on coastal roads that are busy in summer.' },
   litoranea: { it: 'Strada panoramica senza corsia ciclabile, con saliscendi e traffico estivo: per ciclisti allenati. Sola andata.', fr: 'Route panoramique sans piste cyclable, avec montées, descentes et circulation estivale : pour cyclistes entraînés. Aller simple.', en: 'A panoramic road without a cycle lane, with ups and downs and summer traffic: for fit riders. One way.' },
   leuca: { it: 'Strada panoramica senza corsia ciclabile, per ciclisti allenati. Sola andata. D’estate parti presto per evitare il caldo.', fr: 'Route panoramique sans piste cyclable, pour cyclistes entraînés. Aller simple. En été, partez tôt pour éviter la chaleur.', en: 'A panoramic road without a cycle lane, for fit riders. One way. In summer set off early to avoid the heat.' },
+  selvaggio: {"it": "Anello con qualche breve salita verso Santa Caterina. D’estate il lungomare è trafficato: meglio la mattina presto.", "fr": "Boucle avec quelques courtes montées vers Santa Caterina. En été, le bord de mer est fréquenté : mieux vaut partir tôt.", "en": "A loop with a few short climbs towards Santa Caterina. In summer the seafront is busy: best early in the morning."},
+  cesareo: {"it": "Tutto in piano, adatto a tutti. Sola andata; si torna sulla stessa strada.", "fr": "Entièrement plat, pour tous. Aller simple ; retour par la même route.", "en": "Entirely flat, for everyone. One way; back the same way."},
+  sangiovanni: {"it": "Quasi tutto in piano sulla litoranea, con traffico estivo. Sola andata.", "fr": "Presque entièrement plat sur la route côtière, circulation estivale. Aller simple.", "en": "Almost all flat on the coast road, with summer traffic. One way."},
+  palascia: {"it": "Strade di campagna e un tratto di provinciale; la strada del faro è stretta e senza uscita. Anello per ciclisti abituati a qualche saliscendi.", "fr": "Routes de campagne et un tronçon de départementale ; la route du phare est étroite et sans issue. Boucle pour cyclistes habitués à quelques montées et descentes.", "en": "Country lanes and a stretch of provincial road; the lighthouse road is narrow and a dead end. A loop for riders used to some ups and downs."},
+  grecia: {"it": "Strade secondarie quasi piane e poco trafficate. Anello adatto a tutti.", "fr": "Routes secondaires presque plates et peu fréquentées. Boucle pour tous.", "en": "Quiet, almost flat minor roads. A loop for everyone."},
+  capo: {"it": "Anello con salite brevi ma ripide e traffico estivo sulla litoranea. Per ciclisti allenati.", "fr": "Boucle aux montées courtes mais raides, circulation estivale sur la route côtière. Pour cyclistes entraînés.", "en": "A loop with short but steep climbs and summer traffic on the coast road. For fit riders."},
 };
 
 export const fmtKm = (km: number, lang: Lang) => (lang === 'en' ? String(km) : String(km).replace('.', ','));

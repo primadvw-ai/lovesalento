@@ -1,0 +1,85 @@
+{
+ "_note": "Eventi inseriti a mano dalla redazione (comunicati stampa). Restano finché la data di fine non è passata.",
+ "events": [
+  {
+   "title": "I Misteri di Santa Croce",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "town": "Lecce",
+   "place": "Basilica di Santa Croce, ore 19.30",
+   "sponda": "lecce",
+   "url": "https://www.artworkcultura.it/",
+   "category": "cultura"
+  },
+  {
+   "title": "I Misteri di Santa Croce",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "town": "Lecce",
+   "place": "Basilica di Santa Croce, ore 19.30",
+   "sponda": "lecce",
+   "url": "https://www.artworkcultura.it/",
+   "category": "cultura"
+  },
+  {
+   "title": "I Misteri di Santa Croce",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "town": "Lecce",
+   "place": "Basilica di Santa Croce, ore 19.30",
+   "sponda": "lecce",
+   "url": "https://www.artworkcultura.it/",
+   "category": "cultura"
+  },
+  {
+   "title": "Cortili aperti: A colpi di tamburrello e mattarello, con lo Swit Beat Trio",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "town": "Lecce",
+   "place": "Palazzo Scarciglia, dalle ore 10",
+   "sponda": "lecce",
+   "url": "https://palazzoscarciglia.it/",
+   "category": "cultura"
+  },
+  {
+   "title": "L'Odissea di Penelope, performance di Loredana Bio per A.R.T. Arte Rispetto Trasformazione",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "town": "Lecce",
+   "place": "Palazzo Turrisi, via Marco Basseo 16, ore 21, ingresso libero",
+   "sponda": "lecce",
+   "url": "https://www.comune.lecce.it/",
+   "category": "cultura"
+  },
+  {
+   "title": "La Magia del Natale in bus: la Street Band dell'Istituto Palmieri nel centro storico",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "town": "Lecce",
+   "place": "dal Foro Boario, ore 10-12",
+   "sponda": "lecce",
+   "url": "https://www.sgmlecce.it/",
+   "category": "famiglie"
+  },
+  {
+   "title": "La Magia del Natale in bus: Linee culturali al Museo Castromediano",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "town": "Lecce",
+   "place": "Museo Castromediano, ore 17.30, prenotazione a info@iconradio.it",
+   "sponda": "lecce",
+   "url": "https://www.iconradio.it/",
+   "category": "cultura"
+  },
+  {
+   "title": "La Magia del Natale in bus, rassegna sui mezzi SGM",
+   "start": "2026-12-11",
+   "end": "2027-01-06",
+   "town": "Lecce",
+   "place": "",
+   "sponda": "lecce",
+   "url": "https://www.sgmlecce.it/",
+   "category": "famiglie"
+  }
+ ]
+}

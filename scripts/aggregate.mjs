@@ -368,7 +368,8 @@ async function main() {
   const report = [];
 
   // Eventi
-  const runners = { opencity: fromOpenCity, municipium: fromMunicipium, sagr: fromSagr, thisisgargnano: fromThisIsGargnano, jsonld: fromJsonLd, visitlakeiseo: fromVisitLakeIseo, plone: fromPlone };
+  const fromManual = async (src) => (await readJson(src.file, { events: [] })).events.filter((e) => e.end >= TODAY).map((e) => ({ ...e, source: src.id, sourceName: src.name }));
+  const runners = { manual: fromManual, opencity: fromOpenCity, municipium: fromMunicipium, sagr: fromSagr, thisisgargnano: fromThisIsGargnano, jsonld: fromJsonLd, visitlakeiseo: fromVisitLakeIseo, plone: fromPlone };
   let events = [];
   for (const src of sources.events) {
     try {

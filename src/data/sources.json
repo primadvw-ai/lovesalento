@@ -22,6 +22,12 @@
    "follow": "https://www\\.eventiesagre\\.it/Eventi_[A-Za-z+]+/\\d{5,}_[^\"\\s]+\\.html",
    "lakeOnly": true,
    "max": 80
+  },
+  {
+   "id": "redazione",
+   "name": "Redazione Lovesalento",
+   "type": "manual",
+   "file": "eventi-manuali.json"
   }
  ],
  "weather": [

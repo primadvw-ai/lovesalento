@@ -127,7 +127,7 @@ async function fromOpenCity(src) {
 function ldEvents(html) {
   const out = [];
   for (const m of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)) {
-    let d; try { d = JSON.parse(m[1]); } catch { continue; }
+    let d; try { d = JSON.parse(m[1].replace(/[\u0000-\u001f]+/g, ' ')); } catch { continue; }
     const walk = (x) => { if (Array.isArray(x)) return x.forEach(walk); if (!x || typeof x !== 'object') return; if (x['@graph']) walk(x['@graph']); if (/Event/.test(String(x['@type']))) out.push(x); };
     walk(d);
   }
@@ -144,13 +144,14 @@ async function fromJsonLd(src) {
   for (const u of pages) {
     let html; try { html = await get(u); } catch (e) { log('  pagina non letta', u, e.message); continue; }
     for (const x of ldEvents(html)) {
-      const title = clean(x.name || ''); const start = String(x.startDate || '').slice(0, 10); const end = String(x.endDate || x.startDate || '').slice(0, 10);
+      const title = clean(x.name || '').split(' | ').pop().trim(); const start = String(x.startDate || '').slice(0, 10); const end = String(x.endDate || x.startDate || '').slice(0, 10);
       if (!title || !/^\d{4}-\d{2}-\d{2}$/.test(start) || (end || start) < TODAY) continue;
       const loc = Array.isArray(x.location) ? x.location[0] : x.location;
       const place = clean(typeof loc === 'string' ? loc : loc?.name || '');
       const hit = findTown(`${place} ${loc?.address?.addressLocality ?? ''}`);
-      if (src.lakeOnly && !hit) continue;
-      out.push({ title, start, end: end < start ? start : end, town: src.town ?? hit?.t ?? '', place: /^vari luoghi/i.test(place) ? '' : place, sponda: src.sponda ?? hit?.sponda ?? null, url: x.url || x['@id'] || u, source: src.id, sourceName: src.name });
+      const adr = loc?.address ?? {}; const inProv = src.province && (new RegExp(src.province.postal).test(String(adr.postalCode ?? '')) || new RegExp(src.province.region, 'i').test(String(adr.addressRegion ?? '')));
+      if (src.lakeOnly && !hit && !inProv) continue;
+      out.push({ title, start, end: end < start ? start : end, town: src.town ?? ((src.townFromAddress && clean(loc?.address?.addressLocality ?? '').split(' | ').pop()) || hit?.t || clean(loc?.address?.addressLocality ?? '')), place: /^vari luoghi/i.test(place) ? '' : place, sponda: src.sponda ?? hit?.sponda ?? null, url: x.url || x['@id'] || u, source: src.id, sourceName: src.name });
     }
   }
   return out;

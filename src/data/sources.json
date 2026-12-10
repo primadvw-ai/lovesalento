@@ -12,16 +12,32 @@
  ],
  "events": [
   {
+   "id": "taccodibacco-le",
+   "name": "Il Tacco di Bacco",
+   "type": "jsonld",
+   "url": [
+    "https://iltaccodibacco.it/lecce/"
+   ],
+   "lakeOnly": false,
+   "max": 80,
+   "townFromAddress": true
+  },
+  {
    "id": "eventiesagre-le",
    "name": "Eventi e Sagre",
    "type": "jsonld",
    "url": [
     "https://www.eventiesagre.it/cerca/Eventi/sez/mesi/Puglia/LE/cit/rilib",
-    "https://www.eventiesagre.it/cerca/Mercatini/sez/mesi/Puglia/LE/cit/rilib"
+    "https://www.eventiesagre.it/cerca/Mercatini/sez/mesi/Puglia/LE/cit/rilib",
+    "https://www.eventiesagre.it/cerca/Natale/sez/mesi/Puglia/LE/cit/rilib"
    ],
-   "follow": "https://www\\.eventiesagre\\.it/Eventi_[A-Za-z+]+/\\d{5,}_[^\"\\s]+\\.html",
+   "follow": "https://www\\.eventiesagre\\.it/[A-Za-z]+_[A-Za-z+]+/\\d{5,}_[^\"\\s]+\\.html",
    "lakeOnly": true,
-   "max": 80
+   "max": 80,
+   "province": {
+    "postal": "^73",
+    "region": "^(LE|Lecce)$"
+   }
   },
   {
    "id": "redazione",

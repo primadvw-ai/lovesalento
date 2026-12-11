@@ -80,6 +80,26 @@
    "sponda": "lecce",
    "url": "https://www.sgmlecce.it/",
    "category": "famiglie"
+  },
+  {
+   "title": "Atelier d'arte aperti con l'associazione VIVA.io",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "town": "Lecce",
+   "place": "Via Eboli 30 e via Saponaro 3, ore 10-13 e 16-20",
+   "sponda": "lecce",
+   "url": "https://www.google.com/maps/search/?api=1&query=Via+Eboli+30+Lecce",
+   "category": "cultura"
+  },
+  {
+   "title": "Laboratorio di biglietti d'auguri con Caterina Micati da VIVA.io",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "town": "Lecce",
+   "place": "Associazione VIVA.io, via Eboli 30, ore 16-20",
+   "sponda": "lecce",
+   "url": "https://www.google.com/maps/search/?api=1&query=Via+Eboli+30+Lecce",
+   "category": "cultura"
   }
  ]
 }

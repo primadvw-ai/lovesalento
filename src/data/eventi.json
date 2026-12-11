@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:03:06.586Z",
+ "updated": "2026-12-11T10:26:56.211Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -288,6 +288,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "atelier-d-arte-aperti-con-l-associazione-viva-io-2026-12-12",
+   "category": "cultura",
+   "title": "Atelier d'arte aperti con l'associazione VIVA.io",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "town": "Lecce",
+   "place": "Via Eboli 30 e via Saponaro 3, ore 10-13 e 16-20",
+   "sponda": "lecce",
+   "url": "https://www.google.com/maps/search/?api=1&query=Via+Eboli+30+Lecce",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
    "id": "dell-amore-e-di-altri-sbagli-luigi-d-elia-giancarlo-visitilli-e-riccardo-spagnul-2026-12-12",
    "category": "cultura",
    "title": "Dell’amore e di altri sbagli – Luigi D’Elia, Giancarlo Visitilli e Riccardo Spagnulo",
@@ -338,6 +351,19 @@
    "url": "https://iltaccodibacco.it/puglia/eventi/340167.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "laboratorio-di-biglietti-d-auguri-con-caterina-micati-da-viva-io-2026-12-12",
+   "category": "cultura",
+   "title": "Laboratorio di biglietti d'auguri con Caterina Micati da VIVA.io",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "town": "Lecce",
+   "place": "Associazione VIVA.io, via Eboli 30, ore 16-20",
+   "sponda": "lecce",
+   "url": "https://www.google.com/maps/search/?api=1&query=Via+Eboli+30+Lecce",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
   },
   {
    "id": "scar-esordienti-1994-2026-12-12",

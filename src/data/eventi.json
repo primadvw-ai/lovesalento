@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:38:34.857Z",
+ "updated": "2026-12-11T08:03:06.586Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -119,80 +119,15 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
-   "id": "a-r-t-arte-rispetto-trasformazione-con-caterina-rizzelli-2026-12-10",
-   "category": "cultura",
-   "title": "A.R.T. – Arte. Rispetto. Trasformazione. con Caterina Rizzelli",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "town": "Lecce",
-   "place": "Palazzo Turrisi-Palumbo",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340210.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "hersi-matmuja-e-jacopo-conoci-in-concerto-2026-12-10",
-   "category": "cultura",
-   "title": "Hersi Matmuja e Jacopo Conoci in concerto",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "town": "Lecce",
-   "place": "Museo Castromediano",
-   "sponda": "capo",
-   "url": "https://iltaccodibacco.it/puglia/eventi/337321.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "incontro-con-l-artista-iraniana-sevda-khatamian-2026-12-10",
-   "category": "cultura",
-   "title": "Incontro con l’artista iraniana Sevda Khatamian",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "town": "Maglie",
-   "place": "MAITO Museo Archeo Industriale di Terra d’Otranto Maglie",
-   "sponda": "adriatico",
-   "url": "https://iltaccodibacco.it/puglia/eventi/339815.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "mareaperto-dalila-spagnolo-e-claudio-prima-trio-2026-12-10",
-   "category": "altro",
-   "title": "MareAperto – Dalila Spagnolo e Claudio Prima Trio",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "town": "Lecce",
-   "place": "Centro Culturale Mediterranea Lecce",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340056.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "nudo-cuore-nuda-voce-con-dalila-spagnolo-2026-12-10",
-   "category": "altro",
-   "title": "Nudo Cuore Nuda Voce con Dalila Spagnolo",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "town": "Lecce",
-   "place": "Palazzo dei Celestini",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/336579.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "uccio-de-santis-al-christmas-party-wincity-di-nardo-2026-12-10",
-   "category": "altro",
-   "title": "Uccio De Santis al Christmas Party Wincity di Nardò",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "town": "Nardò",
-   "place": "VIA FRANCESCO RUBICHI N. 93 Nardò",
-   "sponda": "ionio",
-   "url": "https://iltaccodibacco.it/puglia/eventi/339767.html",
+   "id": "briciole-rassegna-teatrale-per-bambini-e-famiglie-2026-12-11",
+   "category": "famiglie",
+   "title": "Briciole – Rassegna teatrale per bambini e famiglie",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "town": "Collepasso",
+   "place": "Scuola Primaria Collepasso",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/340420.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -247,6 +182,19 @@
    "url": "https://www.artworkcultura.it/",
    "source": "redazione",
    "sourceName": "Redazione Lovesalento"
+  },
+  {
+   "id": "l-odissea-di-penelope-con-loredana-bio-2026-12-11",
+   "category": "altro",
+   "title": "L’Odissea di Penelope con Loredana Bio",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "town": "Lecce",
+   "place": "Palazzo Turrisi-Palumbo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340401.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
   },
   {
    "id": "l-odissea-di-penelope-performance-di-loredana-bio-per-a-r-t-arte-rispetto-trasfo-2026-12-11",
@@ -457,6 +405,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "natale-a-lecce-con-artwork-e-culturalhub-2026-12-13",
+   "category": "altro",
+   "title": "Natale a Lecce con ArtWork e CulturalHub",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "town": "Lecce",
+   "place": "Palazzo Scarciglia Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340402.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "presentazione-di-canti-catacombali-di-michele-truglia-2026-12-13",
    "category": "cultura",
    "title": "Presentazione di «Canti catacombali» di Michele Truglia",
@@ -548,6 +509,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "donne-che-sapevano-a-porto-cesareo-un-viaggio-nei-riti-e-nella-memoria-del-salen-2026-12-18",
+   "category": "altro",
+   "title": "Donne che sapevano a Porto Cesareo: un viaggio nei riti e nella memoria del Salento",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "town": "Porto Cesareo",
+   "place": "Biblioteca Comunale Angelo Rizzello via F.sco Cilea, 32 Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340389.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "gischt-it-s-all-temporary-2026-12-19",
    "category": "altro",
    "title": "Gischt – It’s all temporary",
@@ -596,6 +570,19 @@
    "place": "Teatro Apollo",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/337844.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "il-centro-azione-dramatic-arts-accoglie-il-reading-un-viaggio-chiamato-amore-2026-12-20",
+   "category": "altro",
+   "title": "Il Centro Azione Dramatic Arts accoglie il reading Un viaggio chiamato amore",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "town": "Lecce",
+   "place": "Via Leuca Lecce",
+   "sponda": "capo",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340384.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -687,6 +674,19 @@
    "place": "Teatro Apollo",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/339652.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "freddie-the-show-must-go-on-2027-01-06",
+   "category": "altro",
+   "title": "Freddie - The Show Must Go On",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "town": "Lecce",
+   "place": "Teatro Apollo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340440.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -791,6 +791,19 @@
    "place": "Teatro Tenda-Melograni Martino Monteroni di Lecce",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/333214.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "serenate-sincere-pino-ingrosso-2027-01-29",
+   "category": "altro",
+   "title": "Serenate sincere Pino Ingrosso",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "town": "Lecce",
+   "place": "Teatro Paisiello",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/329025.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   }

@@ -100,6 +100,56 @@
    "sponda": "lecce",
    "url": "https://www.google.com/maps/search/?api=1&query=Via+Eboli+30+Lecce",
    "category": "cultura"
+  },
+  {
+   "title": "La visita, spettacolo della Corte de' Miracoli per Stringiamoci a Corte, regia di Fabrizio Saccomanno",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "town": "Maglie",
+   "place": "Corte de' Miracoli, via Cezza 5, ore 20.45, biglietti su diyticket.it",
+   "sponda": "adriatico",
+   "url": "https://www.diyticket.it/",
+   "category": "cultura"
+  },
+  {
+   "title": "La visita, spettacolo della Corte de' Miracoli per Stringiamoci a Corte, regia di Fabrizio Saccomanno",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "town": "Maglie",
+   "place": "Corte de' Miracoli, via Cezza 5, ore 17.15, biglietti su diyticket.it",
+   "sponda": "adriatico",
+   "url": "https://www.diyticket.it/",
+   "category": "cultura"
+  },
+  {
+   "title": "A.R.T. Arte Rispetto Trasformazione: Cortili aperti con musica dal vivo, Pop Up Store e vernissage di Salvatore Galati e Fabiana Renzo",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "town": "Lecce",
+   "place": "Palazzo Turrisi, via Marco Basseo 16, dalle 10.30 alle 21, ingresso libero",
+   "sponda": "lecce",
+   "url": "https://www.comune.lecce.it/",
+   "category": "cultura"
+  },
+  {
+   "title": "Fumo e gli altri: convegno internazionale su Nicola Fumo, maestro della scultura lignea della Napoli barocca",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "town": "Lecce",
+   "place": "Antico Seminario, piazza Duomo 5, ore 9-18",
+   "sponda": "lecce",
+   "url": "https://www.artworkcultura.it/",
+   "category": "cultura"
+  },
+  {
+   "title": "Capolavori, variazioni e imitazioni: Nicola Fumo nel Salento, mostra",
+   "start": "2026-12-15",
+   "end": "2027-01-31",
+   "town": "Lecce",
+   "place": "Museo d'arte sacra, piazza Duomo, ore 9-18, ingresso con ticket LeccEcclesiae",
+   "sponda": "lecce",
+   "url": "https://www.artworkcultura.it/",
+   "category": "cultura"
   }
  ]
 }

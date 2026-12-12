@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:26:56.211Z",
+ "updated": "2026-12-12T01:28:53.283Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -132,84 +132,6 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
-   "id": "ciao-discoteca-italiana-2026-12-11",
-   "category": "altro",
-   "title": "Ciao! Discoteca Italiana",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "town": "Lecce",
-   "place": "Officine Cantelmo",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/339878.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "davide-ronzoni-in-biblical-stand-up-comedy-a-salice-2026-12-11",
-   "category": "altro",
-   "title": "Davide Ronzoni in \"BIBLICAL\", stand up comedy a Salice",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "town": "Lecce",
-   "place": "Via Filippo Turati, 73015 Salice Salentino LE Lecce",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/339101.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "dj-beta-al-sixteen-aperifood-venerdi-tra-afro-house-e-ritmi-latini-2026-12-11",
-   "category": "sagra",
-   "title": "Dj Beta al Sixteen Aperifood: Venerdì Tra Afro House e Ritmi Latini",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "town": "Porto Cesareo",
-   "place": "Via Silvio pellico 2 Porto Cesareo",
-   "sponda": "ionio",
-   "url": "https://iltaccodibacco.it/puglia/eventi/339787.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "i-misteri-di-santa-croce-2026-12-11",
-   "category": "cultura",
-   "title": "I Misteri di Santa Croce",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "town": "Lecce",
-   "place": "Basilica di Santa Croce, ore 19.30",
-   "sponda": "lecce",
-   "url": "https://www.artworkcultura.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "l-odissea-di-penelope-con-loredana-bio-2026-12-11",
-   "category": "altro",
-   "title": "L’Odissea di Penelope con Loredana Bio",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "town": "Lecce",
-   "place": "Palazzo Turrisi-Palumbo",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340401.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "l-odissea-di-penelope-performance-di-loredana-bio-per-a-r-t-arte-rispetto-trasfo-2026-12-11",
-   "category": "cultura",
-   "title": "L'Odissea di Penelope, performance di Loredana Bio per A.R.T. Arte Rispetto Trasformazione",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "town": "Lecce",
-   "place": "Palazzo Turrisi, via Marco Basseo 16, ore 21, ingresso libero",
-   "sponda": "lecce",
-   "url": "https://www.comune.lecce.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
-  },
-  {
    "id": "la-magia-del-natale-in-bus-rassegna-sui-mezzi-sgm-2026-12-11",
    "category": "famiglie",
    "title": "La Magia del Natale in bus, rassegna sui mezzi SGM",
@@ -223,71 +145,6 @@
    "sourceName": "Redazione Lovesalento"
   },
   {
-   "id": "la-magia-del-natale-in-bus-la-street-band-dell-istituto-palmieri-nel-centro-stor-2026-12-11",
-   "category": "famiglie",
-   "title": "La Magia del Natale in bus: la Street Band dell'Istituto Palmieri nel centro storico",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "town": "Lecce",
-   "place": "dal Foro Boario, ore 10-12",
-   "sponda": "lecce",
-   "url": "https://www.sgmlecce.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "la-magia-del-natale-in-bus-linee-culturali-al-museo-castromediano-2026-12-11",
-   "category": "cultura",
-   "title": "La Magia del Natale in bus: Linee culturali al Museo Castromediano",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "town": "Lecce",
-   "place": "Museo Castromediano, ore 17.30, prenotazione a info@iconradio.it",
-   "sponda": "lecce",
-   "url": "https://www.iconradio.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "lecce-capitale-del-dialogo-interforze-venerdi-al-must-il-convegno-itamil-sulle-t-2026-12-11",
-   "category": "altro",
-   "title": "Lecce capitale del dialogo interforze: venerdì al MUST il convegno ITAMIL sulle tutele in divisa",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "town": "Lecce",
-   "place": "Must – Museo storico di Lecce",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340044.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "sotto-il-velo-del-karma-2026-12-11",
-   "category": "altro",
-   "title": "Sotto il velo del Karma",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "town": "San Pietro Vernotico",
-   "place": "Cinema Massimo",
-   "sponda": null,
-   "url": "https://iltaccodibacco.it/puglia/eventi/339412.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "un-proverbio-per-ogni-giorno-dell-anno-il-calendialetto-salentino-si-presenta-in-2026-12-11",
-   "category": "altro",
-   "title": "Un proverbio per ogni giorno dell'anno: il CalenDialetto Salentino si presenta in Cantina Peparussu",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "town": "Tuglie",
-   "place": "via Nicola Tramacere, 85 Tuglie",
-   "sponda": null,
-   "url": "https://iltaccodibacco.it/puglia/eventi/339109.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
    "id": "atelier-d-arte-aperti-con-l-associazione-viva-io-2026-12-12",
    "category": "cultura",
    "title": "Atelier d'arte aperti con l'associazione VIVA.io",
@@ -299,6 +156,19 @@
    "url": "https://www.google.com/maps/search/?api=1&query=Via+Eboli+30+Lecce",
    "source": "redazione",
    "sourceName": "Redazione Lovesalento"
+  },
+  {
+   "id": "bella-bellissima-2026-12-12",
+   "category": "altro",
+   "title": "BELLA, BELLISSIMA!",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "town": "Lecce",
+   "place": "Teatro Koreja / Cantieri Teatrali",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340489.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
   },
   {
    "id": "dell-amore-e-di-altri-sbagli-luigi-d-elia-giancarlo-visitilli-e-riccardo-spagnul-2026-12-12",
@@ -418,6 +288,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "festa-della-vite-con-i-tamburellisti-di-otranto-2026-12-13",
+   "category": "sagra",
+   "title": "Festa della Vite con I Tamburellisti di Otranto",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "town": "Novoli",
+   "place": "Piazza Aldo Moro Novoli",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/340530.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "l-arte-dell-intreccio-crea-il-tuo-regalo-di-natale-2026-12-13",
    "category": "cultura",
    "title": "L’arte dell’intreccio: crea il tuo regalo di Natale",
@@ -492,6 +375,19 @@
    "place": "Teatro Apollo",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/329040.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "falcone-e-borsellino-storia-di-un-dialogo-2026-12-15",
+   "category": "cultura",
+   "title": "Falcone e Borsellino – Storia di un dialogo",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "town": "Nardò",
+   "place": "Teatro Comunale",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340488.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -830,6 +726,32 @@
    "place": "Teatro Paisiello",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/329025.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "ego-ego-ego-tre-riflessi-di-una-stessa-immagine-2027-02-05",
+   "category": "altro",
+   "title": "Ego, Ego, Ego... Tre riflessi di una stessa immagine",
+   "start": "2027-02-05",
+   "end": "2027-02-05",
+   "town": "Lecce",
+   "place": "Teatro Paisiello",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/329026.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "maurizio-battista-2027-02-06",
+   "category": "altro",
+   "title": "Maurizio Battista",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "town": "Lecce",
+   "place": "Teatro Apollo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/330473.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   }

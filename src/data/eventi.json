@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:28:53.283Z",
+ "updated": "2026-12-12T11:31:29.128Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -223,6 +223,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "la-visita-spettacolo-della-corte-de-miracoli-per-stringiamoci-a-corte-regia-di-f-2026-12-12",
+   "category": "cultura",
+   "title": "La visita, spettacolo della Corte de' Miracoli per Stringiamoci a Corte, regia di Fabrizio Saccomanno",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "town": "Maglie",
+   "place": "Corte de' Miracoli, via Cezza 5, ore 20.45, biglietti su diyticket.it",
+   "sponda": "adriatico",
+   "url": "https://www.diyticket.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
    "id": "laboratorio-di-biglietti-d-auguri-con-caterina-micati-da-viva-io-2026-12-12",
    "category": "cultura",
    "title": "Laboratorio di biglietti d'auguri con Caterina Micati da VIVA.io",
@@ -245,6 +258,19 @@
    "place": "Castello De' Monti",
    "sponda": "adriatico",
    "url": "https://iltaccodibacco.it/puglia/eventi/339883.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "a-r-t-arte-rispetto-trasformazione-cortili-aperti-2026-12-13",
+   "category": "cultura",
+   "title": "A.R.T. – Arte. Rispetto. Trasformazione. – Cortili aperti",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "town": "Lecce",
+   "place": "Palazzo Turrisi-Palumbo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340570.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -301,6 +327,32 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "giorgia-santoro-deja-vu-2026-12-13",
+   "category": "altro",
+   "title": "Giorgia Santoro – Déjà vu",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "town": "Cursi",
+   "place": "Santuario della Madonna dell’Abbondanza Cursi",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/340577.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "jamit-downtown-2026-12-13",
+   "category": "altro",
+   "title": "Jamit Downtown",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "town": "Lecce",
+   "place": "Alt Via Calasso 1 Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340548.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "l-arte-dell-intreccio-crea-il-tuo-regalo-di-natale-2026-12-13",
    "category": "cultura",
    "title": "L’arte dell’intreccio: crea il tuo regalo di Natale",
@@ -312,6 +364,19 @@
    "url": "https://iltaccodibacco.it/puglia/eventi/339012.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "la-visita-spettacolo-della-corte-de-miracoli-per-stringiamoci-a-corte-regia-di-f-2026-12-13",
+   "category": "cultura",
+   "title": "La visita, spettacolo della Corte de' Miracoli per Stringiamoci a Corte, regia di Fabrizio Saccomanno",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "town": "Maglie",
+   "place": "Corte de' Miracoli, via Cezza 5, ore 17.15, biglietti su diyticket.it",
+   "sponda": "adriatico",
+   "url": "https://www.diyticket.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
   },
   {
    "id": "natale-a-lecce-con-artwork-e-culturalhub-2026-12-13",
@@ -353,6 +418,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "fumo-e-gli-altri-convegno-internazionale-su-nicola-fumo-maestro-della-scultura-l-2026-12-14",
+   "category": "cultura",
+   "title": "Fumo e gli altri: convegno internazionale su Nicola Fumo, maestro della scultura lignea della Napoli barocca",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "town": "Lecce",
+   "place": "Antico Seminario, piazza Duomo 5, ore 9-18",
+   "sponda": "lecce",
+   "url": "https://www.artworkcultura.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
    "id": "la-costituzione-in-scena-2026-12-14",
    "category": "sagra",
    "title": "La Costituzione in scena",
@@ -364,6 +442,19 @@
    "url": "https://iltaccodibacco.it/puglia/eventi/334867.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "capolavori-variazioni-e-imitazioni-nicola-fumo-nel-salento-mostra-2026-12-15",
+   "category": "cultura",
+   "title": "Capolavori, variazioni e imitazioni: Nicola Fumo nel Salento, mostra",
+   "start": "2026-12-15",
+   "end": "2027-01-31",
+   "town": "Lecce",
+   "place": "Museo d'arte sacra, piazza Duomo, ore 9-18, ingresso con ticket LeccEcclesiae",
+   "sponda": "lecce",
+   "url": "https://www.artworkcultura.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
   },
   {
    "id": "emilio-solfrizzi-e-giorgio-borghetti-falstaff-2026-12-15",
@@ -427,6 +518,19 @@
    "place": "Museo Castromediano",
    "sponda": "capo",
    "url": "https://iltaccodibacco.it/puglia/eventi/337322.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "salentoff-2026-il-17-dicembre-a-lecce-in-scena-the-king-is-love-di-contemporary--2026-12-17",
+   "category": "sagra",
+   "title": "SALENTOFF 2026: IL 17 DICEMBRE A LECCE IN SCENA THE KING IS LOVE DI CONTEMPORARY ACNE",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "town": "Lecce",
+   "place": "Manifatture Knos",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340540.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -561,6 +665,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "leverano-il-tango-di-piazzolla-incontra-il-jazz-il-29-dicembre-arriva-tanguedia-2026-12-29",
+   "category": "altro",
+   "title": "Leverano, il tango di Piazzolla incontra il jazz: il 29 dicembre arriva TANGUEDIA",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "town": "Leverano",
+   "place": "Teatro Comunale",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/340573.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "le-strine-con-antonio-castrignano-rocco-nigro-e-luigi-marra-2026-12-30",
    "category": "altro",
    "title": "Le strine con Antonio Castrignanò, Rocco Nigro e Luigi Marra",
@@ -570,6 +687,19 @@
    "place": "Abbazia di Santa Maria di Cerrate",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/339016.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "capodanno-in-piazza-con-tv-color-christmas-edition-2026-12-31",
+   "category": "altro",
+   "title": "Capodanno in Piazza con TV COLOR – Christmas Edition",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "town": "Nardò",
+   "place": "Piazza Salandra Nardò",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340564.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

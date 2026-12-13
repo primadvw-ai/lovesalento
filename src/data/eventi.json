@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:31:29.128Z",
+ "updated": "2026-12-13T00:00:32.129Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -24,19 +24,6 @@
    "place": "Must – Museo storico di Lecce",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/325668.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "premio-vigna-d-argento-the-night-of-the-monsters-2026-10-31",
-   "category": "altro",
-   "title": "Premio Vigna d’Argento – The Night of the Monsters",
-   "start": "2026-10-31",
-   "end": "2026-12-12",
-   "town": "Lecce",
-   "place": "Teatro Apollo",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/334922.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -106,32 +93,6 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
-   "id": "lecce-film-fest-20-2026-12-09",
-   "category": "altro",
-   "title": "Lecce Film Fest 20",
-   "start": "2026-12-09",
-   "end": "2026-12-12",
-   "town": "Lecce",
-   "place": "Biblioteca provinciale “Nicola Bernardini” (ex Convitto Palmieri)",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/337595.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "briciole-rassegna-teatrale-per-bambini-e-famiglie-2026-12-11",
-   "category": "famiglie",
-   "title": "Briciole – Rassegna teatrale per bambini e famiglie",
-   "start": "2026-12-11",
-   "end": "2026-12-12",
-   "town": "Collepasso",
-   "place": "Scuola Primaria Collepasso",
-   "sponda": null,
-   "url": "https://iltaccodibacco.it/puglia/eventi/340420.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
    "id": "la-magia-del-natale-in-bus-rassegna-sui-mezzi-sgm-2026-12-11",
    "category": "famiglie",
    "title": "La Magia del Natale in bus, rassegna sui mezzi SGM",
@@ -158,45 +119,6 @@
    "sourceName": "Redazione Lovesalento"
   },
   {
-   "id": "bella-bellissima-2026-12-12",
-   "category": "altro",
-   "title": "BELLA, BELLISSIMA!",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "town": "Lecce",
-   "place": "Teatro Koreja / Cantieri Teatrali",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340489.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "dell-amore-e-di-altri-sbagli-luigi-d-elia-giancarlo-visitilli-e-riccardo-spagnul-2026-12-12",
-   "category": "cultura",
-   "title": "Dell’amore e di altri sbagli – Luigi D’Elia, Giancarlo Visitilli e Riccardo Spagnulo",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "town": "Novoli",
-   "place": "Teatro Comunale",
-   "sponda": null,
-   "url": "https://iltaccodibacco.it/puglia/eventi/338899.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "kosmiko-al-sixteen-aperifood-sabato-un-dj-set-tra-hip-hop-e-bass-music-2026-12-12",
-   "category": "sagra",
-   "title": "Kosmiko al Sixteen Aperifood: Sabato un dj Set Tra Hip Hop e Bass Music",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "town": "Porto Cesareo",
-   "place": "Via Silvio Pellico 2 Porto Cesareo",
-   "sponda": "ionio",
-   "url": "https://iltaccodibacco.it/puglia/eventi/339788.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
    "id": "la-casa-di-babbo-natale-8-edizione-2026-12-12",
    "category": "altro",
    "title": "La Casa di Babbo Natale - 8° Edizione",
@@ -206,58 +128,6 @@
    "place": "Distilleria De Giorgi",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/337357.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "la-puglia-e-l-intelligenza-artificiale-2026-12-12",
-   "category": "altro",
-   "title": "La Puglia e l’Intelligenza Artificiale",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "town": "Acaya",
-   "place": "Castello di Acaya",
-   "sponda": null,
-   "url": "https://iltaccodibacco.it/puglia/eventi/340167.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "la-visita-spettacolo-della-corte-de-miracoli-per-stringiamoci-a-corte-regia-di-f-2026-12-12",
-   "category": "cultura",
-   "title": "La visita, spettacolo della Corte de' Miracoli per Stringiamoci a Corte, regia di Fabrizio Saccomanno",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "town": "Maglie",
-   "place": "Corte de' Miracoli, via Cezza 5, ore 20.45, biglietti su diyticket.it",
-   "sponda": "adriatico",
-   "url": "https://www.diyticket.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "laboratorio-di-biglietti-d-auguri-con-caterina-micati-da-viva-io-2026-12-12",
-   "category": "cultura",
-   "title": "Laboratorio di biglietti d'auguri con Caterina Micati da VIVA.io",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "town": "Lecce",
-   "place": "Associazione VIVA.io, via Eboli 30, ore 16-20",
-   "sponda": "lecce",
-   "url": "https://www.google.com/maps/search/?api=1&query=Via+Eboli+30+Lecce",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "scar-esordienti-1994-2026-12-12",
-   "category": "altro",
-   "title": "Scar – Esordienti 1994",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "town": "Corigliano d'Otranto",
-   "place": "Castello De' Monti",
-   "sponda": "adriatico",
-   "url": "https://iltaccodibacco.it/puglia/eventi/339883.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -392,6 +262,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "parata-strampalata-e-non-ci-resta-che-sognare-con-il-magicoliere-gege-2026-12-13",
+   "category": "altro",
+   "title": "Parata strampalata e Non ci resta che sognare con il Magicoliere Gegè",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "town": "Collepasso",
+   "place": "Palazzo Baronale di Collepasso",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/340578.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "presentazione-di-canti-catacombali-di-michele-truglia-2026-12-13",
    "category": "cultura",
    "title": "Presentazione di «Canti catacombali» di Michele Truglia",
@@ -414,6 +297,32 @@
    "place": "Teatro Apollo",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/335787.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "soqquadro-del-teatro-del-piccione-2026-12-13",
+   "category": "cultura",
+   "title": "Soqquadro del Teatro del Piccione",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "town": "Novoli",
+   "place": "Teatro Comunale di Novoli Novoli",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/340579.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "topo-federico-racconta-con-roberto-anglisani-2026-12-13",
+   "category": "altro",
+   "title": "Topo Federico racconta con Roberto Anglisani",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "town": "Lecce",
+   "place": "Nasca il teatro",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340580.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -479,6 +388,19 @@
    "place": "Teatro Comunale",
    "sponda": "ionio",
    "url": "https://iltaccodibacco.it/puglia/eventi/340488.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "napulitanata-con-peppe-servillo-e-cristiano-califano-2026-12-16",
+   "category": "altro",
+   "title": "Napulitanata con Peppe Servillo e Cristiano Califano",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "town": "Galatone",
+   "place": "Teatro Comunale",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340594.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -583,6 +505,19 @@
    "place": "Abbazia di Santa Maria di Cerrate",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/339013.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "spettacoli-di-meta-anno-della-scuola-improvvisart-2026-12-19",
+   "category": "cultura",
+   "title": "Spettacoli di metà anno della Scuola Improvvisart",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "town": "Lecce",
+   "place": "Teatro Asfalto, via Birago 60 Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340574.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -830,6 +765,19 @@
    "place": "Teatro Apollo",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/328248.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "ohm-pink-floyd-live-2027-01-23",
+   "category": "altro",
+   "title": "OHM PINK FLOYD live",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "town": "Veglie",
+   "place": "FABBRICA 77 - via Collodi 12 Veglie",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/340587.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

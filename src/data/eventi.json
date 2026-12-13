@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:00:32.129Z",
+ "updated": "2026-12-13T13:19:59.294Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -247,6 +247,19 @@
    "url": "https://www.diyticket.it/",
    "source": "redazione",
    "sourceName": "Redazione Lovesalento"
+  },
+  {
+   "id": "lecce-barocca-tra-le-luci-del-natale-2026-12-13",
+   "category": "altro",
+   "title": "Lecce Barocca tra le Luci del Natale",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "town": "Lecce",
+   "place": "Piazza Sant'Oronzo - Albero di Natale Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340641.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
   },
   {
    "id": "natale-a-lecce-con-artwork-e-culturalhub-2026-12-13",
@@ -574,6 +587,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "leonardo-de-paolis-2026-12-24",
+   "category": "altro",
+   "title": "Leonardo De Paolis",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "town": "Porto Cesareo",
+   "place": "Dune Ritual Beach Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340643.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "messa-della-veglia-di-natale-2026-12-24",
    "category": "altro",
    "title": "Messa della Veglia di Natale",
@@ -587,6 +613,32 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "terron-fabio-2026-12-25",
+   "category": "altro",
+   "title": "Terron Fabio",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "town": "Porto Cesareo",
+   "place": "Dune Ritual Beach Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340644.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "armonia-con-cesare-dell-anna-giro-di-banda-e-cassarmonica-choreography-2026-12-26",
+   "category": "cultura",
+   "title": "Armonia con Cesare Dell’Anna, Giro di Banda e Cassarmonica Choreography",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "town": "Porto Cesareo",
+   "place": "Dune Ritual Beach Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340645.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "e-il-verbo-si-fece-amare-2026-12-26",
    "category": "altro",
    "title": "E il verbo si fece amare",
@@ -596,6 +648,19 @@
    "place": "Abbazia di Santa Maria di Cerrate",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/339015.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "joe-t-vannelli-2026-12-27",
+   "category": "altro",
+   "title": "Joe T Vannelli",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Porto Cesareo",
+   "place": "Dune Ritual Beach Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340646.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -635,6 +700,45 @@
    "place": "Piazza Salandra Nardò",
    "sponda": "ionio",
    "url": "https://iltaccodibacco.it/puglia/eventi/340564.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "eclypse-live-show-2027-01-01",
+   "category": "altro",
+   "title": "Eclypse live show",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Porto Cesareo",
+   "place": "Dune Ritual Beach Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340648.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "dune-lab-e-alex-one-2027-01-02",
+   "category": "altro",
+   "title": "Dune Lab e Alex One",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "town": "Porto Cesareo",
+   "place": "Dune Ritual Beach Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340649.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "qubiko-2027-01-03",
+   "category": "altro",
+   "title": "Qubiko",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "town": "Porto Cesareo",
+   "place": "Dune Ritual Beach Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340650.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

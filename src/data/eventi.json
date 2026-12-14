@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:24:25.247Z",
+ "updated": "2026-12-14T13:47:42.455Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -76,6 +76,19 @@
    "place": "",
    "sponda": "lecce",
    "url": "https://www.sgmlecce.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
+   "id": "a-r-t-arte-rispetto-trasformazione-mostra-di-nuria-arezzi-performance-di-la-kol--2026-12-14",
+   "category": "cultura",
+   "title": "A.R.T. Arte Rispetto Trasformazione: mostra di Nuria Arezzi, performance di La Kol e Caterina Rizzelli presenta Il cuore a crudo",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "town": "Lecce",
+   "place": "Palazzo Turrisi, via Marco Basseo 16, dalle ore 18, ingresso libero",
+   "sponda": "lecce",
+   "url": "https://www.comune.lecce.it/",
    "source": "redazione",
    "sourceName": "Redazione Lovesalento"
   },
@@ -219,6 +232,19 @@
    "place": "Biblioteca Comunale Angelo Rizzello via F.sco Cilea, 32 Porto Cesareo",
    "sponda": "ionio",
    "url": "https://iltaccodibacco.it/puglia/eventi/340389.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "emozioni-blu-cinema-e-fotografia-per-raccontare-il-diabete-2026-12-18",
+   "category": "cultura",
+   "title": "Emozioni Blu – cinema e fotografia per raccontare il diabete",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "town": "Martignano",
+   "place": "Parco Turistico Culturale Palmieri",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/340766.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -457,6 +483,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "san-silvestro-con-nicole-stella-valeria-caputo-lele-procida-e-simone-antonaci-2026-12-31",
+   "category": "altro",
+   "title": "San Silvestro con Nicole Stella, Valeria Caputo, Lele Procida e Simone Antonaci",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "town": "Porto Cesareo",
+   "place": "Dune Ritual Beach Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340647.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "eclypse-live-show-2027-01-01",
    "category": "altro",
    "title": "Eclypse live show",
@@ -531,6 +570,19 @@
    "place": "Teatro Apollo",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/340440.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "mirko-di-florio-2027-01-06",
+   "category": "altro",
+   "title": "Mirko Di Florio",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "town": "Porto Cesareo",
+   "place": "Dune Ritual Beach Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340651.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

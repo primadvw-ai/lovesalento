@@ -27,7 +27,7 @@ const L = (o: Record<string, string>) => o[lang];
 const waHref = C.whatsapp ? `https://wa.me/${C.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(L({ it: 'Buongiorno, vi scrivo da Lovesalento per avere informazioni.', fr: 'Bonjour, je vous écris via Lovesalento pour avoir des informations.', en: 'Hello, I found you on Lovesalento and would like some information.' }))}` : '';
 const telHref = C.phone ? `tel:${C.phone.replace(/[^\d+]/g, '')}` : '';
 ---
-<Base lang={lang} title={d.title} description={d.summary} image={d.image} alternates={alternates} current="esperienze" jsonld={jsonld} noindex={d.example}>
+<Base lang={lang} title={d.seoTitle ?? d.title} description={d.seoDesc ?? d.summary} image={d.image} alternates={alternates} current="esperienze" jsonld={jsonld} noindex={d.example}>
   {premium ? (
   <>
   <div class="phero">

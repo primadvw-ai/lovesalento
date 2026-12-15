@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:47:42.455Z",
+ "updated": "2026-12-15T05:00:10.098Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -80,19 +80,6 @@
    "sourceName": "Redazione Lovesalento"
   },
   {
-   "id": "a-r-t-arte-rispetto-trasformazione-mostra-di-nuria-arezzi-performance-di-la-kol--2026-12-14",
-   "category": "cultura",
-   "title": "A.R.T. Arte Rispetto Trasformazione: mostra di Nuria Arezzi, performance di La Kol e Caterina Rizzelli presenta Il cuore a crudo",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "town": "Lecce",
-   "place": "Palazzo Turrisi, via Marco Basseo 16, dalle ore 18, ingresso libero",
-   "sponda": "lecce",
-   "url": "https://www.comune.lecce.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
-  },
-  {
    "id": "fumo-e-gli-altri-convegno-internazionale-su-nicola-fumo-maestro-della-scultura-l-2026-12-14",
    "category": "cultura",
    "title": "Fumo e gli altri: convegno internazionale su Nicola Fumo, maestro della scultura lignea della Napoli barocca",
@@ -104,19 +91,6 @@
    "url": "https://www.artworkcultura.it/",
    "source": "redazione",
    "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "la-costituzione-in-scena-2026-12-14",
-   "category": "sagra",
-   "title": "La Costituzione in scena",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "town": "Lecce",
-   "place": "Teatro Apollo",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/334867.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
   },
   {
    "id": "capolavori-variazioni-e-imitazioni-nicola-fumo-nel-salento-mostra-2026-12-15",
@@ -223,6 +197,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "uno-spettacolo-italiano-niccolo-fettarappa-e-nicola-borghesi-2026-12-17",
+   "category": "cultura",
+   "title": "Uno spettacolo italiano — Niccolò Fettarappa e Nicola Borghesi",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "town": "Campi Salentina",
+   "place": "Teatro Excelsior “Carmelo Bene”",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/340832.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "donne-che-sapevano-a-porto-cesareo-un-viaggio-nei-riti-e-nella-memoria-del-salen-2026-12-18",
    "category": "altro",
    "title": "Donne che sapevano a Porto Cesareo: un viaggio nei riti e nella memoria del Salento",
@@ -275,6 +262,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "hersi-matmuja-e-jacopo-conoci-lum-2026-12-19",
+   "category": "altro",
+   "title": "Hersi Matmuja e Jacopo Conoci – LUM",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Caprarica di Lecce",
+   "place": "Chiesa del Santissimo Crocifisso Caprarica di Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340793.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "il-padiglione-vuoto-dibattito-pubblico-2026-12-19",
    "category": "altro",
    "title": "IL PADIGLIONE VUOTO - dibattito pubblico",
@@ -284,6 +284,32 @@
    "place": "viale Gallipoli 28 Lecce",
    "sponda": "ionio",
    "url": "https://iltaccodibacco.it/puglia/eventi/340097.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "italians-do-it-better-2026-12-19",
+   "category": "altro",
+   "title": "Italians do it better",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Lecce",
+   "place": "Manifatture Knos",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340827.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "presentazione-di-cadenza-del-fiore-di-vittorio-pagano-2026-12-19",
+   "category": "cultura",
+   "title": "Presentazione di “Cadenza del fiore” di Vittorio Pagano",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Lecce",
+   "place": "Biblioteca provinciale “Nicola Bernardini” (ex Convitto Palmieri)",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340830.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -336,6 +362,19 @@
    "place": "Via Leuca Lecce",
    "sponda": "capo",
    "url": "https://iltaccodibacco.it/puglia/eventi/340384.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "stefano-saletti-e-banda-ikona-mediterranima-2026-12-20",
+   "category": "cultura",
+   "title": "Stefano Saletti e Banda Ikona – Mediterranima",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "town": "Caprarica di Lecce",
+   "place": "Chiesa del Santissimo Crocifisso Caprarica di Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340794.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -444,6 +483,45 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "maria-mazzotta-amoreamaro-2026-12-27",
+   "category": "altro",
+   "title": "Maria Mazzotta – Amoreamaro",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Caprarica di Lecce",
+   "place": "Chiesa del Santissimo Crocifisso Caprarica di Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340795.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "brancaleone-project-gradisca-2026-12-28",
+   "category": "altro",
+   "title": "Brancaleone Project – Gradisca",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "town": "Caprarica di Lecce",
+   "place": "Chiesa del Santissimo Crocifisso Caprarica di Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340796.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "francesco-d-orazio-il-violino-tra-antico-e-moderno-2026-12-29",
+   "category": "altro",
+   "title": "Francesco D’Orazio – Il violino tra antico e moderno",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "town": "Caprarica di Lecce",
+   "place": "Chiesa del Santissimo Crocifisso Caprarica di Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340797.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "leverano-il-tango-di-piazzolla-incontra-il-jazz-il-29-dicembre-arriva-tanguedia-2026-12-29",
    "category": "altro",
    "title": "Leverano, il tango di Piazzolla incontra il jazz: il 29 dicembre arriva TANGUEDIA",
@@ -457,6 +535,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "la-cantiga-de-la-serena-con-michel-godard-sta-strada-2026-12-30",
+   "category": "altro",
+   "title": "La Cantiga de la Serena con Michel Godard – Sta strada",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "town": "Calimera di Lecce",
+   "place": "Chiesa Madre Calimera di Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340799.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "le-strine-con-antonio-castrignano-rocco-nigro-e-luigi-marra-2026-12-30",
    "category": "altro",
    "title": "Le strine con Antonio Castrignanò, Rocco Nigro e Luigi Marra",
@@ -466,6 +557,19 @@
    "place": "Abbazia di Santa Maria di Cerrate",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/339016.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "presentazione-della-guida-via-francigena-nel-salento-2026-12-30",
+   "category": "cultura",
+   "title": "Presentazione della guida Via Francigena nel Salento",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "town": "Calimera di Lecce",
+   "place": "Casa dei Kalimeriti Calimera di Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340798.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -509,6 +613,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "kawabonga-party-xxxmas-tour-2027-01-02",
+   "category": "altro",
+   "title": "#Kawabonga Party XXXMAS TOUR",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "town": "Lecce",
+   "place": "Piazza Sant' Oronzo Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340821.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "dune-lab-e-alex-one-2027-01-02",
    "category": "altro",
    "title": "Dune Lab e Alex One",
@@ -518,6 +635,19 @@
    "place": "Dune Ritual Beach Porto Cesareo",
    "sponda": "ionio",
    "url": "https://iltaccodibacco.it/puglia/eventi/340649.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "marco-bardoscia-trio-the-future-is-a-sea-2027-01-02",
+   "category": "altro",
+   "title": "Marco Bardoscia Trio – The Future Is a Sea",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "town": "Lecce",
+   "place": "Complesso degli Agostiniani Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340800.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

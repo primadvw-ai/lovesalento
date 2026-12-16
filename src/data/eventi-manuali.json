@@ -1,175 +1,215 @@
 {
- "_note": "Eventi inseriti a mano dalla redazione (comunicati stampa). Restano finché la data di fine non è passata.",
- "events": [
-  {
-   "title": "I Misteri di Santa Croce",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "town": "Lecce",
-   "place": "Basilica di Santa Croce, ore 19.30",
-   "sponda": "lecce",
-   "url": "https://www.artworkcultura.it/",
-   "category": "cultura"
-  },
-  {
-   "title": "I Misteri di Santa Croce",
-   "start": "2027-01-08",
-   "end": "2027-01-08",
-   "town": "Lecce",
-   "place": "Basilica di Santa Croce, ore 19.30",
-   "sponda": "lecce",
-   "url": "https://www.artworkcultura.it/",
-   "category": "cultura"
-  },
-  {
-   "title": "I Misteri di Santa Croce",
-   "start": "2027-01-15",
-   "end": "2027-01-15",
-   "town": "Lecce",
-   "place": "Basilica di Santa Croce, ore 19.30",
-   "sponda": "lecce",
-   "url": "https://www.artworkcultura.it/",
-   "category": "cultura"
-  },
-  {
-   "title": "Cortili aperti: A colpi di tamburrello e mattarello, con lo Swit Beat Trio",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "town": "Lecce",
-   "place": "Palazzo Scarciglia, dalle ore 10",
-   "sponda": "lecce",
-   "url": "https://palazzoscarciglia.it/",
-   "category": "cultura"
-  },
-  {
-   "title": "L'Odissea di Penelope, performance di Loredana Bio per A.R.T. Arte Rispetto Trasformazione",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "town": "Lecce",
-   "place": "Palazzo Turrisi, via Marco Basseo 16, ore 21, ingresso libero",
-   "sponda": "lecce",
-   "url": "https://www.comune.lecce.it/",
-   "category": "cultura"
-  },
-  {
-   "title": "La Magia del Natale in bus: la Street Band dell'Istituto Palmieri nel centro storico",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "town": "Lecce",
-   "place": "dal Foro Boario, ore 10-12",
-   "sponda": "lecce",
-   "url": "https://www.sgmlecce.it/",
-   "category": "famiglie"
-  },
-  {
-   "title": "La Magia del Natale in bus: Linee culturali al Museo Castromediano",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "town": "Lecce",
-   "place": "Museo Castromediano, ore 17.30, prenotazione a info@iconradio.it",
-   "sponda": "lecce",
-   "url": "https://www.iconradio.it/",
-   "category": "cultura"
-  },
-  {
-   "title": "La Magia del Natale in bus, rassegna sui mezzi SGM",
-   "start": "2026-12-11",
-   "end": "2027-01-06",
-   "town": "Lecce",
-   "place": "",
-   "sponda": "lecce",
-   "url": "https://www.sgmlecce.it/",
-   "category": "famiglie"
-  },
-  {
-   "title": "Atelier d'arte aperti con l'associazione VIVA.io",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "town": "Lecce",
-   "place": "Via Eboli 30 e via Saponaro 3, ore 10-13 e 16-20",
-   "sponda": "lecce",
-   "url": "https://www.google.com/maps/search/?api=1&query=Via+Eboli+30+Lecce",
-   "category": "cultura"
-  },
-  {
-   "title": "Laboratorio di biglietti d'auguri con Caterina Micati da VIVA.io",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "town": "Lecce",
-   "place": "Associazione VIVA.io, via Eboli 30, ore 16-20",
-   "sponda": "lecce",
-   "url": "https://www.google.com/maps/search/?api=1&query=Via+Eboli+30+Lecce",
-   "category": "cultura"
-  },
-  {
-   "title": "La visita, spettacolo della Corte de' Miracoli per Stringiamoci a Corte, regia di Fabrizio Saccomanno",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "town": "Maglie",
-   "place": "Corte de' Miracoli, via Cezza 5, ore 20.45, biglietti su diyticket.it",
-   "sponda": "adriatico",
-   "url": "https://www.diyticket.it/",
-   "category": "cultura"
-  },
-  {
-   "title": "La visita, spettacolo della Corte de' Miracoli per Stringiamoci a Corte, regia di Fabrizio Saccomanno",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "town": "Maglie",
-   "place": "Corte de' Miracoli, via Cezza 5, ore 17.15, biglietti su diyticket.it",
-   "sponda": "adriatico",
-   "url": "https://www.diyticket.it/",
-   "category": "cultura"
-  },
-  {
-   "title": "A.R.T. Arte Rispetto Trasformazione: Cortili aperti con musica dal vivo, Pop Up Store e vernissage di Salvatore Galati e Fabiana Renzo",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "town": "Lecce",
-   "place": "Palazzo Turrisi, via Marco Basseo 16, dalle 10.30 alle 21, ingresso libero",
-   "sponda": "lecce",
-   "url": "https://www.comune.lecce.it/",
-   "category": "cultura"
-  },
-  {
-   "title": "Fumo e gli altri: convegno internazionale su Nicola Fumo, maestro della scultura lignea della Napoli barocca",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "town": "Lecce",
-   "place": "Antico Seminario, piazza Duomo 5, ore 9-18",
-   "sponda": "lecce",
-   "url": "https://www.artworkcultura.it/",
-   "category": "cultura"
-  },
-  {
-   "title": "Capolavori, variazioni e imitazioni: Nicola Fumo nel Salento, mostra",
-   "start": "2026-12-15",
-   "end": "2027-01-31",
-   "town": "Lecce",
-   "place": "Museo d'arte sacra, piazza Duomo, ore 9-18, ingresso con ticket LeccEcclesiae",
-   "sponda": "lecce",
-   "url": "https://www.artworkcultura.it/",
-   "category": "cultura"
-  },
-  {
-   "title": "A.R.T. Arte Rispetto Trasformazione: mostra di Nuria Arezzi, performance di La Kol e Caterina Rizzelli presenta Il cuore a crudo",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "town": "Lecce",
-   "place": "Palazzo Turrisi, via Marco Basseo 16, dalle ore 18, ingresso libero",
-   "sponda": "lecce",
-   "url": "https://www.comune.lecce.it/",
-   "category": "cultura"
-  },
-  {
-   "title": "A.R.T. Arte Rispetto Trasformazione: Sabina Blasi e Sonia Benedetti in Stereo e altri tipi",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "town": "Lecce",
-   "place": "Palazzo Turrisi, via Marco Basseo 16, ore 17",
-   "sponda": "lecce",
-   "url": "https://www.comune.lecce.it/",
-   "category": "cultura"
-  }
- ]
+  "_note": "Eventi inseriti a mano dalla redazione (comunicati stampa). Restano finché la data di fine non è passata.",
+  "events": [
+    {
+      "title": "I Misteri di Santa Croce",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "town": "Lecce",
+      "place": "Basilica di Santa Croce, ore 19.30",
+      "sponda": "lecce",
+      "url": "https://www.artworkcultura.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "I Misteri di Santa Croce",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "town": "Lecce",
+      "place": "Basilica di Santa Croce, ore 19.30",
+      "sponda": "lecce",
+      "url": "https://www.artworkcultura.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "I Misteri di Santa Croce",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "town": "Lecce",
+      "place": "Basilica di Santa Croce, ore 19.30",
+      "sponda": "lecce",
+      "url": "https://www.artworkcultura.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "Cortili aperti: A colpi di tamburrello e mattarello, con lo Swit Beat Trio",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "town": "Lecce",
+      "place": "Palazzo Scarciglia, dalle ore 10",
+      "sponda": "lecce",
+      "url": "https://palazzoscarciglia.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "L'Odissea di Penelope, performance di Loredana Bio per A.R.T. Arte Rispetto Trasformazione",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "town": "Lecce",
+      "place": "Palazzo Turrisi, via Marco Basseo 16, ore 21, ingresso libero",
+      "sponda": "lecce",
+      "url": "https://www.comune.lecce.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "La Magia del Natale in bus: la Street Band dell'Istituto Palmieri nel centro storico",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "town": "Lecce",
+      "place": "dal Foro Boario, ore 10-12",
+      "sponda": "lecce",
+      "url": "https://www.sgmlecce.it/",
+      "category": "famiglie"
+    },
+    {
+      "title": "La Magia del Natale in bus: Linee culturali al Museo Castromediano",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "town": "Lecce",
+      "place": "Museo Castromediano, ore 17.30, prenotazione a info@iconradio.it",
+      "sponda": "lecce",
+      "url": "https://www.iconradio.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "La Magia del Natale in bus, rassegna sui mezzi SGM",
+      "start": "2026-12-11",
+      "end": "2027-01-06",
+      "town": "Lecce",
+      "place": "",
+      "sponda": "lecce",
+      "url": "https://www.sgmlecce.it/",
+      "category": "famiglie"
+    },
+    {
+      "title": "Atelier d'arte aperti con l'associazione VIVA.io",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "town": "Lecce",
+      "place": "Via Eboli 30 e via Saponaro 3, ore 10-13 e 16-20",
+      "sponda": "lecce",
+      "url": "https://www.google.com/maps/search/?api=1&query=Via+Eboli+30+Lecce",
+      "category": "cultura"
+    },
+    {
+      "title": "Laboratorio di biglietti d'auguri con Caterina Micati da VIVA.io",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "town": "Lecce",
+      "place": "Associazione VIVA.io, via Eboli 30, ore 16-20",
+      "sponda": "lecce",
+      "url": "https://www.google.com/maps/search/?api=1&query=Via+Eboli+30+Lecce",
+      "category": "cultura"
+    },
+    {
+      "title": "La visita, spettacolo della Corte de' Miracoli per Stringiamoci a Corte, regia di Fabrizio Saccomanno",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "town": "Maglie",
+      "place": "Corte de' Miracoli, via Cezza 5, ore 20.45, biglietti su diyticket.it",
+      "sponda": "adriatico",
+      "url": "https://www.diyticket.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "La visita, spettacolo della Corte de' Miracoli per Stringiamoci a Corte, regia di Fabrizio Saccomanno",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "town": "Maglie",
+      "place": "Corte de' Miracoli, via Cezza 5, ore 17.15, biglietti su diyticket.it",
+      "sponda": "adriatico",
+      "url": "https://www.diyticket.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "A.R.T. Arte Rispetto Trasformazione: Cortili aperti con musica dal vivo, Pop Up Store e vernissage di Salvatore Galati e Fabiana Renzo",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "town": "Lecce",
+      "place": "Palazzo Turrisi, via Marco Basseo 16, dalle 10.30 alle 21, ingresso libero",
+      "sponda": "lecce",
+      "url": "https://www.comune.lecce.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "Fumo e gli altri: convegno internazionale su Nicola Fumo, maestro della scultura lignea della Napoli barocca",
+      "start": "2026-12-14",
+      "end": "2026-12-15",
+      "town": "Lecce",
+      "place": "Antico Seminario, piazza Duomo 5, ore 9-18",
+      "sponda": "lecce",
+      "url": "https://www.artworkcultura.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "Capolavori, variazioni e imitazioni: Nicola Fumo nel Salento, mostra",
+      "start": "2026-12-15",
+      "end": "2027-01-31",
+      "town": "Lecce",
+      "place": "Museo d'arte sacra, piazza Duomo, ore 9-18, ingresso con ticket LeccEcclesiae",
+      "sponda": "lecce",
+      "url": "https://www.artworkcultura.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "A.R.T. Arte Rispetto Trasformazione: mostra di Nuria Arezzi, performance di La Kol e Caterina Rizzelli presenta Il cuore a crudo",
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "town": "Lecce",
+      "place": "Palazzo Turrisi, via Marco Basseo 16, dalle ore 18, ingresso libero",
+      "sponda": "lecce",
+      "url": "https://www.comune.lecce.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "A.R.T. Arte Rispetto Trasformazione: Sabina Blasi e Sonia Benedetti in Stereo e altri tipi",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "town": "Lecce",
+      "place": "Palazzo Turrisi, via Marco Basseo 16, ore 17",
+      "sponda": "lecce",
+      "url": "https://www.comune.lecce.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "A.R.T. Arte Rispetto Trasformazione: Le voci di dentro, letture in diretta dalla Casa circondariale di Lecce",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "town": "Lecce",
+      "place": "Palazzo Turrisi, via Marco Basseo 16, ore 16, ingresso libero",
+      "sponda": "lecce",
+      "url": "https://www.comune.lecce.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "Cattedrali e Basiliche del Salento: presentazione del libro di Mario Cazzato e Roberto Leone per Natale a Lecce",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "town": "Lecce",
+      "place": "Palazzo Scarciglia, ore 18",
+      "sponda": "lecce",
+      "url": "https://palazzoscarciglia.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "A.R.T. Arte Rispetto Trasformazione: La passione non è violenza, serata di tango con l'Accademia Tango Tradición",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "town": "Lecce",
+      "place": "Palazzo Turrisi, via Marco Basseo 16, ore 19.30, ingresso libero",
+      "sponda": "lecce",
+      "url": "https://www.comune.lecce.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "Lo stupore della luce: le cattedrali del Salento nelle foto di Roberto Leone, mostra",
+      "start": "2026-12-18",
+      "end": "2027-01-31",
+      "town": "Lecce",
+      "place": "Palazzo Scarciglia, ore 9-18, ingresso libero",
+      "sponda": "lecce",
+      "url": "https://palazzoscarciglia.it/",
+      "category": "cultura"
+    }
+  ]
 }

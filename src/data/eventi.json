@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:50:40.112Z",
+ "updated": "2026-12-16T18:54:39.341Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -197,6 +197,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "de-natale-alla-strina-2026-12-17",
+   "category": "altro",
+   "title": "De Natale alla Strina",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "town": "Galatone",
+   "place": "Chiesa di San Sebastiano Galatone",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341039.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "salentoff-2026-il-17-dicembre-a-lecce-in-scena-the-king-is-love-di-contemporary--2026-12-17",
    "category": "sagra",
    "title": "SALENTOFF 2026: IL 17 DICEMBRE A LECCE IN SCENA THE KING IS LOVE DI CONTEMPORARY ACNE",
@@ -258,6 +271,19 @@
    "place": "Via Silvio Pellico 2 Porto Cesareo",
    "sponda": "ionio",
    "url": "https://iltaccodibacco.it/puglia/eventi/340906.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "la-resistenza-del-paesaggio-e-i-benefici-della-forma-appunti-pasoliniani-2026-12-18",
+   "category": "altro",
+   "title": "La resistenza del paesaggio e i benefici della forma: appunti pasoliniani",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "town": "Lecce",
+   "place": "Galleria Piazza Mazzini, 42 Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341063.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

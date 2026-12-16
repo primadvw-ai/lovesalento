@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:37:21.628Z",
+ "updated": "2026-12-16T03:41:54.543Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -80,19 +80,6 @@
    "sourceName": "Redazione Lovesalento"
   },
   {
-   "id": "fumo-e-gli-altri-convegno-internazionale-su-nicola-fumo-maestro-della-scultura-l-2026-12-14",
-   "category": "cultura",
-   "title": "Fumo e gli altri: convegno internazionale su Nicola Fumo, maestro della scultura lignea della Napoli barocca",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "town": "Lecce",
-   "place": "Antico Seminario, piazza Duomo 5, ore 9-18",
-   "sponda": "lecce",
-   "url": "https://www.artworkcultura.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
-  },
-  {
    "id": "capolavori-variazioni-e-imitazioni-nicola-fumo-nel-salento-mostra-2026-12-15",
    "category": "cultura",
    "title": "Capolavori, variazioni e imitazioni: Nicola Fumo nel Salento, mostra",
@@ -104,32 +91,6 @@
    "url": "https://www.artworkcultura.it/",
    "source": "redazione",
    "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "emilio-solfrizzi-e-giorgio-borghetti-falstaff-2026-12-15",
-   "category": "altro",
-   "title": "Emilio Solfrizzi e Giorgio Borghetti Falstaff",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "town": "Lecce",
-   "place": "Teatro Apollo",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/329040.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "falcone-e-borsellino-storia-di-un-dialogo-2026-12-15",
-   "category": "cultura",
-   "title": "Falcone e Borsellino – Storia di un dialogo",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "town": "Nardò",
-   "place": "Teatro Comunale",
-   "sponda": "ionio",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340488.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
   },
   {
    "id": "a-r-t-arte-rispetto-trasformazione-sabina-blasi-e-sonia-benedetti-in-stereo-e-al-2026-12-16",
@@ -249,6 +210,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "giulia-fracella-al-sixteen-aperifood-una-serata-tra-r-n-b-e-house-music-2026-12-18",
+   "category": "sagra",
+   "title": "Giulia Fracella al Sixteen Aperifood: Una Serata Tra R’n’b e House Music",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "town": "Porto Cesareo",
+   "place": "Via Silvio Pellico 2 Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340906.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "salentoff-2026-il-18-dicembre-a-lecce-chiude-la-sezione-danza-nice-to-meet-you-t-2026-12-18",
    "category": "cultura",
    "title": "SALENTOFF 2026: IL 18 DICEMBRE A LECCE CHIUDE LA SEZIONE DANZA NICE TO MEET YOU TWO, MISSHAPEN DI SARA ARIOTTI E KYDA POZZA",
@@ -258,6 +232,32 @@
    "place": "Manifatture Knos",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/340668.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "un-archivio-aperto-a-oriente-2026-12-18",
+   "category": "altro",
+   "title": "Un archivio aperto a Oriente",
+   "start": "2026-12-18",
+   "end": "2026-12-20",
+   "town": "Maglie",
+   "place": "Ex Cinema Oriente Maglie",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340940.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "federico-primiceri-al-sixteen-aperifood-un-dj-set-tra-elettronica-world-music-e--2026-12-19",
+   "category": "sagra",
+   "title": "Federico Primiceri al Sixteen Aperifood: un dj Set Tra Elettronica, World Music e Sonorità Tropicali",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Porto Cesareo",
+   "place": "Via Silvio Pellico 2 Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340907.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -310,6 +310,32 @@
    "place": "Manifatture Knos",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/340827.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "michela-proietti-presenta-di-passaggio-a-milano-2026-12-19",
+   "category": "altro",
+   "title": "Michela Proietti presenta “Di passaggio a Milano”",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Lecce",
+   "place": "Palazzo Luce Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340929.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "oggi-sposi-ippolito-chiarello-2026-12-19",
+   "category": "altro",
+   "title": "Oggi Sposi – Ippolito Chiarello",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Lecce",
+   "place": "Nasca il teatro",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340972.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -379,6 +405,32 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "jazzy-christams-trio-associazione-cromatica-chiude-l-anno-con-un-concerto-di-nat-2026-12-20",
+   "category": "cultura",
+   "title": "Jazzy Christams Trio: Associazione Cromatica chiude l'anno con un concerto di Natale a Cavallino",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "town": "Cavallino",
+   "place": "Via Gorgoni 1 Cavallino",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/340896.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "stefano-di-battista-quartet-2026-12-20",
+   "category": "cultura",
+   "title": "Stefano Di Battista Quartet",
+   "start": "2026-12-20",
+   "end": "2026-12-21",
+   "town": "Lecce",
+   "place": "Nasca il teatro",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340983.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "stefano-saletti-e-banda-ikona-mediterranima-2026-12-20",
    "category": "cultura",
    "title": "Stefano Saletti e Banda Ikona – Mediterranima",
@@ -414,6 +466,19 @@
    "place": "Teatro Paisiello",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/339603.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "note-di-luce-musiche-e-canti-popolari-della-tradizione-natalizia-2026-12-23",
+   "category": "altro",
+   "title": "NOTE DI LUCE - Musiche e canti popolari della tradizione natalizia",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "town": "Melpignano",
+   "place": "Cappella dell'Assunta in piazza San Giorgio Melpignano",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340910.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:41:54.543Z",
+ "updated": "2026-12-16T13:50:40.112Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -132,6 +132,32 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "a-r-t-arte-rispetto-trasformazione-la-passione-non-e-violenza-serata-di-tango-co-2026-12-17",
+   "category": "cultura",
+   "title": "A.R.T. Arte Rispetto Trasformazione: La passione non è violenza, serata di tango con l'Accademia Tango Tradición",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "town": "Lecce",
+   "place": "Palazzo Turrisi, via Marco Basseo 16, ore 19.30, ingresso libero",
+   "sponda": "lecce",
+   "url": "https://www.comune.lecce.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
+   "id": "a-r-t-arte-rispetto-trasformazione-le-voci-di-dentro-letture-in-diretta-dalla-ca-2026-12-17",
+   "category": "cultura",
+   "title": "A.R.T. Arte Rispetto Trasformazione: Le voci di dentro, letture in diretta dalla Casa circondariale di Lecce",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "town": "Lecce",
+   "place": "Palazzo Turrisi, via Marco Basseo 16, ore 16, ingresso libero",
+   "sponda": "lecce",
+   "url": "https://www.comune.lecce.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
    "id": "c-e-vita-finche-c-e-vita-a-lecce-una-serata-di-teatro-e-solidarieta-2026-12-17",
    "category": "cultura",
    "title": "C’è vita finché c’è vita: a Lecce una serata di teatro e solidarietà",
@@ -143,6 +169,19 @@
    "url": "https://iltaccodibacco.it/puglia/eventi/337616.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "cattedrali-e-basiliche-del-salento-presentazione-del-libro-di-mario-cazzato-e-ro-2026-12-17",
+   "category": "cultura",
+   "title": "Cattedrali e Basiliche del Salento: presentazione del libro di Mario Cazzato e Roberto Leone per Natale a Lecce",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "town": "Lecce",
+   "place": "Palazzo Scarciglia, ore 18",
+   "sponda": "lecce",
+   "url": "https://palazzoscarciglia.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
   },
   {
    "id": "confronto-su-patrimonio-musicale-e-dialogo-tra-culture-2026-12-17",
@@ -219,6 +258,32 @@
    "place": "Via Silvio Pellico 2 Porto Cesareo",
    "sponda": "ionio",
    "url": "https://iltaccodibacco.it/puglia/eventi/340906.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "lo-stupore-della-luce-le-cattedrali-del-salento-nelle-foto-di-roberto-leone-most-2026-12-18",
+   "category": "cultura",
+   "title": "Lo stupore della luce: le cattedrali del Salento nelle foto di Roberto Leone, mostra",
+   "start": "2026-12-18",
+   "end": "2027-01-31",
+   "town": "Lecce",
+   "place": "Palazzo Scarciglia, ore 9-18, ingresso libero",
+   "sponda": "lecce",
+   "url": "https://palazzoscarciglia.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
+   "id": "open-day-insieme-tra-le-righe-2026-12-18",
+   "category": "altro",
+   "title": "Open day Insieme tra le righe",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "town": "Nardò",
+   "place": "Il cantiere delle idee",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340988.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -379,6 +444,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "underground-and-below-fest-2026-special-christmas-edition-allin-cafe-2026-12-19",
+   "category": "altro",
+   "title": "UNDERGROUND AND BELOW FEST 2026 - Special Christmas Edition @ ALLin CAFÈ",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Melendugno",
+   "place": "via Tito Schipa,1 Melendugno",
+   "sponda": "adriatico",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341014.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "american-christmas-gospel-con-baltimora-gospel-singers-2026-12-20",
    "category": "altro",
    "title": "American Christmas Gospel con Baltimora Gospel Singers",
@@ -457,6 +535,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "the-last-r-o-a-d-of-2026-2026-12-20",
+   "category": "altro",
+   "title": "The Last R.O.A.D of 2026",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "town": "Lecce",
+   "place": "Alt Stazione del Gusto, Via F. Calasso 1 Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341004.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "il-sei-dita-2026-12-21",
    "category": "altro",
    "title": "Il Sei-Dita",
@@ -466,6 +557,19 @@
    "place": "Teatro Paisiello",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/339603.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "afrohall-2026-12-23",
+   "category": "altro",
+   "title": "AfroHall",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "town": "Lecce",
+   "place": "Alt Stazione del Gusto, Via F. Calasso 1 Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341003.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

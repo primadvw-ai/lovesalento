@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:54:39.341Z",
+ "updated": "2026-12-17T05:45:37.420Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -91,32 +91,6 @@
    "url": "https://www.artworkcultura.it/",
    "source": "redazione",
    "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "a-r-t-arte-rispetto-trasformazione-sabina-blasi-e-sonia-benedetti-in-stereo-e-al-2026-12-16",
-   "category": "cultura",
-   "title": "A.R.T. Arte Rispetto Trasformazione: Sabina Blasi e Sonia Benedetti in Stereo e altri tipi",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "town": "Lecce",
-   "place": "Palazzo Turrisi, via Marco Basseo 16, ore 17",
-   "sponda": "lecce",
-   "url": "https://www.comune.lecce.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "napulitanata-con-peppe-servillo-e-cristiano-califano-2026-12-16",
-   "category": "altro",
-   "title": "Napulitanata con Peppe Servillo e Cristiano Califano",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "town": "Galatone",
-   "place": "Teatro Comunale",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340594.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
   },
   {
    "id": "salentoff-2026-a-lecce-la-sezione-danza-alle-manifatture-knos-dal-16-al-18-dicem-2026-12-16",
@@ -236,6 +210,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "concerto-di-natale-del-lions-club-lecce-messapia-con-symphony-soul-e-balletto-de-2026-12-18",
+   "category": "cultura",
+   "title": "Concerto di Natale del Lions Club Lecce Messapia con Symphony & Soul e Balletto del Sud",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "town": "Lecce",
+   "place": "Teatro Apollo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341083.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "donne-che-sapevano-a-porto-cesareo-un-viaggio-nei-riti-e-nella-memoria-del-salen-2026-12-18",
    "category": "altro",
    "title": "Donne che sapevano a Porto Cesareo: un viaggio nei riti e nella memoria del Salento",
@@ -336,6 +323,19 @@
    "place": "Ex Cinema Oriente Maglie",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/340940.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "ex-libris-piccola-fiera-del-libro-e-assaggi-di-lettura-2026-12-19",
+   "category": "mercato",
+   "title": "Ex libris. Piccola fiera del libro e assaggi di lettura",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "town": "Corigliano d'Otranto",
+   "place": "Castello De' Monti",
+   "sponda": "adriatico",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341077.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -583,6 +583,19 @@
    "place": "Teatro Paisiello",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/339603.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "concerto-di-natale-la-sera-dei-miracoli-2026-12-22",
+   "category": "cultura",
+   "title": "Concerto di Natale – La sera dei miracoli",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "town": "Nardò",
+   "place": "Chiesa dell’Incoronata Nardò",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341079.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:45:37.420Z",
+ "updated": "2026-12-17T15:02:57.931Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -301,6 +301,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "rotte-mediterranee-con-rachele-andrioli-redi-hasa-rocco-nigro-e-ziad-trabelsi-2026-12-18",
+   "category": "altro",
+   "title": "Rotte Mediterranee con Rachele Andrioli, Redi Hasa, Rocco Nigro e Ziad Trabelsi",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "town": "Lecce",
+   "place": "Officine Cantelmo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341107.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "salentoff-2026-il-18-dicembre-a-lecce-chiude-la-sezione-danza-nice-to-meet-you-t-2026-12-18",
    "category": "cultura",
    "title": "SALENTOFF 2026: IL 18 DICEMBRE A LECCE CHIUDE LA SEZIONE DANZA NICE TO MEET YOU TWO, MISSHAPEN DI SARA ARIOTTI E KYDA POZZA",
@@ -323,6 +336,19 @@
    "place": "Ex Cinema Oriente Maglie",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/340940.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "convegno-futuro-geometra-tra-tradizione-e-innovazione-una-professione-protagonis-2026-12-19",
+   "category": "altro",
+   "title": "CONVEGNO \"FUTURO GEOMETRA\": TRA TRADIZIONE E INNOVAZIONE, UNA PROFESSIONE PROTAGONISTA DEL TERRITORIO",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Lecce",
+   "place": "Hotel Best Western Plus Leone di Messapia Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341100.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -518,6 +544,32 @@
    "place": "Via Gorgoni 1 Cavallino",
    "sponda": null,
    "url": "https://iltaccodibacco.it/puglia/eventi/340896.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "jazzy-christmas-trio-con-fulvio-palese-francesco-pennetta-e-andrea-rossetti-2026-12-20",
+   "category": "altro",
+   "title": "Jazzy Christmas Trio con Fulvio Palese, Francesco Pennetta e Andrea Rossetti",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "town": "Cavallino",
+   "place": "Palazzo Ducale dei Castromediano Cavallino",
+   "sponda": "capo",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341142.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "la-strina-di-natale-2026-12-20",
+   "category": "altro",
+   "title": "La Strina di Natale",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "town": "Martignano",
+   "place": "Parco Turistico Culturale Palmieri",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/341109.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:02:57.931Z",
+ "updated": "2026-12-17T20:32:54.010Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -518,6 +518,19 @@
    "place": "Teatro Apollo",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/337844.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "castri-si-prepara-a-ridere-e-cantare-con-carmine-faraco-2026-12-20",
+   "category": "altro",
+   "title": "Castrì si prepara a ridere e cantare con Carmine Faraco",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "town": "Castri di Lecce",
+   "place": "via Giovanni Vernazza Castri di Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341174.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

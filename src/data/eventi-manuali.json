@@ -210,6 +210,46 @@
       "sponda": "lecce",
       "url": "https://palazzoscarciglia.it/",
       "category": "cultura"
+    },
+    {
+      "title": "A.R.T. Arte Rispetto Trasformazione: Meditazione in Movimento per la pace, creazione di candele in cera d'api con Apiario Urbano",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "town": "Lecce",
+      "place": "Palazzo Turrisi, via Marco Basseo 16, ore 14.30, ingresso libero, prenotazione 347 6033512",
+      "sponda": "lecce",
+      "url": "https://www.comune.lecce.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "A.R.T. Arte Rispetto Trasformazione: Non è una scena, laboratorio con l'attore Giampaolo Catalano e gli studenti dei licei Palmieri e Siciliani",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "town": "Lecce",
+      "place": "Palazzo Turrisi, via Marco Basseo 16, ore 16.30, ingresso libero",
+      "sponda": "lecce",
+      "url": "https://www.comune.lecce.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "A.R.T. Arte Rispetto Trasformazione: Meditazione in Movimento per la pace, secondo laboratorio",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "town": "Lecce",
+      "place": "Palazzo Turrisi, via Marco Basseo 16, ore 18, ingresso libero",
+      "sponda": "lecce",
+      "url": "https://www.comune.lecce.it/",
+      "category": "cultura"
+    },
+    {
+      "title": "A.R.T. Arte Rispetto Trasformazione: Hair, musical della compagnia Elektra di Annamaria De Filippi",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "town": "Lecce",
+      "place": "Palazzo Turrisi, via Marco Basseo 16, ore 19, ingresso libero",
+      "sponda": "lecce",
+      "url": "https://www.comune.lecce.it/",
+      "category": "spettacoli"
     }
   ]
 }

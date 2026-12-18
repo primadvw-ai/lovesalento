@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:58:19.623Z",
+ "updated": "2026-12-18T20:29:37.083Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -249,6 +249,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "a-r-t-arte-rispetto-trasformazione-quattro-appuntamenti-2026-12-19",
+   "category": "cultura",
+   "title": "A.R.T. – Arte. Rispetto. Trasformazione. – Quattro appuntamenti",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Lecce",
+   "place": "Palazzo Turrisi-Palumbo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341402.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "a-r-t-arte-rispetto-trasformazione-hair-musical-della-compagnia-elektra-di-annam-2026-12-19",
    "category": "spettacoli",
    "title": "A.R.T. Arte Rispetto Trasformazione: Hair, musical della compagnia Elektra di Annamaria De Filippi",
@@ -286,6 +299,19 @@
    "url": "https://www.comune.lecce.it/",
    "source": "redazione",
    "sourceName": "Redazione Lovesalento"
+  },
+  {
+   "id": "cinema-cielo-con-danio-manfredini-2026-12-19",
+   "category": "cultura",
+   "title": "Cinema Cielo con Danio Manfredini",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "town": "Lecce",
+   "place": "Teatro Koreja / Cantieri Teatrali",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341378.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
   },
   {
    "id": "convegno-futuro-geometra-tra-tradizione-e-innovazione-una-professione-protagonis-2026-12-19",
@@ -340,6 +366,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "futuro-geometra-tra-tradizione-e-innovazione-2026-12-19",
+   "category": "altro",
+   "title": "Futuro Geometra: tra tradizione e innovazione",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Lecce",
+   "place": "Best Western Plus Leone di Messapia Hotel & Conference Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341381.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "gischt-it-s-all-temporary-2026-12-19",
    "category": "altro",
    "title": "Gischt – It’s all temporary",
@@ -366,6 +405,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "il-cammino-celeste-winter-con-hersi-matmuja-stefano-saletti-e-altri-artisti-2026-12-19",
+   "category": "altro",
+   "title": "Il Cammino Celeste – Winter con Hersi Matmuja, Stefano Saletti e altri artisti",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "town": "Caprarica di Lecce",
+   "place": "Chiesa del Santissimo Crocifisso Caprarica di Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341400.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "il-padiglione-vuoto-dibattito-pubblico-2026-12-19",
    "category": "altro",
    "title": "IL PADIGLIONE VUOTO - dibattito pubblico",
@@ -388,6 +440,19 @@
    "place": "Manifatture Knos",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/340827.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "le-voci-della-pietra-petra-sonante-2026-12-19",
+   "category": "altro",
+   "title": "Le voci della pietra: Petra Sonante",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Cursi",
+   "place": "Palazzo De Donno",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/341397.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -427,6 +492,19 @@
    "place": "Biblioteca provinciale “Nicola Bernardini” (ex Convitto Palmieri)",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/340830.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "red-red-flamingo-2026-12-19",
+   "category": "altro",
+   "title": "Red Red Flamingo",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Lecce",
+   "place": "Manifatture Knos",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341398.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -548,6 +626,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "la-dimora-di-babbo-natate-3a-edizione-2026-12-20",
+   "category": "altro",
+   "title": "La Dimora di BABBO NATATE - 3a edizione",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "town": "San Donato di Lecce",
+   "place": "via Roma n. 46 San Donato di Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341325.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "la-strina-di-natale-2026-12-20",
    "category": "altro",
    "title": "La Strina di Natale",
@@ -635,6 +726,32 @@
    "place": "Teatro Paisiello",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/339603.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "la-quarta-porta-lorenzo-antonazzo-2026-12-21",
+   "category": "altro",
+   "title": "La quarta porta – Lorenzo Antonazzo",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "town": "Lecce",
+   "place": "Biblioteca provinciale “Nicola Bernardini” (ex Convitto Palmieri)",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341352.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "notturno-sacro-2026-12-21",
+   "category": "altro",
+   "title": "Notturno Sacro",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "town": "Galatina",
+   "place": "Basilica di Santa Caterina d’Alessandria Galatina",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341374.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:13:29.101Z",
+ "updated": "2026-12-18T09:14:36.279Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -234,6 +234,45 @@
    "url": "https://iltaccodibacco.it/puglia/eventi/340940.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "a-r-t-arte-rispetto-trasformazione-hair-musical-della-compagnia-elektra-di-annam-2026-12-19",
+   "category": "spettacoli",
+   "title": "A.R.T. Arte Rispetto Trasformazione: Hair, musical della compagnia Elektra di Annamaria De Filippi",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Lecce",
+   "place": "Palazzo Turrisi, via Marco Basseo 16, ore 19, ingresso libero",
+   "sponda": "lecce",
+   "url": "https://www.comune.lecce.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
+   "id": "a-r-t-arte-rispetto-trasformazione-meditazione-in-movimento-per-la-pace-creazion-2026-12-19",
+   "category": "cultura",
+   "title": "A.R.T. Arte Rispetto Trasformazione: Meditazione in Movimento per la pace, creazione di candele in cera d'api con Apiario Urbano",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Lecce",
+   "place": "Palazzo Turrisi, via Marco Basseo 16, ore 14.30, ingresso libero, prenotazione 347 6033512",
+   "sponda": "lecce",
+   "url": "https://www.comune.lecce.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
+   "id": "a-r-t-arte-rispetto-trasformazione-non-e-una-scena-laboratorio-con-l-attore-giam-2026-12-19",
+   "category": "cultura",
+   "title": "A.R.T. Arte Rispetto Trasformazione: Non è una scena, laboratorio con l'attore Giampaolo Catalano e gli studenti dei licei Palmieri e Siciliani",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "town": "Lecce",
+   "place": "Palazzo Turrisi, via Marco Basseo 16, ore 16.30, ingresso libero",
+   "sponda": "lecce",
+   "url": "https://www.comune.lecce.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
   },
   {
    "id": "convegno-futuro-geometra-tra-tradizione-e-innovazione-una-professione-protagonis-2026-12-19",
@@ -728,6 +767,19 @@
    "url": "https://iltaccodibacco.it/puglia/eventi/340799.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "le-avventure-di-pinocchio-opera-contemporanea-2026-12-30",
+   "category": "cultura",
+   "title": "Le Avventure di Pinocchio, opera contemporanea",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "town": "Lecce",
+   "place": "Teatro Apollo",
+   "sponda": "lecce",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUmZCdnprZU9VeHNWcjZ6QlJQZnA5Y3dQYnJtNm01clJybnRnbTFvSFRfNzNPYnV6dEN1ZXdxdFhGbXVsU3k4QktacEllUnFMV3Q2Ym00bl9JYzdneTl4VU1oN3F2bU9qcUZtUHhNWUZ1WXVWQUJRZXU5UURZY19iajhWbTgxdXlNN1pmRFJuTi1qdUdqZ0x6ZjVfUUZ3WnllVHFZbnh6WlNHazJvX0g3VTFyVzhkYlJyN0o0Y2Y1Z0p6UVJINHNwdGVhbVJhN3M0VjZCbWUwbVpvWHpDRjU5U1NzMlRYeEh2M0tSMW9Qc3BOZFZya0JR?oc=5",
+   "source": "notizie",
+   "sourceName": "Provincia di Lecce"
   },
   {
    "id": "le-strine-con-antonio-castrignano-rocco-nigro-e-luigi-marra-2026-12-30",

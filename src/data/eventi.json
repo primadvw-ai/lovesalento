@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:29:37.083Z",
+ "updated": "2026-12-19T05:02:31.653Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -93,97 +93,6 @@
    "sourceName": "Redazione Lovesalento"
   },
   {
-   "id": "salentoff-2026-a-lecce-la-sezione-danza-alle-manifatture-knos-dal-16-al-18-dicem-2026-12-16",
-   "category": "cultura",
-   "title": "SALENTOFF 2026: A LECCE LA SEZIONE DANZA ALLE MANIFATTURE KNOS DAL 16 AL 18 DICEMBRE",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "town": "Lecce",
-   "place": "Manifatture Knos",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/338853.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "concerto-di-natale-del-lions-club-lecce-messapia-con-symphony-soul-e-balletto-de-2026-12-18",
-   "category": "cultura",
-   "title": "Concerto di Natale del Lions Club Lecce Messapia con Symphony & Soul e Balletto del Sud",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "town": "Lecce",
-   "place": "Teatro Apollo",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341083.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "donne-che-sapevano-a-porto-cesareo-un-viaggio-nei-riti-e-nella-memoria-del-salen-2026-12-18",
-   "category": "altro",
-   "title": "Donne che sapevano a Porto Cesareo: un viaggio nei riti e nella memoria del Salento",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "town": "Porto Cesareo",
-   "place": "Biblioteca Comunale Angelo Rizzello via F.sco Cilea, 32 Porto Cesareo",
-   "sponda": "ionio",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340389.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "emozioni-blu-cinema-e-fotografia-per-raccontare-il-diabete-2026-12-18",
-   "category": "cultura",
-   "title": "Emozioni Blu – cinema e fotografia per raccontare il diabete",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "town": "Martignano",
-   "place": "Parco Turistico Culturale Palmieri",
-   "sponda": null,
-   "url": "https://iltaccodibacco.it/puglia/eventi/340766.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "giulia-fracella-al-sixteen-aperifood-una-serata-tra-r-n-b-e-house-music-2026-12-18",
-   "category": "sagra",
-   "title": "Giulia Fracella al Sixteen Aperifood: Una Serata Tra R’n’b e House Music",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "town": "Porto Cesareo",
-   "place": "Via Silvio Pellico 2 Porto Cesareo",
-   "sponda": "ionio",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340906.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "la-resistenza-del-paesaggio-e-i-benefici-della-forma-appunti-pasoliniani-2026-12-18",
-   "category": "altro",
-   "title": "La resistenza del paesaggio e i benefici della forma: appunti pasoliniani",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "town": "Lecce",
-   "place": "Galleria Piazza Mazzini, 42 Lecce",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341063.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "lecce-inter-2026-12-18",
-   "category": "altro",
-   "title": "Lecce-Inter",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "town": "Lecce",
-   "place": "ore 20:45, in diretta su DAZN",
-   "sponda": "lecce",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb0luX05vOTFMdHpoS0RzNzVhaThqdXRMVW9YbjJHcV9UQkQ4aHBQWnlFbjZZZFUzUU9kVWNuYjgtMnhBSmRILVNRMGdOUTVfMmx1QTA2ZmE2d1RFWGlLLUFkaFVRaEdTQjlxTGpvbnFZXzJsSl9sNmtwNDlwSEx1RURlY1hOUzU3VFZCY2d6Z1UzYnZ6aWZYRUx5MGRCUHpmclZXd2hrMnUzLXZsczJycEpiV2VSRHZZQThNT1ZDMk5WUjVxY1B0Mi1uNTd2T0VrT1duZDM5ZWs?oc=5",
-   "source": "notizie",
-   "sourceName": "DAZN"
-  },
-  {
    "id": "lo-stupore-della-luce-le-cattedrali-del-salento-nelle-foto-di-roberto-leone-most-2026-12-18",
    "category": "cultura",
    "title": "Lo stupore della luce: le cattedrali del Salento nelle foto di Roberto Leone, mostra",
@@ -195,45 +104,6 @@
    "url": "https://palazzoscarciglia.it/",
    "source": "redazione",
    "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "open-day-insieme-tra-le-righe-2026-12-18",
-   "category": "altro",
-   "title": "Open day Insieme tra le righe",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "town": "Nardò",
-   "place": "Il cantiere delle idee",
-   "sponda": "ionio",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340988.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "rotte-mediterranee-con-rachele-andrioli-redi-hasa-rocco-nigro-e-ziad-trabelsi-2026-12-18",
-   "category": "altro",
-   "title": "Rotte Mediterranee con Rachele Andrioli, Redi Hasa, Rocco Nigro e Ziad Trabelsi",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "town": "Lecce",
-   "place": "Officine Cantelmo",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341107.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "salentoff-2026-il-18-dicembre-a-lecce-chiude-la-sezione-danza-nice-to-meet-you-t-2026-12-18",
-   "category": "cultura",
-   "title": "SALENTOFF 2026: IL 18 DICEMBRE A LECCE CHIUDE LA SEZIONE DANZA NICE TO MEET YOU TWO, MISSHAPEN DI SARA ARIOTTI E KYDA POZZA",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "town": "Lecce",
-   "place": "Manifatture Knos",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340668.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
   },
   {
    "id": "un-archivio-aperto-a-oriente-2026-12-18",

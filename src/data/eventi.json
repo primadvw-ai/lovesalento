@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:02:31.653Z",
+ "updated": "2026-12-19T14:06:09.282Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -587,6 +587,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "il-natale-che-unisce-il-lavoro-che-include-2026-12-21",
+   "category": "altro",
+   "title": "Il Natale che unisce, il lavoro che include",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "town": "Lecce",
+   "place": "Biblioteca provinciale “Nicola Bernardini” (ex Convitto Palmieri)",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341419.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "il-sei-dita-2026-12-21",
    "category": "altro",
    "title": "Il Sei-Dita",
@@ -639,6 +652,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "fimmine-donne-del-salento-tra-vista-e-resistenza-2026-12-22",
+   "category": "altro",
+   "title": "Fimmine - Donne del Salento tra vista e resistenza",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "town": "Lecce",
+   "place": "Biblioteca provinciale “Nicola Bernardini” (ex Convitto Palmieri)",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341426.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "afrohall-2026-12-23",
    "category": "altro",
    "title": "AfroHall",
@@ -648,6 +674,19 @@
    "place": "Alt Stazione del Gusto, Via F. Calasso 1 Lecce",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/341003.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "improtales-fiabe-improvvisate-2026-12-23",
+   "category": "altro",
+   "title": "ImproTales - fiabe improvvisate",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "town": "Lecce",
+   "place": "via Raffaele De Simone 7 Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341427.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

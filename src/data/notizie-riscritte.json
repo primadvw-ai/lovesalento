@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHpoczcwcy1HX1JNOVdTbDB5eWI2cG1hR09lb2RnMTVaV3BvaE0tUWdzQ3ZGSlBJb3YyMmJSOWxWeTJXLTV1UUFzQ2tlZTlMSVJqX045UFJIUUp2NVlROEdqUmloeWNnLUJHdlhBSHNBNGtuUG5IZmM4Z3M5Njd4dnYtMUFtSnBmT3g1V0JYR2xBdzY2NmZGTjNmWTVuQmpMZ0Z4cmY0di02UnRLaHRrOHVYZHVoRzBORjd0NV9NcVAzLVdNTWstcl9n?oc=5",
-   "title": "Cineterritorio al Cinelab Bertolucci di Lecce cinema e talk su conflitti, diritti, cambiamento",
-   "day": "2026-11-29",
-   "slug": "a-lecce-il-cinema-si-fa-dibattito-cineterritorio-al-cinelab-bertolucci"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeHJ3T3JDTmc5RUNVU3JPTGstZUNOS2tjNkNseW9JVjNLOGtLVXlEQXR3VG05STBZOWJvRXAzV2hTTS1nUDQ5WWFRVkdwSlR2NEE3TTk0ZUVFc3BLcEFJUlpnWUpzaE5Sb241RzVYR0xyUEJnWVN4Z1VTdEs3ODZud1RB?oc=5",
-   "title": "Torna il concorso \"Addobbiamo Salice\"",
-   "day": "2026-11-29",
-   "skipped": true
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONTBGODlleUJRNS10c2JWRnAxQjB3bnNYUldYRTlJbkxOWFRfanVmeGpJdUlJMW9EWnVCYlZwb19JTjljS3NxYVB5U2piRDN2bzJrQ0lDM01PdEk1ZThEUDZvQVFoa0lldHBMc0hnRkZvYzc1ZWdiNDlNUlVBNldmNHpHREprWGJVb2tMYmVMdEtFbkpqcHBWY3VSdV83NmVFVS1WY2ZwZFd1NHhxZkE?oc=5",
    "title": "Da Bagnolo del Salento allo spazio profondo: lo scatto della Nebulosa Cuore",
    "day": "2026-11-29",
@@ -3599,6 +3587,18 @@
    "title": "Lecce, arriva Fabio Liverani al posto di Di Francesco: accordo fino a giugno, ma con possibilità di rinnovo. I dettagli",
    "day": "2026-12-20",
    "slug": "lecce-cambio-in-panchina-liverani-subentra-a-di-francesco"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObWZJSS12M201bnRqS2ZxTERpQ19WMjUxMXI4OGNMWm9HbHVVekRkXzlfbExFMHpMaFU3d2FaR1E4V1VkMUE5M1RZbUEyZ0ZuU1NLTFJDekw4NzdNbUkycDViOERnNnR0Ym5Vc0FKQlM2LUJuTlBfbjQ3cklJT0pjaXZkd1p6Tks5?oc=5",
+   "title": "Lecce - Teatro Politeama Greco: Nabucco",
+   "day": "2026-12-20",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWjN3SFBmd0NkRUNsbkp0S2o1c0FuX2Nua25fdGFOcEJmYjRIUHZ4NDhLOTJmTHFVWGdRcEtHSFdMRWZGZ05zLXp4VVFWeHBNOC1JdlJvWHRobkZHZl80UzhvdWpTZExaRHhZVnIwSEtPQWh4SHpuNWw4T1QxYzkyYkREOUJnOFMwVnVYQW9qVlQ3QW1KQ1ZfTGROcl9ZSUFwZFHSAacBQVVfeXFMTWRQUE1JRGI4Y2NJclFleTZsd05hMnFGUnoyak0yYlpJaTNQT3diVWdycm45RE4wRUluWFNxcFBvc1p2S0V0XzMtYklhckQwSlhmUEZWVnp5LVkteWFpUzJERFgxZjNOanZQVGFmM1ZaS3VSOG1RVktvSFNuYVZOSTlZSUpoZXZ0R09IOWJZeDlHakYzN1NjLUl4Tk9UT3JFZ0hLY1lpREk?oc=5",
+   "title": "Ribaltone Lecce: via Di Francesco, Liverani in pole su Ballardini",
+   "day": "2026-12-20",
+   "failed": true
   }
  ],
  "events": [
@@ -3805,6 +3805,10 @@
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTi1kYWpsdEo1TURyRjVhWWdVb0h2Vm50X1VtRU5KbHBfZWppanltZXUxTWpXTW40N0Q0cnJFa1c4VERDRVQ0a2k0Z1VxNU8xcEM5LXdab3BxSVVKdW1jSHJ2eTFyV3E2eW10akwwdUFhM0hGdE9YcUJfbi1RcVZsTVVJVkRBdFZacFhpbmZyR1N6aXZYOFVPNQ?oc=5",
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdm1jYUNEenJZNVYyODFjY0kwXzFqMEFMT3o4VG5EZWlrVzBxa2ZPbzFneTQ0WUxUYTRTWjRTRlMtZEdyQUFmcjQ1MmNaRUJadEhOM191eGQyeThQN2s5QXliQUlacEFaSmUweHpucjRvR0ZYeVlfbHNrWjVFcmo2Ni0talAtVXdtNGJMcDdrUzJxREhIekxETDRHTUo4alBmX2Y3UVJaVQ?oc=5",
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa1p1Q25Mb09LNGs4eTFtcjM4REtNcHVLbTBfc1JJU3MyUlc3NWFPdnp0cE45UHF6WWVvaGNEM3JUNmNNMGZJLUVXLS1wVndOMk8tenNWY21uMHUzUnJZRThxY0hIZE45ektfTEFwYjNicGdBRkxvbkk4QnlsRWZXTEhMb1JQMFU5SGVJb0hrc1ZONzhDNjBXbUJVbHZiSjloRVI1b0tuU29JaFlCcVExZHdZWjFwLW8?oc=5",
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vOEVXbkR2eFZ1Szhtcnp6ZmZsNmJTLVliS3h5blRxbm1rMHFONWZPbm9IcGNsbWxEWTBPS1NSemE2RU9kY01ZdmhxV3h0T2VEZlo0QngwemRSdHBHSEpGX1VWOFBGaWh0bGZLcXdZc2hfeGxLdjlfdGhVelFIY0E?oc=5"
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vOEVXbkR2eFZ1Szhtcnp6ZmZsNmJTLVliS3h5blRxbm1rMHFONWZPbm9IcGNsbWxEWTBPS1NSemE2RU9kY01ZdmhxV3h0T2VEZlo0QngwemRSdHBHSEpGX1VWOFBGaWh0bGZLcXdZc2hfeGxLdjlfdGhVelFIY0E?oc=5",
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nMFhiS1pPMjZnSFRlY2ZIejJGSzhWWk02ZlZEMWdsNk1oSmhPUThXN285LXpHS1JqWkRRWGNzZVFYV09mcG9PbklaZTNHQWZwMUh2dFRR?oc=5",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObWZJSS12M201bnRqS2ZxTERpQ19WMjUxMXI4OGNMWm9HbHVVekRkXzlfbExFMHpMaFU3d2FaR1E4V1VkMUE5M1RZbUEyZ0ZuU1NLTFJDekw4NzdNbUkycDViOERnNnR0Ym5Vc0FKQlM2LUJuTlBfbjQ3cklJT0pjaXZkd1p6Tks5?oc=5",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWjN3SFBmd0NkRUNsbkp0S2o1c0FuX2Nua25fdGFOcEJmYjRIUHZ4NDhLOTJmTHFVWGdRcEtHSFdMRWZGZ05zLXp4VVFWeHBNOC1JdlJvWHRobkZHZl80UzhvdWpTZExaRHhZVnIwSEtPQWh4SHpuNWw4T1QxYzkyYkREOUJnOFMwVnVYQW9qVlQ3QW1KQ1ZfTGROcl9ZSUFwZFHSAacBQVVfeXFMTWRQUE1JRGI4Y2NJclFleTZsd05hMnFGUnoyak0yYlpJaTNQT3diVWdycm45RE4wRUluWFNxcFBvc1p2S0V0XzMtYklhckQwSlhmUEZWVnp5LVkteWFpUzJERFgxZjNOanZQVGFmM1ZaS3VSOG1RVktvSFNuYVZOSTlZSUpoZXZ0R09IOWJZeDlHakYzN1NjLUl4Tk9UT3JFZ0hLY1lpREk?oc=5",
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMzlUUTZOdTgyRUs5X1JvcWRaZU1LbDdzUWRKdDBDSjIyN3kyai1qajlBUHZReURxNzJsYzJFXzUyWXpLcUJoWVRJdUJsRUxDdDhRZW9iM2JPeTRXVlBPTnFsd0s2ZDBKekFHWUlyb0pTM3ZNNTRCM19XMXl4eVpiOVp2X1RwOUdUVTZfRHNQMExXZ1Nq?oc=5"
  ]
 }

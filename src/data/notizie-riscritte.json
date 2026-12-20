@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONTBGODlleUJRNS10c2JWRnAxQjB3bnNYUldYRTlJbkxOWFRfanVmeGpJdUlJMW9EWnVCYlZwb19JTjljS3NxYVB5U2piRDN2bzJrQ0lDM01PdEk1ZThEUDZvQVFoa0lldHBMc0hnRkZvYzc1ZWdiNDlNUlVBNldmNHpHREprWGJVb2tMYmVMdEtFbkpqcHBWY3VSdV83NmVFVS1WY2ZwZFd1NHhxZkE?oc=5",
-   "title": "Da Bagnolo del Salento allo spazio profondo: lo scatto della Nebulosa Cuore",
-   "day": "2026-11-29",
-   "slug": "il-cielo-di-bagnolo-del-salento-e-la-nebulosa-cuore-un-immagine-che-ar"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPelJQX3ZDUnZtdEMwbjJ0Q01faDdBd3A5WEFqTGRCNWxpMGMxa3BKMFNPUHA4ZlhoQjE2d1dENTV3TEN1OGN3cF9kR1dtaGktZFlnU1hYS0JjT2F6LS1OQ092Q2ozWWk0b0lJbFduYkpNbG5NZ0w3Z1lzc3djWFJvZW90Qm5zdDZOVkxKMVZNMkVtcUE?oc=5",
-   "title": "Lecce-Atalanta: Di Francesco prova delle varianti per sostenere gli attaccanti",
-   "day": "2026-11-29",
-   "skipped": true
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZzVQRnVveHZDcGZWTWJyWk55TkNJWHdrekpQQmZNSmRGYjhPLXlNTDc4MGVOMWl1Sld1bGtoNzhKVnZfTUVOSGJtZHNGMnlxa0Z2U3dzQmFRNzdSaTZCY2E2bjV3clF3aWQwMVJRcnMweWRyMC1XX0JLV2ZmMmgtWWRwbFlnR3B3S29oblh4aFc3eDlWNUdoVQ?oc=5",
    "title": "L’U.S. Lecce per la sensibilizzazione sul diabete di tipo 1",
    "day": "2026-11-29",
@@ -3599,6 +3587,18 @@
    "title": "Ribaltone Lecce: via Di Francesco, Liverani in pole su Ballardini",
    "day": "2026-12-20",
    "failed": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTHh1d2FwQ2E1X3B1eko2MnBzaEFTdUJNcUJOMkVTSk9uQkl6bnJ6VkpWQjV0Y0Y2UnUtX3EtakpzQWEzcFE1VzNuNFIzdkhBT1RESF9JZkNhT1MycS1tcVNGZDN4aTZULWw5djRsS1BUTVU4bXpSLWlWVHVBc2o5QUdaVnc1LTg2WEVFVEF6aVZwMnJHOHhhY21rcUczSHdxVWxyc0g5cGtBdC1NeFZQb08wM2lZb3ZHRUJ0cnJUWXB0azRqdTdkdnlNQXBfSFdTYmUxeWtrNVZXb1c0eExFNUExMlXSAeoBQVVfeXFMTUdrOEt3TVpWcXh4aUlFZkVVOW9EcW05R2J6bTAtWERXMkZlYkZKTEdQcTYzRGhYRXphd1Jad3BvaXg0bDkxZjlCMHc3THF6bk5OVGdiN21WUlRBRV9BQ1AwbTVXalJ1Q0VjRlR1UEMwVVcxeGVNYTVPRVZxN2Z2bEZleVU1MlVMc0lKQzhCY3BwT00wVnJ4bzRIR0ZCdUNza2RqODN0cUY0dE5aZzJoRllDVlpnNjVuWFJMN2YzZDJwYnl0QjNXYlBnMmRzNkQ4Slk5cFVzdmZ6SWdUYzlLV1pZZTBjWGlFdkdB?oc=5",
+   "title": "Gallipoli, Marilena Sergi nominata commissario prefettizio",
+   "day": "2026-12-20",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVDRBS3FmaUVXc21FVDF4dEtJdHdROEhjaFdsakpxVVBDOWJNN1VsblpHazF5VkRNNTZ5Mm9GU3Z1anNXazV6NFlIX01uRWxzZG9tSC1aSHdzTWpoaFVpbnFnUGZFOVFnYWhIazV0MlQtbEpkMkRncGEtTUdvQTZKUFA3Z0tYbUlYcllZdDkzN3o0NnZ6U2FZY1lrNXdUWDZYZUM5WTkxRWJFLU1sWk5j0gGuAUFVX3lxTE9BRDducU9IR1NpZE5JS3RFRUQ4d1JaTnFQcEdLd1RvVEVIRWppTU5pRkJ1dFQxaXB0aXhFb0hOVFBLUHcxRS1JWE1vcUZreDF0UTFua2ZURFJ1cDJIQmpWeGQyQnVBQUw2T1NRRU54U3VyR1Q0MXlabU9XbFQtVkhKMHQxaU5STmZjTVE5dVBTMlhhQ3NSQ1hfZUd0OEU3eGlWZ0dod0NidWw1OW8ydw?oc=5",
+   "title": "Lecce, chi sarà il nuovo allenatore: Liverani in pole, occhi anche su Ballardini e Sottil. Cannavaro è un'ipotesi",
+   "day": "2026-12-20",
+   "slug": "lecce-cerca-la-nuova-guida-tecnica-liverani-in-vantaggio"
   }
  ],
  "events": [
@@ -3809,6 +3809,10 @@
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nMFhiS1pPMjZnSFRlY2ZIejJGSzhWWk02ZlZEMWdsNk1oSmhPUThXN285LXpHS1JqWkRRWGNzZVFYV09mcG9PbklaZTNHQWZwMUh2dFRR?oc=5",
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObWZJSS12M201bnRqS2ZxTERpQ19WMjUxMXI4OGNMWm9HbHVVekRkXzlfbExFMHpMaFU3d2FaR1E4V1VkMUE5M1RZbUEyZ0ZuU1NLTFJDekw4NzdNbUkycDViOERnNnR0Ym5Vc0FKQlM2LUJuTlBfbjQ3cklJT0pjaXZkd1p6Tks5?oc=5",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWjN3SFBmd0NkRUNsbkp0S2o1c0FuX2Nua25fdGFOcEJmYjRIUHZ4NDhLOTJmTHFVWGdRcEtHSFdMRWZGZ05zLXp4VVFWeHBNOC1JdlJvWHRobkZHZl80UzhvdWpTZExaRHhZVnIwSEtPQWh4SHpuNWw4T1QxYzkyYkREOUJnOFMwVnVYQW9qVlQ3QW1KQ1ZfTGROcl9ZSUFwZFHSAacBQVVfeXFMTWRQUE1JRGI4Y2NJclFleTZsd05hMnFGUnoyak0yYlpJaTNQT3diVWdycm45RE4wRUluWFNxcFBvc1p2S0V0XzMtYklhckQwSlhmUEZWVnp5LVkteWFpUzJERFgxZjNOanZQVGFmM1ZaS3VSOG1RVktvSFNuYVZOSTlZSUpoZXZ0R09IOWJZeDlHakYzN1NjLUl4Tk9UT3JFZ0hLY1lpREk?oc=5",
-  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMzlUUTZOdTgyRUs5X1JvcWRaZU1LbDdzUWRKdDBDSjIyN3kyai1qajlBUHZReURxNzJsYzJFXzUyWXpLcUJoWVRJdUJsRUxDdDhRZW9iM2JPeTRXVlBPTnFsd0s2ZDBKekFHWUlyb0pTM3ZNNTRCM19XMXl4eVpiOVp2X1RwOUdUVTZfRHNQMExXZ1Nq?oc=5"
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMzlUUTZOdTgyRUs5X1JvcWRaZU1LbDdzUWRKdDBDSjIyN3kyai1qajlBUHZReURxNzJsYzJFXzUyWXpLcUJoWVRJdUJsRUxDdDhRZW9iM2JPeTRXVlBPTnFsd0s2ZDBKekFHWUlyb0pTM3ZNNTRCM19XMXl4eVpiOVp2X1RwOUdUVTZfRHNQMExXZ1Nq?oc=5",
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GV3pvOVlfcXROSGRGY0lhSmdibkVONlVEWnhJTzJ2Mm1oN2pSc0dGalNVN1M3enVYWGtDVVhzZ2JVc3laM1IwTzYxMG9senJUVzJsQkN0UjQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LMGE3YlpEZmUzeV9LXzdpSnc2Y3haRldMblVUZ3FubXFFR3JjTG1RYmVzeHBEa0NzdmdJY1FYVi1TSXZVNHJqbFZrVVpzLW9Od1d2NGlOLUEtRUtFSGxFazlB?oc=5",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVDRBS3FmaUVXc21FVDF4dEtJdHdROEhjaFdsakpxVVBDOWJNN1VsblpHazF5VkRNNTZ5Mm9GU3Z1anNXazV6NFlIX01uRWxzZG9tSC1aSHdzTWpoaFVpbnFnUGZFOVFnYWhIazV0MlQtbEpkMkRncGEtTUdvQTZKUFA3Z0tYbUlYcllZdDkzN3o0NnZ6U2FZY1lrNXdUWDZYZUM5WTkxRWJFLU1sWk5j0gGuAUFVX3lxTE9BRDducU9IR1NpZE5JS3RFRUQ4d1JaTnFQcEdLd1RvVEVIRWppTU5pRkJ1dFQxaXB0aXhFb0hOVFBLUHcxRS1JWE1vcUZreDF0UTFua2ZURFJ1cDJIQmpWeGQyQnVBQUw2T1NRRU54U3VyR1Q0MXlabU9XbFQtVkhKMHQxaU5STmZjTVE5dVBTMlhhQ3NSQ1hfZUd0OEU3eGlWZ0dod0NidWw1OW8ydw?oc=5",
+  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTHh1d2FwQ2E1X3B1eko2MnBzaEFTdUJNcUJOMkVTSk9uQkl6bnJ6VkpWQjV0Y0Y2UnUtX3EtakpzQWEzcFE1VzNuNFIzdkhBT1RESF9JZkNhT1MycS1tcVNGZDN4aTZULWw5djRsS1BUTVU4bXpSLWlWVHVBc2o5QUdaVnc1LTg2WEVFVEF6aVZwMnJHOHhhY21rcUczSHdxVWxyc0g5cGtBdC1NeFZQb08wM2lZb3ZHRUJ0cnJUWXB0azRqdTdkdnlNQXBfSFdTYmUxeWtrNVZXb1c0eExFNUExMlXSAeoBQVVfeXFMTUdrOEt3TVpWcXh4aUlFZkVVOW9EcW05R2J6bTAtWERXMkZlYkZKTEdQcTYzRGhYRXphd1Jad3BvaXg0bDkxZjlCMHc3THF6bk5OVGdiN21WUlRBRV9BQ1AwbTVXalJ1Q0VjRlR1UEMwVVcxeGVNYTVPRVZxN2Z2bEZleVU1MlVMc0lKQzhCY3BwT00wVnJ4bzRIR0ZCdUNza2RqODN0cUY0dE5aZzJoRllDVlpnNjVuWFJMN2YzZDJwYnl0QjNXYlBnMmRzNkQ4Slk5cFVzdmZ6SWdUYzlLV1pZZTBjWGlFdkdB?oc=5"
  ]
 }

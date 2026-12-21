@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:28:51.971Z",
+ "updated": "2026-12-21T14:26:42.798Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -119,6 +119,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "capolavori-variazioni-e-imitazioni-nicola-fumo-nel-salento-mostra-sulla-scultura-2026-12-21",
+   "category": "cultura",
+   "title": "Capolavori, variazioni e imitazioni: Nicola Fumo nel Salento, mostra sulla scultura lignea della Napoli barocca",
+   "start": "2026-12-21",
+   "end": "2027-01-31",
+   "town": "Lecce",
+   "place": "Museo d'Arte Sacra, con il biglietto LeccEcclesiae",
+   "sponda": "lecce",
+   "url": "http://www.culturalhub.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
    "id": "i-racconti-di-melagranata-fabiana-renzo-presenta-il-suo-libro-con-l-editore-luci-2026-12-21",
    "category": "cultura",
    "title": "I racconti di Melagranata: Fabiana Renzo presenta il suo libro con l'editore Luciano Pagano, rassegna A.R.T. Arte Rispetto Trasformazione",
@@ -223,6 +236,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "santa-barbara-il-risveglio-delle-storie-con-nicola-lagioia-e-carmine-tundo-canta-2026-12-22",
+   "category": "altro",
+   "title": "Santa Barbara, il risveglio delle storie con Nicola Lagioia e Carmine Tundo canta Mina",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "town": "Lecce",
+   "place": "Teatro Koreja / Cantieri Teatrali",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341590.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "afrohall-2026-12-23",
    "category": "altro",
    "title": "AfroHall",
@@ -247,6 +273,32 @@
    "url": "https://iltaccodibacco.it/puglia/eventi/341427.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "natale-a-lecce-christmas-time-for-kids-giochi-decorazioni-e-teatro-per-bambini-d-2026-12-23",
+   "category": "famiglie",
+   "title": "Natale a Lecce: Christmas Time for Kids, giochi, decorazioni e teatro per bambini dagli 8 ai 12 anni",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "town": "Lecce",
+   "place": "Palazzo Scarciglia, ore 9-13; info e prenotazioni all'info-point CulturalHub di Palazzo Scarciglia, tel. 0832 1827782",
+   "sponda": "lecce",
+   "url": "http://www.culturalhub.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
+   "id": "natale-a-lecce-lecce-romana-tour-e-lecce-barocco-tour-visite-guidate-anche-in-in-2026-12-23",
+   "category": "cultura",
+   "title": "Natale a Lecce: Lecce Romana Tour e Lecce Barocco Tour, visite guidate anche in inglese",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "town": "Lecce",
+   "place": "Partenze dall'Anfiteatro in piazza Sant'Oronzo e dal chiostro dell'antico Seminario in piazza Duomo; info e prenotazioni all'info-point CulturalHub di Palazzo Scarciglia, tel. 0832 1827782",
+   "sponda": "lecce",
+   "url": "http://www.culturalhub.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
   },
   {
    "id": "note-di-luce-musiche-e-canti-popolari-della-tradizione-natalizia-2026-12-23",
@@ -327,6 +379,32 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "francesca-romana-perrotta-in-concerto-2026-12-26",
+   "category": "cultura",
+   "title": "Francesca Romana Perrotta in concerto",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "town": "Lecce",
+   "place": "Museo Castromediano",
+   "sponda": "capo",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341593.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "natale-a-lecce-lecce-romana-tour-e-lecce-barocco-tour-visite-guidate-anche-in-in-2026-12-26",
+   "category": "cultura",
+   "title": "Natale a Lecce: Lecce Romana Tour e Lecce Barocco Tour, visite guidate anche in inglese",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "town": "Lecce",
+   "place": "Partenze dall'Anfiteatro in piazza Sant'Oronzo e dal chiostro dell'antico Seminario in piazza Duomo; info e prenotazioni all'info-point CulturalHub di Palazzo Scarciglia, tel. 0832 1827782",
+   "sponda": "lecce",
+   "url": "http://www.culturalhub.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
    "id": "nitecity-for-children-settima-edizione-2026-12-26",
    "category": "cultura",
    "title": "NiteCity for Children, settima edizione",
@@ -392,6 +470,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "natale-a-lecce-christmas-time-for-kids-giochi-decorazioni-e-teatro-per-bambini-d-2026-12-28",
+   "category": "famiglie",
+   "title": "Natale a Lecce: Christmas Time for Kids, giochi, decorazioni e teatro per bambini dagli 8 ai 12 anni",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "town": "Lecce",
+   "place": "Palazzo Scarciglia, ore 9-13; info e prenotazioni all'info-point CulturalHub di Palazzo Scarciglia, tel. 0832 1827782",
+   "sponda": "lecce",
+   "url": "http://www.culturalhub.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
    "id": "francesco-d-orazio-il-violino-tra-antico-e-moderno-2026-12-29",
    "category": "altro",
    "title": "Francesco D’Orazio – Il violino tra antico e moderno",
@@ -431,6 +522,32 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "natale-a-lecce-christmas-time-for-kids-giochi-decorazioni-e-teatro-per-bambini-d-2026-12-29",
+   "category": "famiglie",
+   "title": "Natale a Lecce: Christmas Time for Kids, giochi, decorazioni e teatro per bambini dagli 8 ai 12 anni",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "town": "Lecce",
+   "place": "Palazzo Scarciglia, ore 9-13; info e prenotazioni all'info-point CulturalHub di Palazzo Scarciglia, tel. 0832 1827782",
+   "sponda": "lecce",
+   "url": "http://www.culturalhub.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
+   "id": "natale-a-lecce-lecce-romana-tour-e-lecce-barocco-tour-visite-guidate-anche-in-in-2026-12-29",
+   "category": "cultura",
+   "title": "Natale a Lecce: Lecce Romana Tour e Lecce Barocco Tour, visite guidate anche in inglese",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "town": "Lecce",
+   "place": "Partenze dall'Anfiteatro in piazza Sant'Oronzo e dal chiostro dell'antico Seminario in piazza Duomo; info e prenotazioni all'info-point CulturalHub di Palazzo Scarciglia, tel. 0832 1827782",
+   "sponda": "lecce",
+   "url": "http://www.culturalhub.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
    "id": "la-cantiga-de-la-serena-con-michel-godard-sta-strada-2026-12-30",
    "category": "altro",
    "title": "La Cantiga de la Serena con Michel Godard – Sta strada",
@@ -468,6 +585,19 @@
    "url": "https://iltaccodibacco.it/puglia/eventi/339016.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "natale-a-lecce-christmas-time-for-kids-giochi-decorazioni-e-teatro-per-bambini-d-2026-12-30",
+   "category": "famiglie",
+   "title": "Natale a Lecce: Christmas Time for Kids, giochi, decorazioni e teatro per bambini dagli 8 ai 12 anni",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "town": "Lecce",
+   "place": "Palazzo Scarciglia, ore 9-13; info e prenotazioni all'info-point CulturalHub di Palazzo Scarciglia, tel. 0832 1827782",
+   "sponda": "lecce",
+   "url": "http://www.culturalhub.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
   },
   {
    "id": "presentazione-della-guida-via-francigena-nel-salento-2026-12-30",
@@ -700,6 +830,19 @@
    "place": "Teatro Apollo",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/322527.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "le-quattro-stagioni-di-vivaldi-in-stile-janoska-ensemble-janoska-2027-01-17",
+   "category": "altro",
+   "title": "Le quattro stagioni di Vivaldi in stile Janoska – Ensemble Janoska",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "town": "Lecce",
+   "place": "Teatro Apollo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341105.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

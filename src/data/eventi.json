@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:26:42.798Z",
+ "updated": "2026-12-21T17:52:52.629Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -427,6 +427,19 @@
    "place": "Teatro Politeama Greco",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/341457.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "francesca-romana-perrotta-in-concerto-2026-12-27",
+   "category": "cultura",
+   "title": "Francesca Romana Perrotta in concerto",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Lecce",
+   "place": "Museo Castromediano",
+   "sponda": "capo",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341593.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

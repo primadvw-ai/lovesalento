@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:39:10.052Z",
+ "updated": "2026-12-22T15:50:41.447Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -312,6 +312,32 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdzMwaVdfVlJhbmFnTktnRWxDb2tIQnRXZTJVYnl2X2MwUHJ0bDhwWHQzendrRlRGSklFRGhnQ3Z4ZFN1SGdseC12MDN6MmFBdlhSVXI2cHNycXJDUVdTVEhKa0JOUkhWZDJEZmZkbklxNVNPTDZPRllZZ21Qbkx2ZXpHVTFzWVJLMzVwYlZjU2pzbkEzOXd1c3c2bnBnM1FPQ0RxY3ZVYjRVQlo0elVFNWF0dXEzdzRha0xXZWRjZDhTWXZNbnZ1Um1QRkw3bTh5LVE?oc=5",
    "source": "notizie",
    "sourceName": "Comune di Lecce"
+  },
+  {
+   "id": "oh-baby-blues-simona-cleopazzo-con-reading-di-angela-albanese-2026-12-26",
+   "category": "famiglie",
+   "title": "OH BABY BLUES! – Simona Cleopazzo con reading di Angela Albanese",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "town": "Lecce",
+   "place": "Fondo Verri",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341675.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "santo-stefano-al-sixteen-aperifood-in-consolle-el-riel-tra-ritmi-urban-e-sonorit-2026-12-26",
+   "category": "sagra",
+   "title": "Santo Stefano al Sixteen Aperifood: in Consolle el Riel Tra Ritmi Urban e Sonorità Elettroniche",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "town": "Porto Cesareo",
+   "place": "via Silvio Pellico 2 Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341728.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
   },
   {
    "id": "archeologia-leggende-e-bagni-sonori-per-vespri-di-music-platform-2026-12-27",
@@ -661,6 +687,19 @@
    "place": "Teatro Apollo",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/339652.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "la-befana-arriva-al-gamezone-lecce-2027-01-05",
+   "category": "altro",
+   "title": "La Befana Arriva al Gamezone Lecce",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "town": "Lecce",
+   "place": "Via Siracusa 12/14 Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341722.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

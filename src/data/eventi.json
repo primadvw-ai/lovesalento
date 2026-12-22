@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:52:52.629Z",
+ "updated": "2026-12-22T06:39:10.052Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -93,32 +93,6 @@
    "sourceName": "Redazione Lovesalento"
   },
   {
-   "id": "stefano-di-battista-quartet-2026-12-20",
-   "category": "cultura",
-   "title": "Stefano Di Battista Quartet",
-   "start": "2026-12-20",
-   "end": "2026-12-21",
-   "town": "Lecce",
-   "place": "Nasca il teatro",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340983.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "notturno-sacro-il-buio-del-solstizio-d-inverno-illumina-l-arte-della-basilica-di-2026-12-21",
-   "category": "cultura",
-   "title": "\"NOTTURNO SACRO\". Il buio del Solstizio d’Inverno illumina l’arte della Basilica di Santa Caterina d’Alessandria",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "town": "Galatina",
-   "place": "centro storico Galatina",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341306.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
    "id": "capolavori-variazioni-e-imitazioni-nicola-fumo-nel-salento-mostra-sulla-scultura-2026-12-21",
    "category": "cultura",
    "title": "Capolavori, variazioni e imitazioni: Nicola Fumo nel Salento, mostra sulla scultura lignea della Napoli barocca",
@@ -128,84 +102,6 @@
    "place": "Museo d'Arte Sacra, con il biglietto LeccEcclesiae",
    "sponda": "lecce",
    "url": "http://www.culturalhub.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "i-racconti-di-melagranata-fabiana-renzo-presenta-il-suo-libro-con-l-editore-luci-2026-12-21",
-   "category": "cultura",
-   "title": "I racconti di Melagranata: Fabiana Renzo presenta il suo libro con l'editore Luciano Pagano, rassegna A.R.T. Arte Rispetto Trasformazione",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "town": "Lecce",
-   "place": "Palazzo Turrisi, via Marco Basseo 16, ore 19, ingresso libero",
-   "sponda": "lecce",
-   "url": "https://www.comune.lecce.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "il-natale-che-unisce-il-lavoro-che-include-2026-12-21",
-   "category": "altro",
-   "title": "Il Natale che unisce, il lavoro che include",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "town": "Lecce",
-   "place": "Biblioteca provinciale “Nicola Bernardini” (ex Convitto Palmieri)",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341419.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "il-sei-dita-2026-12-21",
-   "category": "altro",
-   "title": "Il Sei-Dita",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "town": "Lecce",
-   "place": "Teatro Paisiello",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/339603.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "la-quarta-porta-lorenzo-antonazzo-2026-12-21",
-   "category": "altro",
-   "title": "La quarta porta – Lorenzo Antonazzo",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "town": "Lecce",
-   "place": "Biblioteca provinciale “Nicola Bernardini” (ex Convitto Palmieri)",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341352.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "notturno-sacro-2026-12-21",
-   "category": "altro",
-   "title": "Notturno Sacro",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "town": "Galatina",
-   "place": "Basilica di Santa Caterina d’Alessandria Galatina",
-   "sponda": "ionio",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341374.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "prendi-fiato-laboratorio-di-respiro-e-consapevolezza-vocale-con-carla-guido-rass-2026-12-21",
-   "category": "cultura",
-   "title": "Prendi fiato: laboratorio di respiro e consapevolezza vocale con Carla Guido, rassegna A.R.T. Arte Rispetto Trasformazione",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "town": "Lecce",
-   "place": "Palazzo Turrisi, via Marco Basseo 16, ore 18.30, ingresso libero",
-   "sponda": "lecce",
-   "url": "https://www.comune.lecce.it/",
    "source": "redazione",
    "sourceName": "Redazione Lovesalento"
   },
@@ -416,6 +312,19 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdzMwaVdfVlJhbmFnTktnRWxDb2tIQnRXZTJVYnl2X2MwUHJ0bDhwWHQzendrRlRGSklFRGhnQ3Z4ZFN1SGdseC12MDN6MmFBdlhSVXI2cHNycXJDUVdTVEhKa0JOUkhWZDJEZmZkbklxNVNPTDZPRllZZ21Qbkx2ZXpHVTFzWVJLMzVwYlZjU2pzbkEzOXd1c3c2bnBnM1FPQ0RxY3ZVYjRVQlo0elVFNWF0dXEzdzRha0xXZWRjZDhTWXZNbnZ1Um1QRkw3bTh5LVE?oc=5",
    "source": "notizie",
    "sourceName": "Comune di Lecce"
+  },
+  {
+   "id": "archeologia-leggende-e-bagni-sonori-per-vespri-di-music-platform-2026-12-27",
+   "category": "altro",
+   "title": "Archeologia, leggende e bagni sonori per Vespri di Music Platform",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Acaya",
+   "place": "Castello di Acaya",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/341635.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
   },
   {
    "id": "bubbles-revolution-con-marco-zoppi-e-rolanda-sabaliauskaite-2026-12-27",
@@ -717,6 +626,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "concerto-di-capodanno-2027-01-04",
+   "category": "cultura",
+   "title": "CONCERTO DI CAPODANNO",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "town": "Lecce",
+   "place": "Teatro Apollo Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341650.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "concerto-di-capodanno-orchestra-filarmonica-pugliese-giovanni-minafra-2027-01-04",
    "category": "cultura",
    "title": "Concerto di Capodanno – Orchestra Filarmonica Pugliese, Giovanni Minafra",
@@ -973,6 +895,19 @@
    "place": "Teatro Tenda-Melograni Martino Monteroni di Lecce",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/333215.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "giulio-scarpati-e-amanda-sandrelli-cari-genitori-2027-02-18",
+   "category": "altro",
+   "title": "Giulio Scarpati e Amanda Sandrelli Cari Genitori",
+   "start": "2027-02-18",
+   "end": "2027-02-18",
+   "town": "Lecce",
+   "place": "Teatro Apollo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/329045.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   }

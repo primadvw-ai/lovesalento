@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:50:41.447Z",
+ "updated": "2026-12-22T21:26:01.438Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -392,6 +392,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "kids-festival-del-teatro-e-delle-arti-per-le-nuove-generazioni-2026-12-27",
+   "category": "cultura",
+   "title": "Kids – Festival del teatro e delle arti per le nuove generazioni",
+   "start": "2026-12-27",
+   "end": "2027-01-06",
+   "town": "Lecce",
+   "place": "Teatro Apollo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341767.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "maria-mazzotta-amoreamaro-2026-12-27",
    "category": "altro",
    "title": "Maria Mazzotta – Amoreamaro",
@@ -414,6 +427,19 @@
    "place": "Chiesa del Santissimo Crocifisso Caprarica di Lecce",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/340796.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "brindisi-musicale-di-natale-con-la-sbandas-2026-12-28",
+   "category": "cultura",
+   "title": "Brindisi musicale di Natale con la SBANDAS",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "town": "Copertino",
+   "place": "Cantina CUPERTINUM Copertino",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341742.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -570,6 +596,19 @@
    "place": "Piazza Salandra Nardò",
    "sponda": "ionio",
    "url": "https://iltaccodibacco.it/puglia/eventi/340564.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "concerto-di-fine-anno-dell-orchestra-sinfonica-di-lecce-e-del-salento-oles-2026-12-31",
+   "category": "cultura",
+   "title": "Concerto di fine anno dell’Orchestra Sinfonica di Lecce e del Salento – OLES",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "town": "Lecce",
+   "place": "Teatro Apollo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341732.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

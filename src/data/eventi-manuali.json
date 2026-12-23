@@ -350,6 +350,26 @@
       "sponda": "lecce",
       "url": "http://www.culturalhub.it/",
       "category": "cultura"
+    },
+    {
+      "title": "Vite incrociate: degustazione guidata con le Donne del Vino di Puglia e Campania, rassegna A.R.T.",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "town": "Lecce",
+      "place": "Palazzo Turrisi, Biblioteca del Mezzogiorno, via Marco Basseo 16, ore 17-20, ingresso libero",
+      "sponda": "lecce",
+      "url": "https://www.comune.lecce.it/",
+      "category": "sagra"
+    },
+    {
+      "title": "Lo stupore della luce: le cattedrali e le basiliche del Salento nelle foto di Roberto Leone",
+      "start": "2026-12-21",
+      "end": "2027-01-31",
+      "town": "Lecce",
+      "place": "Palazzo Scarciglia, ore 9-18, ingresso libero",
+      "sponda": "lecce",
+      "url": "http://www.culturalhub.it/",
+      "category": "cultura"
     }
   ]
 }

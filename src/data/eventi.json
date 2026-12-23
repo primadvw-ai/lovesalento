@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:53:56.312Z",
+ "updated": "2026-12-23T09:42:31.365Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -106,6 +106,19 @@
    "sourceName": "Redazione Lovesalento"
   },
   {
+   "id": "lo-stupore-della-luce-le-cattedrali-e-le-basiliche-del-salento-nelle-foto-di-rob-2026-12-21",
+   "category": "cultura",
+   "title": "Lo stupore della luce: le cattedrali e le basiliche del Salento nelle foto di Roberto Leone",
+   "start": "2026-12-21",
+   "end": "2027-01-31",
+   "town": "Lecce",
+   "place": "Palazzo Scarciglia, ore 9-18, ingresso libero",
+   "sponda": "lecce",
+   "url": "http://www.culturalhub.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
    "id": "afrohall-2026-12-23",
    "category": "altro",
    "title": "AfroHall",
@@ -169,6 +182,19 @@
    "url": "https://iltaccodibacco.it/puglia/eventi/340910.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "vite-incrociate-degustazione-guidata-con-le-donne-del-vino-di-puglia-e-campania--2026-12-23",
+   "category": "sagra",
+   "title": "Vite incrociate: degustazione guidata con le Donne del Vino di Puglia e Campania, rassegna A.R.T.",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "town": "Lecce",
+   "place": "Palazzo Turrisi, Biblioteca del Mezzogiorno, via Marco Basseo 16, ore 17-20, ingresso libero",
+   "sponda": "lecce",
+   "url": "https://www.comune.lecce.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
   },
   {
    "id": "leonardo-de-paolis-2026-12-24",

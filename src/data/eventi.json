@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:26:01.438Z",
+ "updated": "2026-12-23T05:53:56.312Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -104,45 +104,6 @@
    "url": "http://www.culturalhub.it/",
    "source": "redazione",
    "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "concerto-di-natale-la-sera-dei-miracoli-2026-12-22",
-   "category": "cultura",
-   "title": "Concerto di Natale – La sera dei miracoli",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "town": "Nardò",
-   "place": "Chiesa dell’Incoronata Nardò",
-   "sponda": "ionio",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341079.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "fimmine-donne-del-salento-tra-vista-e-resistenza-2026-12-22",
-   "category": "altro",
-   "title": "Fimmine - Donne del Salento tra vista e resistenza",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "town": "Lecce",
-   "place": "Biblioteca provinciale “Nicola Bernardini” (ex Convitto Palmieri)",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341426.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "santa-barbara-il-risveglio-delle-storie-con-nicola-lagioia-e-carmine-tundo-canta-2026-12-22",
-   "category": "altro",
-   "title": "Santa Barbara, il risveglio delle storie con Nicola Lagioia e Carmine Tundo canta Mina",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "town": "Lecce",
-   "place": "Teatro Koreja / Cantieri Teatrali",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341590.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
   },
   {
    "id": "afrohall-2026-12-23",

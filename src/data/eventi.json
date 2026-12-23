@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:45:55.629Z",
+ "updated": "2026-12-23T21:18:34.345Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -440,6 +440,19 @@
    "place": "Chiesa del Santissimo Crocifisso Caprarica di Lecce",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/340795.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "a-san-cesario-l-anno-del-presepe-di-raffaele-gorgoni-2026-12-28",
+   "category": "altro",
+   "title": "A San Cesario L’ANNO DEL PRESEPE di Raffaele Gorgoni",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "town": "San Cesario di Lecce",
+   "place": "Chiesa di San Rocco, Via Dante San Cesario di Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341856.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:42:31.365Z",
+ "updated": "2026-12-23T15:45:55.629Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -327,6 +327,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "aperitivo-in-musica-al-sixteen-aperifood-domenica-il-dj-set-di-paoma-tra-tech-ho-2026-12-27",
+   "category": "sagra",
+   "title": "Aperitivo in Musica al Sixteen Aperifood: Domenica il dj Set di Paoma Tra Tech House e Afro House",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Porto Cesareo",
+   "place": "Via Silvio Pellico 2 Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341779.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "archeologia-leggende-e-bagni-sonori-per-vespri-di-music-platform-2026-12-27",
    "category": "altro",
    "title": "Archeologia, leggende e bagni sonori per Vespri di Music Platform",
@@ -336,6 +349,19 @@
    "place": "Castello di Acaya",
    "sponda": null,
    "url": "https://iltaccodibacco.it/puglia/eventi/341635.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "briciole-il-gran-ventriloquini-con-max-pederzoli-2026-12-27",
+   "category": "altro",
+   "title": "Briciole – Il gran ventriloquini con Max Pederzoli",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Collepasso",
+   "place": "Teatro Auditorium della Scuola Primaria Collepasso",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/341846.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -362,6 +388,19 @@
    "place": "Museo Castromediano",
    "sponda": "capo",
    "url": "https://iltaccodibacco.it/puglia/eventi/341593.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "il-cammino-celeste-winter-con-maria-mazzotta-brancaleone-project-e-francesco-d-o-2026-12-27",
+   "category": "altro",
+   "title": "Il Cammino Celeste – Winter con Maria Mazzotta, Brancaleone Project e Francesco D’Orazio",
+   "start": "2026-12-27",
+   "end": "2026-12-29",
+   "town": "Caprarica di Lecce",
+   "place": "Chiesa del Santissimo Crocifisso Caprarica di Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341849.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -431,6 +470,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "maledette-le-diverse-dal-xvii-secolo-ai-giorni-nostri-presentazione-del-libro-2026-12-28",
+   "category": "cultura",
+   "title": "Maledette. Le diverse dal XVII secolo ai giorni nostri – Presentazione del libro",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "town": "Lecce",
+   "place": "Libreria Palmieri",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341825.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "natale-a-lecce-christmas-time-for-kids-giochi-decorazioni-e-teatro-per-bambini-d-2026-12-28",
    "category": "famiglie",
    "title": "Natale a Lecce: Christmas Time for Kids, giochi, decorazioni e teatro per bambini dagli 8 ai 12 anni",
@@ -442,6 +494,32 @@
    "url": "http://www.culturalhub.it/",
    "source": "redazione",
    "sourceName": "Redazione Lovesalento"
+  },
+  {
+   "id": "pallida-cavtat-mayakovskij-e-agit-2026-12-28",
+   "category": "altro",
+   "title": "Pallida Cavtat, Mayakovskij e Agit",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "town": "Lecce",
+   "place": "Officine Cantelmo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341832.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "presentazione-che-sapore-ha-la-felicita-di-fabiana-salsi-2026-12-28",
+   "category": "cultura",
+   "title": "Presentazione \"Che sapore ha la felicità?\" di Fabiana Salsi",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "town": "Lecce",
+   "place": "Chiostro dei Domenicani",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341799.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
   },
   {
    "id": "francesco-d-orazio-il-violino-tra-antico-e-moderno-2026-12-29",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:18:34.345Z",
+ "updated": "2026-12-24T05:57:42.970Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -115,84 +115,6 @@
    "place": "Palazzo Scarciglia, ore 9-18, ingresso libero",
    "sponda": "lecce",
    "url": "http://www.culturalhub.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "afrohall-2026-12-23",
-   "category": "altro",
-   "title": "AfroHall",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "town": "Lecce",
-   "place": "Alt Stazione del Gusto, Via F. Calasso 1 Lecce",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341003.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "improtales-fiabe-improvvisate-2026-12-23",
-   "category": "altro",
-   "title": "ImproTales - fiabe improvvisate",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "town": "Lecce",
-   "place": "via Raffaele De Simone 7 Lecce",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341427.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "natale-a-lecce-christmas-time-for-kids-giochi-decorazioni-e-teatro-per-bambini-d-2026-12-23",
-   "category": "famiglie",
-   "title": "Natale a Lecce: Christmas Time for Kids, giochi, decorazioni e teatro per bambini dagli 8 ai 12 anni",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "town": "Lecce",
-   "place": "Palazzo Scarciglia, ore 9-13; info e prenotazioni all'info-point CulturalHub di Palazzo Scarciglia, tel. 0832 1827782",
-   "sponda": "lecce",
-   "url": "http://www.culturalhub.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "natale-a-lecce-lecce-romana-tour-e-lecce-barocco-tour-visite-guidate-anche-in-in-2026-12-23",
-   "category": "cultura",
-   "title": "Natale a Lecce: Lecce Romana Tour e Lecce Barocco Tour, visite guidate anche in inglese",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "town": "Lecce",
-   "place": "Partenze dall'Anfiteatro in piazza Sant'Oronzo e dal chiostro dell'antico Seminario in piazza Duomo; info e prenotazioni all'info-point CulturalHub di Palazzo Scarciglia, tel. 0832 1827782",
-   "sponda": "lecce",
-   "url": "http://www.culturalhub.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "note-di-luce-musiche-e-canti-popolari-della-tradizione-natalizia-2026-12-23",
-   "category": "altro",
-   "title": "NOTE DI LUCE - Musiche e canti popolari della tradizione natalizia",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "town": "Melpignano",
-   "place": "Cappella dell'Assunta in piazza San Giorgio Melpignano",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340910.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "vite-incrociate-degustazione-guidata-con-le-donne-del-vino-di-puglia-e-campania--2026-12-23",
-   "category": "sagra",
-   "title": "Vite incrociate: degustazione guidata con le Donne del Vino di Puglia e Campania, rassegna A.R.T.",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "town": "Lecce",
-   "place": "Palazzo Turrisi, Biblioteca del Mezzogiorno, via Marco Basseo 16, ore 17-20, ingresso libero",
-   "sponda": "lecce",
-   "url": "https://www.comune.lecce.it/",
    "source": "redazione",
    "sourceName": "Redazione Lovesalento"
   },

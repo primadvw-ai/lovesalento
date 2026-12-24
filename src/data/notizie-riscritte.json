@@ -1,12 +1,6 @@
 {
  "items": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORzhWcUNHRkZXNzVCU3RDamxZZDBsbHhHZ1hjaUhKNEFDVWtFNVBqRExqV2UxbFExaUJJSlp3aldZZWVHbzlwQTRzNGRVano5dnpWVV9pZjFHRlVwa1NHR2s2eGp1WkI2ZzJfWE9jcjQycG1XcE5ETWxyQzl4bm11TUc4dWtQZEhQU3ZQTHlqWlp6cE42Vk95VXZRTWhYTHFtb1VZ?oc=5",
-   "title": "Il Lecce paga un avvio da incubo, l’Atalanta vince 2-1 al Via del Mare",
-   "day": "2026-11-30",
-   "skipped": true
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb0kyRVlqWG9RNVVqekViNHY3Y29ZYm04ZXllSnYtMHp2TmJRTUVUSjU2SFE3N0Jpa2VIQUdjQkZlUzZCOUJVbEVnd3dYVTJraW9GRm1tTUtXOUtlTjJyaHhaQlVQVkZLV0E1clE2dHE5Mm5oVEVHNGRUZWJPelFMdy0tazMtcUJOVHY4Q1pXT20zMjVJNVZ2S214emhtYVB6?oc=5",
    "title": "L'Atalanta vince 2-1 a Lecce, Kessie sbaglia un rigore",
    "day": "2026-11-30",
@@ -3599,6 +3593,12 @@
    "title": "Lecce, prosegue la caccia al nuovo tecnico: sfuma Cannavaro, la nuova idea è Stankovic",
    "day": "2026-12-23",
    "slug": "panchina-del-lecce-spunta-il-nome-di-stankovic"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOWxFbUZQMmRmSjFVRjRmUUlzZ2pGRUtJSnN2YlIyR0U2Tm9lZDZ5YVJFM3hsaWw4NnNwYU5GWGxxQmhnQy1vaXRkWTYyc0ozZWJaSGxXMmZmWkNkYlBvcm00d2tabzh1S2F1WjJQSl9pd1JSc2phUzJNbU5QWW5BVU9iRnJYcVlOTnFCT1ZqNk96cGlja0lTTlNacGNDWXNJdnRnVnc5TWl4OXpsakNZTk0tVk1lUlVEOVdiQnZuU1RFeVJweGpNOGViaVNzQUIxT2ZvbkRWMER4SEtYSWdSb2xzUEhzVmk2dVRsMm82YnRZTjA1d0ZaSw?oc=5",
+   "title": "Arrivano Le avventure di Pinocchio al Teatro Apollo di Lecce: il 30 dicembre in scena l’opera contemporanea che incanterà grandi e piccoli – Provincia di Lecce",
+   "day": "2026-12-24",
+   "slug": "lecce-pinocchio-diventa-opera-appuntamento-all-apollo-il-30-dicembre"
   }
  ],
  "events": [
@@ -3886,6 +3886,7 @@
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XbGtmTnJqQkdGN0l1aEppb0xyM0tudkRBRm4zYjRaZkd1NWoyRzItOVZmdEhSSWk5Sl9NbllLYTA3bS1kLUVmMzY1X201V3c5N3JLZmRCaU1NbThCcnRxSA?oc=5",
   "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWUNSUHE2UUlvajBsMmI5VHZYM2FHcmpmZlJHNjZhanhmaW5ZOG1nY0xJZGNnZktBQW5mdTNoaXFwZmYxOTlDaHFsX21PRk42QXpTZjFVRlBBdG5ITDJjQnlZdHF2S3Q4dGlxRmhGREVlNGxwSzJZdzEwVVNIY2kxVTVYZUpKdENfVmlHMjJrcXlBeFk5VWZoc25rZHloVmpEanUxdzdfeERyVmRaREdwZlNfUUc2WDJsMXQyM201Qi0wNmp6OWFxRTNoVVRjZHNtc2J6V0ppRmRwa1prRXlxcVcwZ1o2QVVuaGfSAegBQVVfeXFMTkxHdnpDRkJaWUNRMzFpZGktZzA1cFBfTkFuQWlBWXRqTU9sRHBBdklQOWRlUDVvTDVPX090SjJFQ3Y5aERWNWdtUE5qRGd5ZVk1enpZQy1xRkZXOEF6OEo5dnBtTVUyenVqeWFfVFVyenpjbnUyaUQzN2RGdEhIRWlPUzMzZjlxZ1ZCWW5nbmZ6VDJSeEZ2WXRvVzdKVnpoSmtKMmdwbl9sTG94UGpIdE56R1k3WktKbllIR2MwdXRsZ0J0M1dOR3RWMW1Rb1ZCMTVROXI3TkQyeGdEQjdzY1NVNjdRZkVDNw?oc=5",
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS2FHTGhaZExtWlBzeThBOEpfZjFSZW5vbUMtT08xVElybFZvcnVhS3JjTlg2dDBIMkVpQXhRQkJzTDZtd1NJLWlrd2FVWVlmbU9sN1I5THdxUnFXYWlrT1RhMm9kYzB3SGM3NlJRa3RZVFRVWmlTMkpCdDUxeDMtelhCN0pNWjRLOG5mVlUwVWg4d9IBlwFBVV95cUxPcGg2SkJvNjBFaWFsaXd1QmdSTEtMS2t3VzV4M3RuUkNrWjV5cTA0djBzcnpuRlhreFlzdmNRQlUzbW5SS2ZPYngxTnhQNVpfNkRjMWptd00wRVVMNnVUOTVGS2s5SFdCNXNBRktta1BXM212VVN0dTBFSXkzRjNLT3hHeEQ4VXU4STJCd0lxdkZITEtaY21j?oc=5",
-  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOGdLWkVKNS0xLThOUk9XSE1ucVdXNlFJa1FaMGJXcDVSckxiSGtnV2RZbEJqTmR4bXJVem5ZMjhieHZ5X1phZWdqYUhwUVdpdXIyLTh3TnJXZ3BTazBnYjlxS1NuNkxzNnlzTjRzaVdyaXVtZHJDSXotWFF0aUs5aXg0SDFFR01DS2J1RDNOZFcyd3dCVVA1a3B2QnYzNjd0bUszUkhsQXlXQV90TVp5ZjNpLU5tNUJWaS1KS1lMUm1KcDgxdG9FR0hfc0RKaGhBZzhjYWxKY2FYb2JmMlR4X2h1NnM1Z9IB6wFBVV95cUxORXl1ZjVHVWI5THljZTdBYlg2UEJqWm1pajAwTEQ2cERQa3dtXzBSTm1sNGtqYjRwUFU4Zng2QnZKcVZGVGx1N3VZS3hXRVhaSVlrenZlb2I5WjV5TXlXWkhISGJ5OGVZZkxOb20zZHlTZU5VWFg2d0xYT0lvSjc3enB1T19PN09uOHdpNUkwYVBwZUVKNW5rNjNtNU5DcnZpb29fV3NJeEhnV280bzBQcmQ0WFpFME85UU82U2w2TVVsVUYtSnhRTmltbk1GUnJjdEVvZTc4YTRxMFI5WnF0NllYQjdJNjNCVDlr?oc=5"
+  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOGdLWkVKNS0xLThOUk9XSE1ucVdXNlFJa1FaMGJXcDVSckxiSGtnV2RZbEJqTmR4bXJVem5ZMjhieHZ5X1phZWdqYUhwUVdpdXIyLTh3TnJXZ3BTazBnYjlxS1NuNkxzNnlzTjRzaVdyaXVtZHJDSXotWFF0aUs5aXg0SDFFR01DS2J1RDNOZFcyd3dCVVA1a3B2QnYzNjd0bUszUkhsQXlXQV90TVp5ZjNpLU5tNUJWaS1KS1lMUm1KcDgxdG9FR0hfc0RKaGhBZzhjYWxKY2FYb2JmMlR4X2h1NnM1Z9IB6wFBVV95cUxORXl1ZjVHVWI5THljZTdBYlg2UEJqWm1pajAwTEQ2cERQa3dtXzBSTm1sNGtqYjRwUFU4Zng2QnZKcVZGVGx1N3VZS3hXRVhaSVlrenZlb2I5WjV5TXlXWkhISGJ5OGVZZkxOb20zZHlTZU5VWFg2d0xYT0lvSjc3enB1T19PN09uOHdpNUkwYVBwZUVKNW5rNjNtNU5DcnZpb29fV3NJeEhnV280bzBQcmQ0WFpFME85UU82U2w2TVVsVUYtSnhRTmltbk1GUnJjdEVvZTc4YTRxMFI5WnF0NllYQjdJNjNCVDlr?oc=5",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVExmejRaaDMzSjRfU2dZZjhVZjB2UEl5SXhEZHhoUndRc1dEYzBNNG1BdE9RdGpycW9GeExZNTVBUTkwQ2NNdXJHZ3l2MllRWGpCT0E3al9xVE45LUdnRV91dDNxejZMNjIxdnVxbDlRWlFXSV9zYmYyem9aRGx0c2s5cUQ3aHZiWlVQUkpyQWlFYTlpN0tVenJyQThLakRzT01ucU9ucHNQN1VfZld0VFBJQQ?oc=5"
  ]
 }

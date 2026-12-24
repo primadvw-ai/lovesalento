@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:57:42.970Z",
+ "updated": "2026-12-24T15:40:21.768Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -158,6 +158,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "a-surbo-il-concerto-del-coro-gospel-a-m-family-griffato-epmusic-2026-12-26",
+   "category": "cultura",
+   "title": "A Surbo il concerto del coro gospel A.M. Family griffato EpMusic",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "town": "Surbo",
+   "place": "Parrocchia Santa Maria del Popolo Surbo",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/341896.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "armonia-con-cesare-dell-anna-giro-di-banda-e-cassarmonica-choreography-2026-12-26",
    "category": "cultura",
    "title": "Armonia con Cesare Dell’Anna, Giro di Banda e Cassarmonica Choreography",
@@ -249,6 +262,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "al-mercatino-delle-arti-e-delle-etnie-arriva-elettro-mascarimiri-2026-12-27",
+   "category": "mercato",
+   "title": "Al Mercatino delle Arti e delle Etnie arriva Elettro Mascarimiri",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Lecce",
+   "place": "via Aldo Moro Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341895.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "aperitivo-in-musica-al-sixteen-aperifood-domenica-il-dj-set-di-paoma-tra-tech-ho-2026-12-27",
    "category": "sagra",
    "title": "Aperitivo in Musica al Sixteen Aperifood: Domenica il dj Set di Paoma Tra Tech House e Afro House",
@@ -297,6 +323,32 @@
    "place": "Teatro Politeama Greco",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/341457.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "cave-d-acqua-con-egidio-marullo-2026-12-27",
+   "category": "altro",
+   "title": "Cave d’acqua con Egidio Marullo",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Cursi",
+   "place": "Palazzo De Donno",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/341877.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "emanuela-gabrieli-chora-trad-un-viaggio-sonoro-nella-trad-izione-2026-12-27",
+   "category": "altro",
+   "title": "Emanuela Gabrieli & Chora-Trad – Un viaggio sonoro nella trad-izione",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Lecce",
+   "place": "Complesso degli Agostiniani Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341874.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -353,6 +405,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "la-spada-l-incanto-e-altre-storie-con-massimo-donno-2026-12-27",
+   "category": "altro",
+   "title": "La spada, l’incanto e altre storie con Massimo Donno",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Cursi",
+   "place": "Santuario della Madonna dell’Abbondanza Cursi",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/341878.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "maria-mazzotta-amoreamaro-2026-12-27",
    "category": "altro",
    "title": "Maria Mazzotta – Amoreamaro",
@@ -362,6 +427,19 @@
    "place": "Chiesa del Santissimo Crocifisso Caprarica di Lecce",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/340795.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "super-ronda-di-pizzica-a-porta-san-biagio-2026-12-27",
+   "category": "altro",
+   "title": "Super ronda di pizzica a Porta San Biagio",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Lecce",
+   "place": "Porta San Biagio Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341893.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -457,6 +535,32 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "presentazione-del-censimento-degli-organi-storici-del-salento-di-gianr-2026-12-28",
+   "category": "cultura",
+   "title": "Presentazione del censimento degli organi storici del Salento di Gianrocco Maggio",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "town": "Lecce",
+   "place": "Provincia di Lecce",
+   "sponda": "lecce",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNRGkwaTFwbFJfOXp0WjJZQXkzWGR5c2lZeUFZVm1ucHJkbUpvNGptb3J4cE12YWc0SFNuSU5nUDRHSy0xWHVlT09EdlZqSmVuVjdXWGdnN090S21TQ1hvSFpRaU5MbjZyZjdydW5tOTZsX1kzZlZycnFXVFFjdHZpVE9ma1BBWG9LeEF0WDQ2eTZCZGRPQTMwbDFHX25IbzgyMVJvVHlTUzJ2VlBIcWV6ZmFjMnJFZk1CblpNTUNELVBWd1Q2c3NRM25NenJNVGVscXNxV1ROQXVCQ3RRZU8wQVFBTzBZTmxsZV9xM1h0dTNwWmN2Ry04OGpJMUhIRHVLcS1Oa0s4S2tKTHd1WVB3cg?oc=5",
+   "source": "notizie",
+   "sourceName": "Provincia di Lecce"
+  },
+  {
+   "id": "festival-of-the-moving-images-2026-12-29",
+   "category": "cultura",
+   "title": "Festival of the Moving Images",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "town": "Maglie",
+   "place": "MAITO – Museo Archeoindustriale di Terra d’Otranto Maglie",
+   "sponda": "adriatico",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341879.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "francesco-d-orazio-il-violino-tra-antico-e-moderno-2026-12-29",
    "category": "altro",
    "title": "Francesco D’Orazio – Il violino tra antico e moderno",
@@ -522,6 +626,19 @@
    "sourceName": "Redazione Lovesalento"
   },
   {
+   "id": "ti-mando-una-poesia-che-faccio-prima-presentazione-del-volume-postumo-di-luigi-b-2026-12-29",
+   "category": "cultura",
+   "title": "Ti mando una poesia che faccio prima – Presentazione del volume postumo di Luigi Bray",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "town": "Martignano",
+   "place": "Parco Turistico Culturale Palmieri",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/341872.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "la-cantiga-de-la-serena-con-michel-godard-sta-strada-2026-12-30",
    "category": "altro",
    "title": "La Cantiga de la Serena con Michel Godard – Sta strada",
@@ -583,6 +700,19 @@
    "place": "Casa dei Kalimeriti Calimera di Lecce",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/340798.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "suoni-e-visioni-di-pietra-2026-12-30",
+   "category": "altro",
+   "title": "Suoni e visioni di pietra",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "town": "Cursi",
+   "place": "Palazzo De Donno",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/341880.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

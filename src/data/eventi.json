@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:40:21.768Z",
+ "updated": "2026-12-24T21:16:22.632Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -626,6 +626,19 @@
    "sourceName": "Redazione Lovesalento"
   },
   {
+   "id": "squali-storie-un-po-matte-dei-signori-dei-mari-2026-12-29",
+   "category": "altro",
+   "title": "Squali: storie un po' matte dei signori dei mari",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "town": "Nardò",
+   "place": "Acquario del Salento",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/341998.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "ti-mando-una-poesia-che-faccio-prima-presentazione-del-volume-postumo-di-luigi-b-2026-12-29",
    "category": "cultura",
    "title": "Ti mando una poesia che faccio prima – Presentazione del volume postumo di Luigi Bray",
@@ -804,6 +817,19 @@
    "place": "Complesso degli Agostiniani Lecce",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/340800.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "il-nuovo-anno-tra-mediterraneo-e-vicino-oriente-2027-01-03",
+   "category": "altro",
+   "title": "Il nuovo anno tra Mediterraneo e vicino oriente.",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "town": "Santa Maria al Bagno",
+   "place": "Museo della Memoria e dell'Accoglienza",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/342000.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:30:50.944Z",
+ "updated": "2026-12-28T18:57:53.901Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -210,6 +210,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "la-santa-allegrezza-con-enza-pagliara-dario-muci-e-gianluca-longo-2026-12-28",
+   "category": "altro",
+   "title": "La Santa Allegrezza con Enza Pagliara, Dario Muci e Gianluca Longo",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "town": "Porto Cesareo",
+   "place": "Parrocchia della Beata Vergine Maria del Perpetuo Soccorso Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/342123.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "maledette-le-diverse-dal-xvii-secolo-ai-giorni-nostri-presentazione-del-libro-2026-12-28",
    "category": "cultura",
    "title": "Maledette. Le diverse dal XVII secolo ai giorni nostri – Presentazione del libro",
@@ -275,17 +288,17 @@
    "sourceName": "Provincia di Lecce"
   },
   {
-   "id": "a-r-t-arte-rispetto-trasformazione-i-dipinti-sull-acqua-di-manhei-chan-tra-artet-2026-12-29",
+   "id": "a-r-t-arte-rispetto-trasformazione-i-dipinti-sull-acqua-di-manhei-chan-2026-12-29",
    "category": "cultura",
-   "title": "A.R.T. Arte Rispetto Trasformazione: i dipinti sull'acqua di Manhei Chan, tra arteterapia e suminagashi",
+   "title": "A.R.T. – Arte. Rispetto. Trasformazione. – I dipinti sull’acqua di Manhei Chan",
    "start": "2026-12-29",
    "end": "2026-12-29",
    "town": "Lecce",
-   "place": "Palazzo Turrisi, Biblioteca del Mezzogiorno, via Marco Basseo 16, ore 19, ingresso libero",
+   "place": "Palazzo Turrisi-Palumbo",
    "sponda": "lecce",
-   "url": "https://www.comune.lecce.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
+   "url": "https://iltaccodibacco.it/puglia/eventi/342126.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
   },
   {
    "id": "festival-of-the-moving-images-2026-12-29",

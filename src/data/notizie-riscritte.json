@@ -1,66 +1,6 @@
 {
  "items": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNXVfSDREYUJackd5cU0zLVF0dG8yLW9YZ05keWpPQURyWEM4V3FEREtUbjh4eWN2bGdEazNodmtPNVRTbGx2R2RFMk00M2pZUkRuS0laMjdJX2dGcEJ2TzhmMFA5NkpyYTduT0FZcjVsQkJNdXRTLVNMSTlZaHNVYWpEM2lhYWFSLTdrZ29mV25fcG1UOEFILVVNOW0zUlFsZVdaRFhIR1hwTXBZbmFuV1pRZHB5emRmSHJtRTAtWTlVdw?oc=5",
-   "title": "L'ammiraglio De Carolis in visita nel Salento: tavolo operativo nelle capitanerie di Gallipoli e Otranto",
-   "day": "2026-12-03",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYzI2N0p5TmlWVkwtRk1hRGZTQVVQVzJxRXhVaTBKWnV3QVFqbk84M2N3XzJNYjg3eUNCYi1lcmhzanB3ZERtSUcwMmRSYVQ1cmc2UFBib2xEVE15YkpJZUxqZjV3Q3I1WGNKS211eTl0RHE4blZHZ0I2RTRDZTRDUWxQaExDTjdtcTU3aFhJUXBaRXhObXc?oc=5",
-   "title": "De Bruyne personalizzato in campo: tenta il recupero per il Lecce",
-   "day": "2026-12-03",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zMnNIVThreWhxaTE2VzVjS2lqTElYeW9LMlh6c0gxankzQ2FSS3FwRWs3Z3lPSzFYdmJia2p3eFpaeHVrUG1oZ096R21USW9BaVlBOGg0RVNEVmJZckd2QzNHa2w?oc=5",
-   "title": "La Buona Mensa: come la coprogettazione rigenera il Salento, dalla terra alla scuola",
-   "day": "2026-12-03",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOWtJenl3SnBtOTlSSDRJTkVRUXhqUlVNOERpT0VOdnBUWU1tb2E0UjZXbDVZUUdZdVUwVzZiRTFPMjVFcUlVMjliWlczcXVIS3IyZ2xtWkFuN05Sa0NWZzdpUk9HMkYyS256UGdtVllFUV9NSnEtN2EtUG9RU2tNY2FUM1I1VUF4aVJ0R1hoSS1HRXpCVFVqaGVZVk5DSUxMaFl3UFlKcTZoRk9LZzQweDdnd1FWOGUtbWMzQm5Daw?oc=5",
-   "title": "Dove va Frigole? Quarto incontro del percorso partecipato TraMareTerra",
-   "day": "2026-12-03",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONDNOZndhdG9mdGNHU2hUYVFQc2lEMF96dWlLYVkwa3MzaWZXV0ZNMWg2SFk0STl1LU10MHJzMi00M1BiaGNkbmVOQWZ3VWItLXBnN3U3OUpjZjV1ZElFS1ZvVGhUS2RwUHhUMzh5d1dsRGh4REhlRUl0a1hSNzRBOXFrUmFmYUFxV1ZEVXA2Nk1rUXo2SW1teVFiTmphb2lfT3BLUlZxV2tkeGNBQkRQWjlVcEduLUNRbXc?oc=5",
-   "title": "Otranto Film Festival 2026: il cinema svela “ciò che c’è dietro il visibile”",
-   "day": "2026-12-03",
-   "slug": "otranto-torna-al-cinema-nel-2026-il-festival-guarda-oltre-le-apparenze"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX2dyeHZFRW9CZ0ppU09iTHYzYzNHYjFfY0RPeUszLURTSzBLVm9vT09qZ3Y4d0VRNVVIMi1Wd2NQSXNhY1NuX1V6ZUs4RER3RENuVjNkbFpGdk1YMjVzVDJqdkNrV3VlSmNfdFppaDBjNFlkNUpMYjZGLTdUX3V6Yzh2S1o1alF3WFd2SzJucUxpS0ExOWlsTWdxQXhPeU9aS1dvS2pOQlBmTTFBcHVjN0F0WlBlcDk2TFRCNnpQRmpUbjR5QUhNUDNrYjQ?oc=5",
-   "title": "Concessioni balneari, a Gallipoli salvi 38 stabilimenti. “Nessuna scarsità di risorsa costiera”",
-   "day": "2026-12-03",
-   "slug": "gallipoli-38-lidi-si-salvano-la-costa-non-e-una-risorsa-scarsa"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZWRsSE9rZHhUcjVzRVhJTDRZbGd1Slp0SnA0RHlTdkRkdE1abFYtYlRmU1FpRmxHSkdTZGZsY3ZiME1ObXc1M3BTSlVkNTNqNUpUdDQzcGpuSkVKWXktcXUxeHNXQURxc1lmczFwZnk1dzdQd0dCWmNZYmNjNENoSDVORTFQMlV1blNoVG5jdTFGdS1URldpNGRJemxtc3VUMFJ6Y1d3QjR2eHRa?oc=5",
-   "title": "“Villa ArboreA”: il Salento tra memoria nobiliare e cucina d’autore",
-   "day": "2026-12-03",
-   "slug": "villa-arborea-dove-la-storia-nobiliare-incontra-la-cucina-d-autore"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYUpMMUF0MlhrdTB5TEl3UXQzcVpveGYyMEpMX1JwXzI4VDBUY0hUUkNmMUxkMWl3cm5QTE51WWo3YmQ1M1VyYmtGNHRPb3BxNzFpNm5xY0NmZ3M3bVRqUzhuM04xVTJ4T3dBUkdHdF8wMzF3N0pVMUNWYXB6ZllTYkx2OTlRVnZscTBJZnc5cDAzM1pwNXlybk4yczU1NGVibDRyVGlxdXlsYkJselc0bHI1UEFiMkpW?oc=5",
-   "title": "Litoranea Otranto-Leuca, motociclisti in mobilitazione contro il divieto di transito",
-   "day": "2026-12-03",
-   "slug": "strada-costiera-otranto-leuca-i-motociclisti-dicono-no-allo-stop-al-tr"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY0w3SEcyMU9TcVlPaXB6ZnlxZVZsMHhhVmgyRXRVN05kRGNieDhHckdUS0I3QTdfYVFyZXN2azNQd0xFTncyLVdzT04wR2JPRzNEazZhRlRMcWNIbmtrcXpGZXhXelBjU1F3RnJVdHl2XzhVTFBBZmpSeDZCMHFadmMtZFhxNmc3VmI3NFUycl9vV3pKeHdpNFVtbTBUYWhHTlppNDRTZlNDTGpYWnB1TEZUUE5vOVBOOXYxUg?oc=5",
-   "title": "Lecce, Di Francesco: \"De Bruyne l'anno scorso m'impressionò. Giocherà Dembélé, out Tiago Gabriel\"",
-   "day": "2026-12-04",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JM2wyWWx1ZnoxaHRJdFhSdERmVDVmOFFHbVhlSjlhaHh3U3RXUmhETjRMS0dMbG9RR00yU2tlaXN2LW5GQXpvNThHY0RrbTNwTjhYYURvdXRicERJazU0NXZlQXZVT21GcGhFSmlyZk5mbGVZRXlz?oc=5",
-   "title": "Napoli-Lecce, Marcelo Bielsa potrebbe assistere al match dal vivo al Maradona",
-   "day": "2026-12-04",
-   "skipped": true
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUHhZMDhvN2ktdml3cFJLMDhySGVTUDh4R2xFM0s2a1VWM0lLaUxLZ0xLdFg1WkZjUGpYbUFuNERvbnZ0T2dvbk14ekVFNC1GZEZWS0x0MXVjUGVqUkJlblVYQ3U1M2RQbmxTY04taGZuaE9lWk05eXR0TG83MWV0NEhYZFVXSkdmT1htb1M3Nk9WdHZqeDZNc09zQnBvVHdDbTlHdHQ1bW5ocVYtNFZSd21OSWY5OHl3b2VJTkd1aWFMeVNrbGVyZFhyb0hvajcx0gF4QVVfeXFMTlZnZGJqUkRVeTVGTzdROTV2SEV1NnExOHM3Ym0wUXNzVlB5V18tZTBFUDVYQjNhYm5va0xPMHJ4RmZNbW9aU1p5RlBwU0hnQUI3N3dSSTdlRkFYSmtBWG5xMlNrZS1sZlhDeVE2MlVuLVpkbjVXdzZP?oc=5",
    "title": "Lecce, Di Francesco: \"Periodo difficile, necessario trovare equilibrio\"",
    "day": "2026-12-04",
@@ -3599,6 +3539,66 @@
    "title": "Lecce, presentato Antonio Calabro: obiettivo riaccendere il gruppo",
    "day": "2026-12-28",
    "slug": "antonio-calabro-si-presenta-a-lecce-la-sfida-e-ridare-slancio-al-grupp"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2hxaTVZNUhWM0pkQmdHWDVmemZReVY2YklXVGNSSGdFdHgxMlN0SWRmcWFyY0FWX2NLMG5mM2xGdUlLbW5paWp0ajJNZlNZRWl6YkMxak1tUXRGcWl5VHJDZF9TRkJOR3prQkhUQXFDZzZ6M044QXQ3UDBpWUdhZ2UxWkZqS3ByMG1CaFdpNldQcFkwRlpzNDY2RGZCZw?oc=5",
+   "title": "Pubblicità allo stadio, precisazione di UniSalento e U.S. Lecce",
+   "day": "2026-12-28",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kTFliUDhKZDBRSEotQ0ZvT3BMUlNQbktDdjlqRE5vVHBfdHJoem9JOWNKVVY1S1ZRM0ljS2hqNWlmbUVqdXF1dUx1Z25tYnNmOWRRdEJHYlk5RVhfb2dXZDNVODNxdw?oc=5",
+   "title": "La composizione dello Staff Tecnico",
+   "day": "2026-12-28",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hNFFBTm5UaVI4NGstTnA3NWVNbE1sNlVmOGV6WHhqTklpcmxkcmhQVjJLUVZBTGs5ejU0ODRRb2NfRmtsSFQ0QVdMdnhmc29pVkd6QUpBOHRoUU1hRG91eWVmTUNkclhpX2EwSHRma1Atd2JYdUE?oc=5",
+   "title": "Primo allenamento agli ordini di mister Calabro",
+   "day": "2026-12-28",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkRES2liODl5c1VqRW1YN09GY0VYeEp4WGhGaWtpWWFJb3JDNjkzMm80dlQ4cXpsa0dKMUc1U2w4MG5oWk9wdVZhaE9QaU9icmdoRS1DYUhwajdGc1lZV29KX3ZFcnRLbEpxNG5QTmRTVS1HRUZCX2FzQ1BPSEViWjg2anFrb0JzbGtiS003Tm92amFnbTdaV3FoUkwzNmEwWkR0cHd1OTQ3ekpqVnpQTVJkMU1Zd0RyRlpkZDUyS1JVdnI4ZGV30gHMAUFVX3lxTE1nZ0FSczJMdGx2c2JyZVFtWFR6TUJCSHVPdk5iVGFMRHJVcXpPX2ZxdXJ1c2xzQldXdjVQNEd4V3pnZGZMalh6RkN5Y3BUc0JQZ25MTF95eTU5dWROM2xUZGtrczZCMlBWUDJwVUVESGhsYmhjQXI5T0lTczlWR3I3cUhaZkZ2alVNNFZBdm02SU5uU0hNSDVfSTFra3h5dThFTkh0WENaeEhrUTNGR01rVGVyN3BJaXZ1WGZxRm0tWXR6UDlRQWxmQWZTOA?oc=5",
+   "title": "Oliver Bearman in Salento: il pilota della Haas al matrimonio del preparatore a Otranto e Casarano",
+   "day": "2026-12-28",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOTlnWG5jY2xTeXJMVGppSjhLeHdPQXI5czlJNnpPZ04tTmdQaV83WVRpQm9adXNjMDFrWEFvUDlsaXlRakFsVGpOcDZvOWVoMTZ1WkJqZFZsdGItV2VPS1pxeG1DR3RzTmMxXzNnOTF3LVlSdW93aVBnRmprTmFfZElVeFVTcnFiRVdLcktvc1FsNFJyYVlOWG4tZks?oc=5",
+   "title": "Barella bags a brace as Inter run riot against Lecce, Inter",
+   "day": "2026-12-28",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQU9abEZpR0dndHRPM2hZUzR4a25SM1M3Q19DbVdWb3RyV2Y2SUlWR0R3SEQtWFF5cHRXemU1SF9CU1padVBkMnItWlJVVFBkeUdhcllzQVdRbjY3dklxNmYzcHk3eVk0VFh3aHA0QUlTQ3hkQmprYVd4RmZhZ2VRcjdBdlI3NG1NNEZoZVV5Mkk?oc=5",
+   "title": "Lecce, Antonio Calabro si presenta: \"Sto vivendo un sogno\"",
+   "day": "2026-12-28",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDaGRhVl9mVnNpQkwxOGVpOTh0OF90Q3VKSzAxSktlUTk2M25hblZrZFlmX1hGVEtOWi1yaW1KNXlMMGw2Ynk5NkxrZ1JRRHUyMEx2Rk1sTnF4SmVXNnZfUDJQekRIUlpoZDRsaTVfY9IBb0FVX3lxTFBDaGRhVl9mVnNpQkwxOGVpOTh0OF90Q3VKSzAxSktlUTk2M25hblZrZFlmX1hGVEtOWi1yaW1KNXlMMGw2Ynk5NkxrZ1JRRHUyMEx2Rk1sTnF4SmVXNnZfUDJQekRIUlpoZDRsaTVfYw?oc=5",
+   "title": "Formula 1 e nozze nel Salento, a Otranto anche il pilota Oliver Bearman",
+   "day": "2026-12-28",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaU5RMndpbnJ6NWwwd29UVEZTU1FRUzFyR3A0ZmtjU1RoNGk4NTZ6VFhKaEphVzFCZmhQSEh1d3FwM3RIM0YtcEd0cThyQmJRZUNGb3B5VTdHY2hCR0hpMXotWEt5ZGdRZzVFRkZQSmd4WUN1Uk5mSG40ZGhXbUk5dmdaamZfdExpYzZZeDNLUE9KdndCdFNQTV9VVF9XbU1SR2t0bUg5N0xJQW5jMVItZi1PNGk1YkIycF9oZ2tRN0RwaUhwUHM4WUFBQU9sa1N5VjRLb2l3eERKeS1LcFFpV2wyUkNsc2U0NmRzTGNnZlE3RzRQbTVzNG5n0gH_AUFVX3lxTE5qQTg2RmpWaFpwZXRHOUowQjZXN1hUZ0I5bTc1MjA4TC1DcnVJdHN4WU1EWF8wdmItZnZkbHZlaXlENmVxQm83dkpIOVF3VkZpR2VmRzVRU2RpbGhDVTFGSG5WMXJmb2taeV94MHhHd2l2dC1tbXprVVItaFdlY0EzLXhNT2U1X2ZEYjRJWDJPdDRpSnJYT2dJZHdJSlRkbWs4LXR6dEYxVmdDV3ZVTU5aVmV4NlY5NjRwR0RFT05PcWtHa0w3RXdWSEwtYTRrbTFxYnI0VXN5TVI2MTNBcS1La055eE83VDEwY0hwbTdkS0Q5RlRtZmkxYzkzTDFFQQ?oc=5",
+   "title": "Nozze da Formula 1 in Salento, Bearman tra gli invitati balla la pizzica",
+   "day": "2026-12-28",
+   "slug": "bearman-si-scatena-a-ritmo-di-pizzica-a-un-matrimonio-salentino"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZzdWQU12Zl9PVnptOXZrNm9QUXZMZlBTNkdBZ25OVzJnOVZNcnFDVnV5VndyLXlMQ0hpb0dLTXpnV096SkFpZnpNaGVDbF8xYlYyaGdWM3NUdVhTdjF4cWZETF91azRNYTlHRGpxVF8yNTFpRjdhOUhaQkRRajlBY242alpIV1ZaLXVvcTNyOG5CMlprei1SU29MLWZ5UEgyQ1ZXYXR3?oc=5",
+   "title": "Ricercatori UniSalento descrivono una nuova specie di mollusco",
+   "day": "2026-12-28",
+   "slug": "un-nuovo-mollusco-entra-nei-cataloghi-della-scienza-grazie-a-unisalent"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55OHNPTDNsSS1sZk5DVVNBM29Ja2xuOV84aGY3ZzR4WlhqQ2YteHVKeEJPNDRQU01WeGQtSDRBRGZjZ1JKOTFjYWstOXJ3QXBlcVFkYTNYajBNRTM2V0FQRGdpT3I0ZUV4X3dIeUNkcm4?oc=5",
+   "title": "Lecce, la bellezza di venirci fuori stagione",
+   "day": "2026-12-28",
+   "skipped": true
   }
  ],
  "events": [
@@ -4072,6 +4072,18 @@
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWTBYNkhGRkY2WnlnWFVOYzlfZGNGUF9LZllxYng2SkRVeGlVQlUyNzhQM3k1WHlZTVZ4VzNvdEhXSTU1RUJjX1BhTHhWaDdDNVhxX0xnY0tNODd4VVlkc2xfRURXbjV0c2dNc3A3WXl6ZTB5Zng2YzJ0N0dOVWplQ3ZVSk40ZWxGcjgw?oc=5",
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWc2aTQ2LVd2UzQxdkhEb192V1dFcUdyUm5mS25vU2x5WVUycWtwaEl5eHZST0taOF9xNXY2SUxOOGl1QUM1Z0lmYnM3MkpqcW1OVzZrUVJqX2NiQk9nMFNJQktMcE11ZnZJQzktS1c3N3hZMjRsdzNCZmdkR0RzX3NCYmlzY0p3UGhxZjNGOXdzbE53Vjg3eA?oc=5",
   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQODhKd09qOGZNbEtPZkZHLWM5VTZ0TFd0TG5sQ3hmVWIzZzZVMHhUa1ZSWVlCUnJ2cDc2R3lWak9xTlNwNk9UMExTMm1jbXJuM0p3M2Vob3JraW5HODlGZGZiUDJ1RUhGVEM3S2E0WVBRWE9MRUs4Zk42MVRMR0VUTm5tUy0tN1RHT3BpVTg4Z3NvcWlKVktzU2ZqWnZONkUzSXVJMEpjUjZpSGZCS25qYU9BQXdNZllMd0xhZDRwakU0cWtfbGIwTHc3ZXRXWG8wNm1kUkdYbU0xZWNOdjY3ZHZsbw?oc=5",
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX1E5VVozcmh2NnhVOURrV0FVUm1HT1duVFQ0cEZwdzdyTHJVeldFMWR6eDY1eFlfa3V1ZEs5WFBNa2RETjY4RW1pTXFjTG9XOHA1VGtEYkFJMWp0SWlQbVNPOWVzdEJIeVNQZTRrRWxuNzdoa1pGeWJsNTJuQ08yVGwxVUlOWmFMRURqZFNpNG4?oc=5"
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX1E5VVozcmh2NnhVOURrV0FVUm1HT1duVFQ0cEZwdzdyTHJVeldFMWR6eDY1eFlfa3V1ZEs5WFBNa2RETjY4RW1pTXFjTG9XOHA1VGtEYkFJMWp0SWlQbVNPOWVzdEJIeVNQZTRrRWxuNzdoa1pGeWJsNTJuQ08yVGwxVUlOWmFMRURqZFNpNG4?oc=5",
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2hxaTVZNUhWM0pkQmdHWDVmemZReVY2YklXVGNSSGdFdHgxMlN0SWRmcWFyY0FWX2NLMG5mM2xGdUlLbW5paWp0ajJNZlNZRWl6YkMxak1tUXRGcWl5VHJDZF9TRkJOR3prQkhUQXFDZzZ6M044QXQ3UDBpWUdhZ2UxWkZqS3ByMG1CaFdpNldQcFkwRlpzNDY2RGZCZw?oc=5",
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kTFliUDhKZDBRSEotQ0ZvT3BMUlNQbktDdjlqRE5vVHBfdHJoem9JOWNKVVY1S1ZRM0ljS2hqNWlmbUVqdXF1dUx1Z25tYnNmOWRRdEJHYlk5RVhfb2dXZDNVODNxdw?oc=5",
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hNFFBTm5UaVI4NGstTnA3NWVNbE1sNlVmOGV6WHhqTklpcmxkcmhQVjJLUVZBTGs5ejU0ODRRb2NfRmtsSFQ0QVdMdnhmc29pVkd6QUpBOHRoUU1hRG91eWVmTUNkclhpX2EwSHRma1Atd2JYdUE?oc=5",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkRES2liODl5c1VqRW1YN09GY0VYeEp4WGhGaWtpWWFJb3JDNjkzMm80dlQ4cXpsa0dKMUc1U2w4MG5oWk9wdVZhaE9QaU9icmdoRS1DYUhwajdGc1lZV29KX3ZFcnRLbEpxNG5QTmRTVS1HRUZCX2FzQ1BPSEViWjg2anFrb0JzbGtiS003Tm92amFnbTdaV3FoUkwzNmEwWkR0cHd1OTQ3ekpqVnpQTVJkMU1Zd0RyRlpkZDUyS1JVdnI4ZGV30gHMAUFVX3lxTE1nZ0FSczJMdGx2c2JyZVFtWFR6TUJCSHVPdk5iVGFMRHJVcXpPX2ZxdXJ1c2xzQldXdjVQNEd4V3pnZGZMalh6RkN5Y3BUc0JQZ25MTF95eTU5dWROM2xUZGtrczZCMlBWUDJwVUVESGhsYmhjQXI5T0lTczlWR3I3cUhaZkZ2alVNNFZBdm02SU5uU0hNSDVfSTFra3h5dThFTkh0WENaeEhrUTNGR01rVGVyN3BJaXZ1WGZxRm0tWXR6UDlRQWxmQWZTOA?oc=5",
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE55OHNPTDNsSS1sZk5DVVNBM29Ja2xuOV84aGY3ZzR4WlhqQ2YteHVKeEJPNDRQU01WeGQtSDRBRGZjZ1JKOTFjYWstOXJ3QXBlcVFkYTNYajBNRTM2V0FQRGdpT3I0ZUV4X3dIeUNkcm4?oc=5",
+  "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaU5RMndpbnJ6NWwwd29UVEZTU1FRUzFyR3A0ZmtjU1RoNGk4NTZ6VFhKaEphVzFCZmhQSEh1d3FwM3RIM0YtcEd0cThyQmJRZUNGb3B5VTdHY2hCR0hpMXotWEt5ZGdRZzVFRkZQSmd4WUN1Uk5mSG40ZGhXbUk5dmdaamZfdExpYzZZeDNLUE9KdndCdFNQTV9VVF9XbU1SR2t0bUg5N0xJQW5jMVItZi1PNGk1YkIycF9oZ2tRN0RwaUhwUHM4WUFBQU9sa1N5VjRLb2l3eERKeS1LcFFpV2wyUkNsc2U0NmRzTGNnZlE3RzRQbTVzNG5n0gH_AUFVX3lxTE5qQTg2RmpWaFpwZXRHOUowQjZXN1hUZ0I5bTc1MjA4TC1DcnVJdHN4WU1EWF8wdmItZnZkbHZlaXlENmVxQm83dkpIOVF3VkZpR2VmRzVRU2RpbGhDVTFGSG5WMXJmb2taeV94MHhHd2l2dC1tbXprVVItaFdlY0EzLXhNT2U1X2ZEYjRJWDJPdDRpSnJYT2dJZHdJSlRkbWs4LXR6dEYxVmdDV3ZVTU5aVmV4NlY5NjRwR0RFT05PcWtHa0w3RXdWSEwtYTRrbTFxYnI0VXN5TVI2MTNBcS1La055eE83VDEwY0hwbTdkS0Q5RlRtZmkxYzkzTDFFQQ?oc=5",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOTlnWG5jY2xTeXJMVGppSjhLeHdPQXI5czlJNnpPZ04tTmdQaV83WVRpQm9adXNjMDFrWEFvUDlsaXlRakFsVGpOcDZvOWVoMTZ1WkJqZFZsdGItV2VPS1pxeG1DR3RzTmMxXzNnOTF3LVlSdW93aVBnRmprTmFfZElVeFVTcnFiRVdLcktvc1FsNFJyYVlOWG4tZks?oc=5",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQU9abEZpR0dndHRPM2hZUzR4a25SM1M3Q19DbVdWb3RyV2Y2SUlWR0R3SEQtWFF5cHRXemU1SF9CU1padVBkMnItWlJVVFBkeUdhcllzQVdRbjY3dklxNmYzcHk3eVk0VFh3aHA0QUlTQ3hkQmprYVd4RmZhZ2VRcjdBdlI3NG1NNEZoZVV5Mkk?oc=5",
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSG55NUFCS3E5dkJNUzlmakJyZ3pjb0VFNDVrREk2VGlZQlFzcFZhTkdwVHdpLS1YcnJ4YUxlaWpDRXdmZGhHcFVBWXZhdTN1RTgwbkVEczVkSTZPcjJQMVNxeF84c1QtV0JMWXFMSUFybVV3WVd1dmNneDhOQ2ZyWlEwRFhmZ2NWR3hBLTBUenpReW40RVNvTHFORnk4WC0xeUhtYmQ0cWZhMWtMYk8wVmlxYU1xOWFaVHVySlM0RXNOanczY1kza3JGeEYyU0FhUHhYZy1haGjSAXhBVV95cUxQSklFVHV2WjZhVXVneVZDU0RPdmFSV1FpNUNuM3FWS21VM3dMbjVLd1JnSmZ6MzRkenNrZkhwNjFCX095cEpodHlDYW1mUmN4YTAtaTF3MV9kT2FEVkJWRm5WVV9GdndlNU5SODZZT2xySE1zY3NsM0Y?oc=5",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDaGRhVl9mVnNpQkwxOGVpOTh0OF90Q3VKSzAxSktlUTk2M25hblZrZFlmX1hGVEtOWi1yaW1KNXlMMGw2Ynk5NkxrZ1JRRHUyMEx2Rk1sTnF4SmVXNnZfUDJQekRIUlpoZDRsaTVfY9IBb0FVX3lxTFBDaGRhVl9mVnNpQkwxOGVpOTh0OF90Q3VKSzAxSktlUTk2M25hblZrZFlmX1hGVEtOWi1yaW1KNXlMMGw2Ynk5NkxrZ1JRRHUyMEx2Rk1sTnF4SmVXNnZfUDJQekRIUlpoZDRsaTVfYw?oc=5",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZzdWQU12Zl9PVnptOXZrNm9QUXZMZlBTNkdBZ25OVzJnOVZNcnFDVnV5VndyLXlMQ0hpb0dLTXpnV096SkFpZnpNaGVDbF8xYlYyaGdWM3NUdVhTdjF4cWZETF91azRNYTlHRGpxVF8yNTFpRjdhOUhaQkRRajlBY242alpIV1ZaLXVvcTNyOG5CMlprei1SU29MLWZ5UEgyQ1ZXYXR3?oc=5",
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SdmEzck1EMzAySkZrUjVmcWNmTFMyc3pKYl9zSTVFQ1JRUFJOcHl4V3lIbTlTNU5zaFpxa2VndnY4X3Z4SmJyNXNCOVZ3QVBQOTFBZGtQcTk3YmdkZldNNGRwZnNuVmNzTlFxUHhRaGxkcUhNNm5UWlhPdw?oc=5"
  ]
 }

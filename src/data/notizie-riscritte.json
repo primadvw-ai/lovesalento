@@ -1,12 +1,6 @@
 {
  "items": [
   {
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80bUo4azBGY01ZUjVQejhXX3JHLVEwdk5UREozM3VrMzcyaDVqZzRybnVnMFVOYWQySlFqRGN5b052S2pUaVBFSWdCRDlXLURXVE16NnVaV1BFSFYtMWVNRlBrSTUxV1BCSktNUHk4QXV6a1E?oc=5",
-   "title": "Domani la rifinitura e la partenza per Napoli",
-   "day": "2026-12-03",
-   "skipped": true
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNG96UTJmRmVtWGQ1djRUTjYxV20ydjdEZXdhTHQ3QXVBNEg5b2Z5MlZwTElzd0pIdWxBMHhLU0x2QjQ3dlRFVGhhZVF1X0VZVGNReEx6YXlLTkM1bzNSTDNsSlNQY1VUQTlLNE8tamdmeU0tYTZFcDZjU2hJY2RFR3NoaEVlQmpGaXlkLXVxNmZxUjlLRkswM3MySlF0eHhJcnlEdU9pajZyOHBUZWViMkhicS1oVDhEX2ljaWVVYnYtMzJ4SGgwUXl5SDE?oc=5",
    "title": "Il centro Azione Dramatic Arts di Lecce accoglie il reading Un viaggio chiamato amore :: Segnalazione a Lecce",
    "day": "2026-12-03",
@@ -3599,6 +3593,12 @@
    "title": "Lecce Euromediterranea affronta la sfida del tempo: ecco le tre prove per il 2027",
    "day": "2026-12-27",
    "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMHk2UFFadVlnSzRhemVxY2VaZUNrb0NjS2VHMXBZS3EyR3lKU3JlMjdua1BpNDd0bmlSSlhyU3ppOGdsQnQybGNGaU53QmpzWXBLYlFUcWVIUlVGQ0pZeGgzVzh3ZjhkdTcwYTY3Ul92MTBJczlLaWp6dzZ4dkNSVU1IWGktZHNOWmlOLXg0bGRIT3c?oc=5",
+   "title": "Lecce, accordo raggiunto con Calabro: le ultime news",
+   "day": "2026-12-28",
+   "slug": "calabro-e-il-lecce-c-e-l-intesa"
   }
  ],
  "events": [
@@ -3621,17 +3621,6 @@
    "place": "Provincia di Lecce",
    "sponda": "lecce",
    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNRGkwaTFwbFJfOXp0WjJZQXkzWGR5c2lZeUFZVm1ucHJkbUpvNGptb3J4cE12YWc0SFNuSU5nUDRHSy0xWHVlT09EdlZqSmVuVjdXWGdnN090S21TQ1hvSFpRaU5MbjZyZjdydW5tOTZsX1kzZlZycnFXVFFjdHZpVE9ma1BBWG9LeEF0WDQ2eTZCZGRPQTMwbDFHX25IbzgyMVJvVHlTUzJ2VlBIcWV6ZmFjMnJFZk1CblpNTUNELVBWd1Q2c3NRM25NenJNVGVscXNxV1ROQXVCQ3RRZU8wQVFBTzBZTmxsZV9xM1h0dTNwWmN2Ry04OGpJMUhIRHVLcS1Oa0s4S2tKTHd1WVB3cg?oc=5",
-   "source": "notizie",
-   "sourceName": "Provincia di Lecce"
-  },
-  {
-   "title": "Presepe vivente di Kalòs, XIII edizione",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
-   "town": "Lecce",
-   "place": "",
-   "sponda": "lecce",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWW1aaUFHbHJETVo2SEU2TDVpOW5FM0x5cnFpY3hKSmJrMkt0WVJSYWNoSmpQakl3ODJlOFFyd1lIZVBJbFZQOHNoa3RGMmhEVm83ZUtnWS1xdmR4QUhYZmtDcHRvS3FPTy0tX1BZcjJLMkVoQlplSkVoWHZjUnBHbjU1dE8xNWd3NThWN3FRaW9hNzVYRm5Mb3pEbThDSUYyN084RUNjdF9Pb29ZRk8yWHotZXd3VlMwMFA4VUJETER2T2c2U01fNE9BS2ROZHdZUDNoM19wdW1la2I1dkVqb2pjNzF0aTdSQzE3N05rMVh5MUpmdVFTWjJGczRQaFNNUUg3MDhNYkY2S084Q0FoUkE2OWg?oc=5",
    "source": "notizie",
    "sourceName": "Provincia di Lecce"
   },
@@ -4060,6 +4049,8 @@
   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOE9QNURXeW51bWNIQTNiUFN3UVlPQUNscVUwTU1YZm44V3ZZb2ZuYmt0aDgtOXdlUHRaRkZJZ1JfUnpYRlVyemM4WVloU3VIcFNLM3MxN21RaGtJdmpqTS04emh4MGNWcnJicjJhVWhBZV9qbU1Rc3E2Tk8tSEY4YWdpUXA1RmFVT3JucHpDRkFBT3ZzM1pSYjdNcndOcGhFaGZpdWpHUTFOdEI5NURzWEFneVM4T3VpTXd5NEYtWEZWb3NfQzE0SUp4SFphOWtvbVRzaGlPR3QxVVBvRldqWmd3eGZ2Q251a3N1YUJWR1ZJbm9ycDRJMWQ1MWzSAYICQVVfeXFMTWdCX0d6NGl2MkZUYkZrZDVacVI2aUltNmIxSV9RNFR4UG1LVnh2TVVZbDh2T0Z0UklOaUxhTlY2QlJsSTRYckpzdlY4VmFpNk1yNEF0S0FZR0w0SkNuUmpBdUNLdldFNTd1UEhHc21DNWp1T0NlcWoyQkxiNDdnbUNTWFN3UksweTJhZFBRTnVfTXlNODF5R3ZVaEd5aVFrc2h3aWZpTElJeHczOXM0ZjJRWXV1SHE5ZE5mb1l0Vlg0cXU1X3V4QlJ5dUtyNXZHeHFXTGxCeTkzUHIzM2MtTmFQTWJEaHp1QzczY0xLRlZhQ3gxWWwwenVIVHZxSnlKUF93?oc=5",
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWFJaRVl6Ql9kdzRLd0cxUnVQWTZnbmtJeGI0cnVkS0lEdnVoYUxTWXU2NW5hTnRwbldTS29hQW9fWEFEWlhwSHlRR25TcW5FeGdRZjd2T2ZQa0drM2EwSWQwMG5MckdYYmFTNldSZnRpaTRaWHEyWkhTQnpfSEF3bV9YNC12bE5jRWt3VS1mdGgwTndBSThZ?oc=5",
   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb1VoUzJQeDZoZXJ4RFJnWE9WSW9fd3NQTkxDOVE1VkZvOUtyZGdlWVNlYm55TDR2ckh0bldBc2I0RmZzUUtCcTQ0TTRPcHNwZHIycHpvY1RITTJURkxjVDFySnhZQ1dqaFdHRnhUN3czUGdfZ1hsUHNKaWZBb1NTS0NEbHBxWFhQVEF2TjgyR2VINV9YRlh0U3FUQk5iOHVCVEJvdVIwUTY4cko2ZXlwSTU1V1RaSWtvWUxsQjJVb0dvamNyYVpJZlhiTHRuT2ZBcFY2R2ExSXl0ckt50gHbAUFVX3lxTFA4TTBHRmlmNXMtbENhMHRFZVM2RjlPMU1DVUhVd3dwQUdoVzdNVGZDc0dnc3lMNFFfcEFua2pmOFFpcTlZZU9WdkNaSnBTUjVvZW1WV2NFSzhSQ19FWTVSY2h4eFFUUlNpQUxCeW1xdWVraTZ2dEdoWGpydFFTZDB4Ti1Ha0dwTXZnRmI3OERBdUtnWmVYeDVYT2JrVm1JX0Z2bGU3N3l3cTRvWmcyZnFnU2h2YXU3bnMwa1pvVlc3RGxFdFVCOGxDYnBCeDNKLUVaR2piaVpaYWhfaw?oc=5",
-  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDhmb0hVSFhlU3g4aWczaWxKSmNfSjJLMmg3SnJmaUN6RFNNeUZ3aGtDa3YxVmoxemF1RFZueV9mS1hBUXVuMHZBWm9VNlBMdFM2ZHNnLWdZN1Q5Sm5aSTQ5Vk9lLUtJTFJ1T0hleTBHcG91ZHpGbnhmb3QyZTNrYk1kdTVYV0E?oc=5"
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDhmb0hVSFhlU3g4aWczaWxKSmNfSjJLMmg3SnJmaUN6RFNNeUZ3aGtDa3YxVmoxemF1RFZueV9mS1hBUXVuMHZBWm9VNlBMdFM2ZHNnLWdZN1Q5Sm5aSTQ5Vk9lLUtJTFJ1T0hleTBHcG91ZHpGbnhmb3QyZTNrYk1kdTVYV0E?oc=5",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMHk2UFFadVlnSzRhemVxY2VaZUNrb0NjS2VHMXBZS3EyR3lKU3JlMjdua1BpNDd0bmlSSlhyU3ppOGdsQnQybGNGaU53QmpzWXBLYlFUcWVIUlVGQ0pZeGgzVzh3ZjhkdTcwYTY3Ul92MTBJczlLaWp6dzZ4dkNSVU1IWGktZHNOWmlOLXg0bGRIT3c?oc=5",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNXRybkljeW9ORG9UOTVpbFZ6WV9SeWVXRTlmWFl6a2hzczFXU0V6VlFCSzNNMWdJTDVTMnBQazB0eDFTcHd4MTRybm5YWjlZUTB6S3V5VXBPRjloU3k1UnM5TlR2Yno2c0dkSjZETk9odjhmSXZhX01POVltanRnZldGajdFNHBJT0djcG5MQTdCM1VvZ1lRMUNEd1VtSjRtS0xsOUp3?oc=5"
  ]
 }

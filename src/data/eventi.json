@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:38:15.919Z",
+ "updated": "2026-12-28T06:14:49.674Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -119,19 +119,6 @@
    "sourceName": "Redazione Lovesalento"
   },
   {
-   "id": "presepe-vivente-di-kalos-xiii-edizione-2026-12-25",
-   "category": "cultura",
-   "title": "Presepe vivente di Kalòs, XIII edizione",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
-   "town": "Lecce",
-   "place": "",
-   "sponda": "lecce",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWW1aaUFHbHJETVo2SEU2TDVpOW5FM0x5cnFpY3hKSmJrMkt0WVJSYWNoSmpQakl3ODJlOFFyd1lIZVBJbFZQOHNoa3RGMmhEVm83ZUtnWS1xdmR4QUhYZmtDcHRvS3FPTy0tX1BZcjJLMkVoQlplSkVoWHZjUnBHbjU1dE8xNWd3NThWN3FRaW9hNzVYRm5Mb3pEbThDSUYyN084RUNjdF9Pb29ZRk8yWHotZXd3VlMwMFA4VUJETER2T2c2U01fNE9BS2ROZHdZUDNoM19wdW1la2I1dkVqb2pjNzF0aTdSQzE3N05rMVh5MUpmdVFTWjJGczRQaFNNUUg3MDhNYkY2S084Q0FoUkE2OWg?oc=5",
-   "source": "notizie",
-   "sourceName": "Provincia di Lecce"
-  },
-  {
    "id": "e-il-verbo-si-fece-amare-2026-12-26",
    "category": "altro",
    "title": "E il verbo si fece amare",
@@ -141,110 +128,6 @@
    "place": "Abbazia di Santa Maria di Cerrate",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/339015.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "al-mercatino-delle-arti-e-delle-etnie-arriva-elettro-mascarimiri-2026-12-27",
-   "category": "mercato",
-   "title": "Al Mercatino delle Arti e delle Etnie arriva Elettro Mascarimiri",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "town": "Lecce",
-   "place": "via Aldo Moro Lecce",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341895.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "aperitivo-in-musica-al-sixteen-aperifood-domenica-il-dj-set-di-paoma-tra-tech-ho-2026-12-27",
-   "category": "sagra",
-   "title": "Aperitivo in Musica al Sixteen Aperifood: Domenica il dj Set di Paoma Tra Tech House e Afro House",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "town": "Porto Cesareo",
-   "place": "Via Silvio Pellico 2 Porto Cesareo",
-   "sponda": "ionio",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341779.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "archeologia-leggende-e-bagni-sonori-per-vespri-di-music-platform-2026-12-27",
-   "category": "altro",
-   "title": "Archeologia, leggende e bagni sonori per Vespri di Music Platform",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "town": "Acaya",
-   "place": "Castello di Acaya",
-   "sponda": null,
-   "url": "https://iltaccodibacco.it/puglia/eventi/341635.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "briciole-il-gran-ventriloquini-con-max-pederzoli-2026-12-27",
-   "category": "altro",
-   "title": "Briciole – Il gran ventriloquini con Max Pederzoli",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "town": "Collepasso",
-   "place": "Teatro Auditorium della Scuola Primaria Collepasso",
-   "sponda": null,
-   "url": "https://iltaccodibacco.it/puglia/eventi/341846.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "bubbles-revolution-con-marco-zoppi-e-rolanda-sabaliauskaite-2026-12-27",
-   "category": "altro",
-   "title": "Bubbles Revolution con Marco Zoppi e Rolanda Sabaliauskaite",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "town": "Lecce",
-   "place": "Teatro Politeama Greco",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341457.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "cave-d-acqua-con-egidio-marullo-2026-12-27",
-   "category": "altro",
-   "title": "Cave d’acqua con Egidio Marullo",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "town": "Cursi",
-   "place": "Palazzo De Donno",
-   "sponda": null,
-   "url": "https://iltaccodibacco.it/puglia/eventi/341877.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "emanuela-gabrieli-chora-trad-un-viaggio-sonoro-nella-trad-izione-2026-12-27",
-   "category": "altro",
-   "title": "Emanuela Gabrieli & Chora-Trad – Un viaggio sonoro nella trad-izione",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "town": "Lecce",
-   "place": "Complesso degli Agostiniani Lecce",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341874.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "francesca-romana-perrotta-in-concerto-2026-12-27",
-   "category": "cultura",
-   "title": "Francesca Romana Perrotta in concerto",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "town": "Lecce",
-   "place": "Museo Castromediano",
-   "sponda": "capo",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341593.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -262,19 +145,6 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
-   "id": "joe-t-vannelli-2026-12-27",
-   "category": "altro",
-   "title": "Joe T Vannelli",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "town": "Porto Cesareo",
-   "place": "Dune Ritual Beach Porto Cesareo",
-   "sponda": "ionio",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340646.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
    "id": "kids-festival-del-teatro-e-delle-arti-per-le-nuove-generazioni-2026-12-27",
    "category": "cultura",
    "title": "Kids – Festival del teatro e delle arti per le nuove generazioni",
@@ -286,58 +156,6 @@
    "url": "https://iltaccodibacco.it/puglia/eventi/341767.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "la-spada-l-incanto-e-altre-storie-con-massimo-donno-2026-12-27",
-   "category": "altro",
-   "title": "La spada, l’incanto e altre storie con Massimo Donno",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "town": "Cursi",
-   "place": "Santuario della Madonna dell’Abbondanza Cursi",
-   "sponda": null,
-   "url": "https://iltaccodibacco.it/puglia/eventi/341878.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "maria-mazzotta-amoreamaro-2026-12-27",
-   "category": "altro",
-   "title": "Maria Mazzotta – Amoreamaro",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "town": "Caprarica di Lecce",
-   "place": "Chiesa del Santissimo Crocifisso Caprarica di Lecce",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340795.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "super-ronda-di-pizzica-a-porta-san-biagio-2026-12-27",
-   "category": "altro",
-   "title": "Super ronda di pizzica a Porta San Biagio",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "town": "Lecce",
-   "place": "Porta San Biagio Lecce",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341893.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "tamara-e-il-demone-matteo-colazzo-porta-in-scena-lermontov-rassegna-per-voce-sol-2026-12-27",
-   "category": "spettacoli",
-   "title": "Tamara e il Demone: Matteo Colazzo porta in scena Lermontov, rassegna Per voce sola",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "town": "Maglie",
-   "place": "Corte de' Miracoli, via Sante Cezza 5, ore 17.15",
-   "sponda": "lecce",
-   "url": "https://www.comune.lecce.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
   },
   {
    "id": "a-san-cesario-l-anno-del-presepe-di-raffaele-gorgoni-2026-12-28",

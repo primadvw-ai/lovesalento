@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:14:49.674Z",
+ "updated": "2026-12-28T13:30:50.944Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -275,6 +275,19 @@
    "sourceName": "Provincia di Lecce"
   },
   {
+   "id": "a-r-t-arte-rispetto-trasformazione-i-dipinti-sull-acqua-di-manhei-chan-tra-artet-2026-12-29",
+   "category": "cultura",
+   "title": "A.R.T. Arte Rispetto Trasformazione: i dipinti sull'acqua di Manhei Chan, tra arteterapia e suminagashi",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "town": "Lecce",
+   "place": "Palazzo Turrisi, Biblioteca del Mezzogiorno, via Marco Basseo 16, ore 19, ingresso libero",
+   "sponda": "lecce",
+   "url": "https://www.comune.lecce.it/",
+   "source": "redazione",
+   "sourceName": "Redazione Lovesalento"
+  },
+  {
    "id": "festival-of-the-moving-images-2026-12-29",
    "category": "cultura",
    "title": "Festival of the Moving Images",
@@ -483,6 +496,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "notte-dei-pupi-a-gallipoli-2026-12-31",
+   "category": "altro",
+   "title": "Notte dei Pupi a Gallipoli",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "town": "Gallipoli",
+   "place": "",
+   "sponda": "ionio",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX1E5VVozcmh2NnhVOURrV0FVUm1HT1duVFQ0cEZwdzdyTHJVeldFMWR6eDY1eFlfa3V1ZEs5WFBNa2RETjY4RW1pTXFjTG9XOHA1VGtEYkFJMWp0SWlQbVNPOWVzdEJIeVNQZTRrRWxuNzdoa1pGeWJsNTJuQ08yVGwxVUlOWmFMRURqZFNpNG4?oc=5",
+   "source": "notizie",
+   "sourceName": "LaTerradiPuglia.it"
+  },
+  {
    "id": "san-silvestro-con-nicole-stella-valeria-caputo-lele-procida-e-simone-antonaci-2026-12-31",
    "category": "altro",
    "title": "San Silvestro con Nicole Stella, Valeria Caputo, Lele Procida e Simone Antonaci",
@@ -622,6 +648,19 @@
    "place": "Teatro Apollo",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/340290.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "nu-pocu-e-nu-pocu-party-2027-01-04",
+   "category": "altro",
+   "title": "Nu pocu e nu pocu Party!",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "town": "Lecce",
+   "place": "Tagliatelle - Stazione Ninfeo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/342070.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -908,6 +947,19 @@
    "place": "Teatro Apollo",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/329045.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "giovanni-cacioppo-2027-02-19",
+   "category": "altro",
+   "title": "Giovanni Cacioppo",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "town": "Lecce",
+   "place": "Teatro Apollo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/340348.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   }

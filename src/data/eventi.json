@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:57:53.901Z",
+ "updated": "2026-12-29T06:59:20.276Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -119,19 +119,6 @@
    "sourceName": "Redazione Lovesalento"
   },
   {
-   "id": "e-il-verbo-si-fece-amare-2026-12-26",
-   "category": "altro",
-   "title": "E il verbo si fece amare",
-   "start": "2026-12-26",
-   "end": "2026-12-28",
-   "town": "Lecce",
-   "place": "Abbazia di Santa Maria di Cerrate",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/339015.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
    "id": "il-cammino-celeste-winter-con-maria-mazzotta-brancaleone-project-e-francesco-d-o-2026-12-27",
    "category": "altro",
    "title": "Il Cammino Celeste – Winter con Maria Mazzotta, Brancaleone Project e Francesco D’Orazio",
@@ -158,136 +145,6 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
-   "id": "a-san-cesario-l-anno-del-presepe-di-raffaele-gorgoni-2026-12-28",
-   "category": "altro",
-   "title": "A San Cesario L’ANNO DEL PRESEPE di Raffaele Gorgoni",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "town": "San Cesario di Lecce",
-   "place": "Chiesa di San Rocco, Via Dante San Cesario di Lecce",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341856.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "brancaleone-project-gradisca-2026-12-28",
-   "category": "altro",
-   "title": "Brancaleone Project – Gradisca",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "town": "Caprarica di Lecce",
-   "place": "Chiesa del Santissimo Crocifisso Caprarica di Lecce",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340796.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "brindisi-musicale-di-natale-con-la-sbandas-2026-12-28",
-   "category": "cultura",
-   "title": "Brindisi musicale di Natale con la SBANDAS",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "town": "Copertino",
-   "place": "Cantina CUPERTINUM Copertino",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341742.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "festa-de-lu-focu-con-mariglia-e-trevize-2026-12-28",
-   "category": "sagra",
-   "title": "Festa de lu Focu con Mariglia e Trevize",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "town": "Zollino",
-   "place": "Largo Lumardu Zollino",
-   "sponda": null,
-   "url": "https://iltaccodibacco.it/puglia/eventi/342049.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "la-santa-allegrezza-con-enza-pagliara-dario-muci-e-gianluca-longo-2026-12-28",
-   "category": "altro",
-   "title": "La Santa Allegrezza con Enza Pagliara, Dario Muci e Gianluca Longo",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "town": "Porto Cesareo",
-   "place": "Parrocchia della Beata Vergine Maria del Perpetuo Soccorso Porto Cesareo",
-   "sponda": "ionio",
-   "url": "https://iltaccodibacco.it/puglia/eventi/342123.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "maledette-le-diverse-dal-xvii-secolo-ai-giorni-nostri-presentazione-del-libro-2026-12-28",
-   "category": "cultura",
-   "title": "Maledette. Le diverse dal XVII secolo ai giorni nostri – Presentazione del libro",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "town": "Lecce",
-   "place": "Libreria Palmieri",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341825.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "natale-a-lecce-christmas-time-for-kids-giochi-decorazioni-e-teatro-per-bambini-d-2026-12-28",
-   "category": "famiglie",
-   "title": "Natale a Lecce: Christmas Time for Kids, giochi, decorazioni e teatro per bambini dagli 8 ai 12 anni",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "town": "Lecce",
-   "place": "Palazzo Scarciglia, ore 9-13; info e prenotazioni all'info-point CulturalHub di Palazzo Scarciglia, tel. 0832 1827782",
-   "sponda": "lecce",
-   "url": "http://www.culturalhub.it/",
-   "source": "redazione",
-   "sourceName": "Redazione Lovesalento"
-  },
-  {
-   "id": "pallida-cavtat-mayakovskij-e-agit-2026-12-28",
-   "category": "altro",
-   "title": "Pallida Cavtat, Mayakovskij e Agit",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "town": "Lecce",
-   "place": "Officine Cantelmo",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341832.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "presentazione-che-sapore-ha-la-felicita-di-fabiana-salsi-2026-12-28",
-   "category": "cultura",
-   "title": "Presentazione \"Che sapore ha la felicità?\" di Fabiana Salsi",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "town": "Lecce",
-   "place": "Chiostro dei Domenicani",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341799.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "presentazione-del-censimento-degli-organi-storici-del-salento-di-gianr-2026-12-28",
-   "category": "cultura",
-   "title": "Presentazione del censimento degli organi storici del Salento di Gianrocco Maggio",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "town": "Lecce",
-   "place": "Provincia di Lecce",
-   "sponda": "lecce",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNRGkwaTFwbFJfOXp0WjJZQXkzWGR5c2lZeUFZVm1ucHJkbUpvNGptb3J4cE12YWc0SFNuSU5nUDRHSy0xWHVlT09EdlZqSmVuVjdXWGdnN090S21TQ1hvSFpRaU5MbjZyZjdydW5tOTZsX1kzZlZycnFXVFFjdHZpVE9ma1BBWG9LeEF0WDQ2eTZCZGRPQTMwbDFHX25IbzgyMVJvVHlTUzJ2VlBIcWV6ZmFjMnJFZk1CblpNTUNELVBWd1Q2c3NRM25NenJNVGVscXNxV1ROQXVCQ3RRZU8wQVFBTzBZTmxsZV9xM1h0dTNwWmN2Ry04OGpJMUhIRHVLcS1Oa0s4S2tKTHd1WVB3cg?oc=5",
-   "source": "notizie",
-   "sourceName": "Provincia di Lecce"
-  },
-  {
    "id": "a-r-t-arte-rispetto-trasformazione-i-dipinti-sull-acqua-di-manhei-chan-2026-12-29",
    "category": "cultura",
    "title": "A.R.T. – Arte. Rispetto. Trasformazione. – I dipinti sull’acqua di Manhei Chan",
@@ -299,6 +156,19 @@
    "url": "https://iltaccodibacco.it/puglia/eventi/342126.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "alba-dei-popoli-a-otranto-2026-12-29",
+   "category": "altro",
+   "title": "Alba dei Popoli a Otranto",
+   "start": "2026-12-29",
+   "end": "2027-01-01",
+   "town": "Otranto",
+   "place": "Otranto",
+   "sponda": "adriatico",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmZ4SjFCX3Jya2JMWWhycHdxS0pKLU9CMmlQdUhQQlFyVTdIZUhMcFhQekl6MU44N2Jaa0Vmd3ZDS1YtUGNrN2pvMUlqWWRFVEtzU0d3MmxBLW83VjBHSDNiekZzVjFiT2RRR3J2OHR5SVJBbFd4NmN2UmxXNDFIb3NUY2dHUQ?oc=5",
+   "source": "notizie",
+   "sourceName": "LeccePrima"
   },
   {
    "id": "festival-of-the-moving-images-2026-12-29",
@@ -496,6 +366,19 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
+   "id": "capodanno-in-piazza-sant-oronzo-2026-12-31",
+   "category": "cultura",
+   "title": "Capodanno in piazza Sant’Oronzo",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "town": "Lecce",
+   "place": "Piazza Sant’Oronzo",
+   "sponda": "lecce",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZGFIOFloMjFmR25PQW1kRGE3elJCRTRVRVNJdXVWVEtaZXA1OFpkMm5EU2RpcVctcmdMeEpfQjZFTHBzWjlyaEpkWHNmQnEzMzlTNzNXN0Jmb2UzMzVaTE8zRUZXMmsyaTFKalpjTzRKZUhjWmdXQTMtVmhVcVBIbHJUNGpNTjkwVy1XSTh3VVoxUVp2c1p6OHJFVQ?oc=5",
+   "source": "notizie",
+   "sourceName": "Comune di Lecce"
+  },
+  {
    "id": "concerto-di-fine-anno-dell-orchestra-sinfonica-di-lecce-e-del-salento-oles-2026-12-31",
    "category": "cultura",
    "title": "Concerto di fine anno dell’Orchestra Sinfonica di Lecce e del Salento – OLES",
@@ -559,6 +442,19 @@
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaU9BeFZyYk1PR0hjNk9DRXdXSmVQcHFaQ2F3T2FrNFB5RC1kOUxZMUY4ZzltQmh5QmVINzJfM01FQUhERTB6cWxPU1YtMkxRWTFPSllIdnBwYkEyZmI2UUZKYmZUU3BJbFJGNGpxaUoyYjNQdlpzSE5LcjNHeF9kVGhmY3VndW83S1FPVi0tZEJPYVZCaEFwd1ZMNkhwZ1h5a2ZfMndqamw1ejlLRE5oRlVBTnJPc196X1AxUG1YX3hfU243VjVqZDZobWNCN3N6WVlISFppQkkxandJUFRNd3QzS1ZXaDA4enBWOEhMRFBkUlZtaHfSAfsBQVVfeXFMUC1UaW9MSkdLeDdTd21yZGowMF9fN0dVVnNQUENkbGRTb21LWWppX29yYXNmWHFaWXlaTlRidlVYNzl3UHFPa0I5NWk2SWR0Y1V2UVZhODJvOHo1ZVlDRXBCX3NBNFA5UFU5Q2JTYTF6Tkdtd0ZDc21JMjRPSS1seFdvaEhSM1RIaS1xdk5KVHFmc0NweEpBS3Rrb0FaLUlKdDlucEh2c0IzSTlObkdWQjBwUzBreGQzb3RZbGFjV0xQM1RaUjUxS2t6OTJZLWVmNnU1RVE3MEVpcmVtVnppekx5UGJCZHF1R2hlTVhqai13M3JUNXFwVEFxQjg?oc=5",
    "source": "notizie",
    "sourceName": "ANSA"
+  },
+  {
+   "id": "piovani-alla-prima-alba-del-nuovo-anno-2027-01-01",
+   "category": "altro",
+   "title": "Piovani alla prima alba del nuovo anno",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Otranto",
+   "place": "Otranto, al sorgere del sole",
+   "sponda": "adriatico",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmZ4SjFCX3Jya2JMWWhycHdxS0pKLU9CMmlQdUhQQlFyVTdIZUhMcFhQekl6MU44N2Jaa0Vmd3ZDS1YtUGNrN2pvMUlqWWRFVEtzU0d3MmxBLW83VjBHSDNiekZzVjFiT2RRR3J2OHR5SVJBbFd4NmN2UmxXNDFIb3NUY2dHUQ?oc=5",
+   "source": "notizie",
+   "sourceName": "LeccePrima"
   },
   {
    "id": "presepe-vivente-di-kalos-xiii-edizione-2027-01-01",
@@ -973,6 +869,84 @@
    "place": "Teatro Apollo",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/340348.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "awed-dadda-e-dose-a-teatro-lasciate-ogni-esperienza-voi-che-entrate-2027-02-23",
+   "category": "cultura",
+   "title": "Awed, Dadda e Dose a Teatro - Lasciate ogni esperienza, voi che entrate",
+   "start": "2027-02-23",
+   "end": "2027-02-23",
+   "town": "Lecce",
+   "place": "Lecce Live Arena Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/338025.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "massimo-venturiello-e-maurizio-micheli-la-mandragola-2027-02-25",
+   "category": "altro",
+   "title": "Massimo Venturiello e Maurizio Micheli La Mandragola",
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "town": "Lecce",
+   "place": "Teatro Apollo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/329046.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "daniele-tinti-pesche-dure-lecce-2027-02-27",
+   "category": "altro",
+   "title": "Daniele Tinti - Pesche Dure - Lecce",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "town": "Lecce",
+   "place": "Teatro Apollo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/322530.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "angelo-duro-chiedo-scusa-a-tutti-2027-03-01",
+   "category": "altro",
+   "title": "Angelo Duro - Chiedo scusa a tutti",
+   "start": "2027-03-01",
+   "end": "2027-03-02",
+   "town": "Lecce",
+   "place": "Teatro Apollo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/336126.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "vincenzo-pirrotta-il-commissario-montalbano-2027-03-05",
+   "category": "altro",
+   "title": "Vincenzo Pirrotta Il Commissario Montalbano",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "town": "Lecce",
+   "place": "Teatro Apollo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/329047.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "kirie-carla-guido-2027-03-11",
+   "category": "altro",
+   "title": "Kirie Carla Guido",
+   "start": "2027-03-11",
+   "end": "2027-03-11",
+   "town": "Lecce",
+   "place": "Teatro Paisiello",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/329030.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   }

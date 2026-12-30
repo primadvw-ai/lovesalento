@@ -8,6 +8,7 @@ image: "/img/loc-lecce.jpg"
 source: "Corriere dello Sport"
 sourceUrl: "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSld0bnV6Q1NJYjJsQ2ZZdEcxUGo3LW5JX01WZDkySDFBYjV4MnBITWtyQ0dtMm1GNWlCZWJKWEFCeG9hMjcyZXFtQncyWWNnNHdkUWpzdzYySVBKZG1IZ3J4UkhudEdyN1ZkR3RQa0pnNHprRVI4VW05SEJESnhiT0lwbGxWN0NuWFRZYV9QSnEtOUZrZjNNQWM0WFg3R25MelY0ZV9oMzhEY3ppcHhSVGRTSWYtcTlzbmZSckptNkhWTVNZRkNUXzhfdGx4WkZ6TG1ZU2tNa2pyUDhneERCdzItWdIB5gFBVV95cUxPMklRaENvZzhhUmUxZWpiRjBtbm1CclkzbTl3RVU1bmtuRVVvTUdlM0Q2bjZSYzk3WTZSblhSakJ5Rzh1NUp6bkMySmR3LUw2eXpRaUt4NW9WbkZMU3FnVjBFUjNJTDNYaERpcS1EZE5oUEcycXJyMTJwbzhXRHpRYVU5dGhKU2tHaFE4Nkk4N2FNR3A4OTVxcXNGSURFYm45cTlIWWNDV1RPd2RsV3NBeW50V1hqSG12UDRYQW9ZeHpfVlNsazJsMURBTXJMdmswcWMwSUhyS3NZUzNxbWJsUkJfRjM3Zw?oc=5"
 news: true
+draft: true
 ---
 Lecce a un nouvel entraîneur : il s'agit de Calabro. L'information, datée du 26 décembre 2026, intéresse de près les supporters des « giallorossi », les jaune et rouge, surnom tiré des couleurs du club, à Lecce comme dans tout le Salento, la pointe sud des Pouilles.
 

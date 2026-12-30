@@ -8,6 +8,7 @@ image: "/img/loc-lecce.jpg"
 source: "LeccePrima"
 sourceUrl: "https://news.google.com/rss/articles/CBMingFBVV95cUxNb0hKZE5SSk5qM3ByaTRDN25qXzdVc1h5cE1CTk9keEJ5cENKQU9pS3JlRURKLTBxSHZ4enB1MGlXcVdtS3dFaUVDLU12RWtkRmRZa2xpMkFrU1FCMEQyMjMzQ3pnQUxUT2I0QjVXdUltSE13cEtxQTNzVktiS3A3R1l5V1duS0pON1AydERZZ3AtTHNzSm9vc211c1BBZw?oc=5"
 news: true
+draft: true
 ---
 It was another hard night for Lecce. Against Inter, the Giallorossi (the "yellow and reds", as the club is nicknamed) made errors that the Nerazzurri punished, building a big win, a proper rout.
 

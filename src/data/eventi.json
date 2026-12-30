@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:11:19.130Z",
+ "updated": "2026-12-30T16:01:40.302Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -145,6 +145,19 @@
    "sourceName": "LeccePrima"
   },
   {
+   "id": "i-mandolini-di-natale-2026-12-30",
+   "category": "altro",
+   "title": "I MANDOLINI DI NATALE",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "town": "Lecce",
+   "place": "CHIESA SAN BERNARDINO REALINO Via degli Oropellai, 10 Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/342271.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "la-cantiga-de-la-serena-con-michel-godard-sta-strada-2026-12-30",
    "category": "altro",
    "title": "La Cantiga de la Serena con Michel Godard – Sta strada",
@@ -284,6 +297,19 @@
    "place": "Dune Ritual Beach Porto Cesareo",
    "sponda": "ionio",
    "url": "https://iltaccodibacco.it/puglia/eventi/340647.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "capodanno-solidale-a-tuglie-con-l-ensemble-tito-schipa-2027-01-01",
+   "category": "altro",
+   "title": "Capodanno solidale a Tuglie con l’Ensemble Tito Schipa",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Tuglie",
+   "place": "teatro comunale, corso Cesare vergine Tuglie",
+   "sponda": null,
+   "url": "https://iltaccodibacco.it/puglia/eventi/342248.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },
@@ -466,6 +492,19 @@
    "place": "Via Siracusa 12/14 Lecce",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/341722.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "un-presepe-che-vive-a-porto-cesareo-il-primo-presepe-marino-teatralizzato-2027-01-05",
+   "category": "altro",
+   "title": "Un Presepe Che Vive: a Porto Cesareo il Primo Presepe Marino Teatralizzato",
+   "start": "2027-01-05",
+   "end": "2027-01-06",
+   "town": "Porto Cesareo",
+   "place": "Riviera di Ponente Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/342203.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

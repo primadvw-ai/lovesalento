@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:10:02.404Z",
+ "updated": "2026-12-31T11:37:58.886Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -336,6 +336,19 @@
    "place": "Museo della Memoria e dell'Accoglienza",
    "sponda": "ionio",
    "url": "https://iltaccodibacco.it/puglia/eventi/342000.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "note-di-luce-musiche-e-canti-popolari-della-tradizione-natalizia-2027-01-03",
+   "category": "altro",
+   "title": "NOTE DI LUCE - Musiche e canti popolari della tradizione natalizia",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "town": "Calimera di Lecce",
+   "place": "Casa dei Kalimeriti, via Mayro 28 Calimera di Lecce",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/342300.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

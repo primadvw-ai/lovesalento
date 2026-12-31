@@ -1,25 +1,626 @@
 {
-  "updated": "2026-12-30T22:02:01.653Z",
-  "items": [],
+  "updated": "2026-12-31T06:10:02.404Z",
+  "items": [
+    {
+      "title": "Al teatro Apollo di Lecce il concerto di fine anno dell'orchestra sinfonica di Lecce e del Salento – Oles",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxObDNFalBhM3FqLWhZY3BlaW1YalZhUm0ybzA3YUpqaFRVOVo0eS1Zb0s3Y0NUSTVoSzFqN2NLcWV1Y1BQTWRIWFRsNGZmVXBxTjhCbmJKNG14bmR3TDBRSzFTV0VzdE11dlhRQmNldzA1WWRTa3JGa2laSC1PT0pfRWtqU1IwZ0xackVMcHJUOHdPbmdha3NNdjRXeWp2YVJsbzFCNld2RHZhNzI0UmdNX2s1TEo2S1h3Sk43NzZ1QjNLbGFJcmw1VzlBamlyMFZPMnRCQTFTMFdRYllDQVFlWHlIMy1uVGJkaE5XVy1qQlo1SjJrb2xMUHdqMERyTEUwdGlOX2ZiV1ZraUVFcF9wUjQxRjhtaS1zVE5wMmVPOFZ4cmJfTmtQSzFn?oc=5",
+      "date": "2026-12-30T19:51:07.000Z",
+      "source": "gnews",
+      "sourceName": "LeccePrima",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqgJBVV95cUxObDNFalBhM3FqLWhZY3BlaW1YalZhUm0ybzA3YUpqaFRVOVo0eS1Zb0s3Y0NUSTVoSzFqN2NLcWV1Y1BQTWRIWFRsNGZmVXBxTjhCbmJKNG14bmR3TDBRSzFTV0VzdE11dlhRQmNldzA1WWRTa3JGa2laSC1PT0pfRWtqU1IwZ0xackVMcHJUOHdPbmdha3NNdjRXeWp2YVJsbzFCNld2RHZhNzI0UmdNX2s1TEo2S1h3Sk43NzZ1QjNLbGFJcmw1VzlBamlyMFZPMnRCQTFTMFdRYllDQVFlWHlIMy1uVGJkaE5XVy1qQlo1SjJrb2xMUHdqMERyTEUwdGlOX2ZiV1ZraUVFcF9wUjQxRjhtaS1zVE5wMmVPOFZ4cmJfTmtQSzFn?oc=5\" target=\"_blank\"&gt;Al teatro Apollo di Lecce il concerto di fine anno dell'orchestra sinfonica di Lecce e del Salento – Oles&lt;/a&gt;&nbsp;"
+    },
+    {
+      "title": "Turismo, la Puglia è la regione dei borghi più cercati online: Otranto prima in Italia",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZHBBWU5vVGdVbElsN2xKSmFXZkF2dDJjRDVSLWtyMjlkUDRwS0xKQkdLbGdHMkNfc3BIMGs3Ty1NSkI3bzNMQXZQM0p0UWotOW5kRHdVNVk4LTkzemluTTNYTnY4RERJZE9UdFhHUVN1djZhMExVd1gwQVJYN2lvV0g2b3lFaGdKX0k0bk1UQzVZS3FteFJYcVJ4c3NnSmg1TjZZc0c3MFpuSTRFbGhCNEJTXzBDMkpGUjNiS29RMGlvM1pvTlJfZG14eDdiS2VhZDdkMWI4Si1aMk9udXNoU05tONIB4gFBVV95cUxPTlZXVWtaaW9yRklFT0RxdTRxeWd6bDhQSWhXS3A4LS1sVGZxZlZqd1ozVk9qNGJwY0VxOHZ3bDZjSWNZZ01ub01qcVp1R3dSaTZDa1NBanhsN1VFTC1XNGJ3MDFxNG81S1RwMWkwUkMyVlpNb01kckFKbXY2NEstYldvS2NYeVJYX29FS1ZJUDd6LV9DakVHVDhGZVBPU09MNzA4bkphbEdGMlBjZUpRcW51OVdvSHlMSUxpSDdtNGplN2ZqZ0F5aDVWOV8xam9Rc1AyY2VfTlAxUHY4UEM2eld3?oc=5",
+      "date": "2026-12-30T16:58:00.000Z",
+      "source": "gnews",
+      "sourceName": "La Gazzetta del Mezzogiorno",
+      "sponda": "adriatico",
+      "town": "Otranto",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZHBBWU5vVGdVbElsN2xKSmFXZkF2dDJjRDVSLWtyMjlkUDRwS0xKQkdLbGdHMkNfc3BIMGs3Ty1NSkI3bzNMQXZQM0p0UWotOW5kRHdVNVk4LTkzemluTTNYTnY4RERJZE9UdFhHUVN1djZhMExVd1gwQVJYN2lvV0g2b3lFaGdKX0k0bk1UQzVZS3FteFJYcVJ4c3NnSmg1TjZZc0c3MFpuSTRFbGhCNEJTXzBDMkpGUjNiS29RMGlvM1pvTlJfZG14eDdiS2VhZDdkMWI4Si1aMk9udXNoU05tONIB4gFBVV95cUxPTlZXVWtaaW9yRklFT0RxdTRxeWd6bDhQSWhXS3A4LS1sVGZxZlZqd1ozVk9qNGJwY0VxOHZ3bDZjSWNZZ01ub01qcVp1R3dSaTZDa1NBanhsN1VFTC1XNGJ3MDFxNG81S1RwMWkwUkMyVlpNb01kckFKbXY2NEstYldvS2NYeVJYX29FS1ZJUDd6LV9DakVHVDhGZVBPU09MNzA4bkphbEdGMlBjZUpRcW5"
+    },
+    {
+      "title": "Lecce, la ricetta dell'ex Roberto Rizzo: «Riaccendere squadra e passione è la missione di Calabro»",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU0tLdXdGYnlHZ3RRR2hGUGdMN1BiN0tfbG9sU2d4UWg2VklQTGdrdTA5ZGlpcnFfMEJIc0NhTGYxWHNPVlBCNUY5T2pNaXlTMENybTQ2V2ZBUl9USUlzb1dMYnU4NWF6dlFtNFNpdUVzVjNZT00tREhuUEEyYUVUTzVualhUR0MybWlNWUszMVpsVGhIeFZtV1FfczF2cEhmZGl4TWxRSmtnajU0T2FkX1ZwTHhtbXBQUXVPMjlhSHBTZnRmdlREOEJOd0dRTWxUWjZiejhCd2M4bjJ3MmxSSmE4WGlxUkxtazRMdktPeWNoaTg3VUZOd9IB9wFBVV95cUxPQWNFZlEzRkdEc202WVpKb2lzY3Y1WTJ6RE5LeE5jai1lQWdPTmJUZFFrMmdyakJ2aWMwRmoxQkx5MVNMT2swVUZHamg1V2FJVlZrV2JqUnBYMk9PQy1TOGF3VGwzbnJsa2gwU283c0VSaUFlblhoc1JSbDNCbGVZeXk1OHBBTGhhTlRLcThuN1pHUlpJUTFCZVZBdG05TDlNNWlKYkNLMDNWNmg5X1RieVh2ZERaTEtrRkE4aDNXQmF6NjRQS01oY29xMUdxaUhEM3QtejFOWEhMUEdIV3ZxVC1lOHBOdktYRmZ5U195cDVrOXIyVmdJ?oc=5",
+      "date": "2026-12-30T16:50:17.000Z",
+      "source": "gnews",
+      "sourceName": "La Gazzetta del Mezzogiorno",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU0tLdXdGYnlHZ3RRR2hGUGdMN1BiN0tfbG9sU2d4UWg2VklQTGdrdTA5ZGlpcnFfMEJIc0NhTGYxWHNPVlBCNUY5T2pNaXlTMENybTQ2V2ZBUl9USUlzb1dMYnU4NWF6dlFtNFNpdUVzVjNZT00tREhuUEEyYUVUTzVualhUR0MybWlNWUszMVpsVGhIeFZtV1FfczF2cEhmZGl4TWxRSmtnajU0T2FkX1ZwTHhtbXBQUXVPMjlhSHBTZnRmdlREOEJOd0dRTWxUWjZiejhCd2M4bjJ3MmxSSmE4WGlxUkxtazRMdktPeWNoaTg3VUZOd9IB9wFBVV95cUxPQWNFZlEzRkdEc202WVpKb2lzY3Y1WTJ6RE5LeE5jai1lQWdPTmJUZFFrMmdyakJ2aWMwRmoxQkx5MVNMT2swVUZHamg1V2FJVlZrV2JqUnBYMk9PQy1TOGF3VGwzbnJsa2gwU283c0VSaUFlblhoc1JSbDNCbGVZeXk1OHBBTGhhTlRLcThuN1pHUlpJUTFCZVZBdG0"
+    },
+    {
+      "title": "Quella volta in cui un ex Como fece vincere il Lecce allo Stadio Sinigaglia",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdnE4LVY4STNtZlJSZVA4VF9RU2FRRmlKM0dveW9EZEhmWFY0NUQ1a1BHa0NMcWZuRDFIbXhLcWNKQmhoUnJFQnRQVFo4Tkh3WUZKTFFZUzFLeFppS0hsQVFIUUo5LVBsaFM0M19oWldrN2VfRzZmNU9OOU1PVS16Mkt0WnNmRjZvS1NfVy03MEUyUl9iU2hWQi1JM3VUaU5ibzhMVE10SnFrUWFibW13MnNsampPc21YWk1sSmMzeWpjMHhDTEMzMTdiRm1taUhRMUlKNE9mS08?oc=5",
+      "date": "2026-12-30T15:56:07.000Z",
+      "source": "gnews",
+      "sourceName": "DAZN",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdnE4LVY4STNtZlJSZVA4VF9RU2FRRmlKM0dveW9EZEhmWFY0NUQ1a1BHa0NMcWZuRDFIbXhLcWNKQmhoUnJFQnRQVFo4Tkh3WUZKTFFZUzFLeFppS0hsQVFIUUo5LVBsaFM0M19oWldrN2VfRzZmNU9OOU1PVS16Mkt0WnNmRjZvS1NfVy03MEUyUl9iU2hWQi1JM3VUaU5ibzhMVE10SnFrUWFibW13MnNsampPc21YWk1sSmMzeWpjMHhDTEMzMTdiRm1taUhRMUlKNE9mS08?oc=5\" target=\"_blank\"&gt;Quella volta in cui un ex Como fece vincere il Lecce allo Stadio Sinigaglia&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;DAZN&lt;/font&gt;"
+    },
+    {
+      "title": "Nove trulli tra le campagne del Salento e un ristorante che cucina ciò che coltiva",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObEFwcnhmeDZQMkpEcW43YURBR3ZndVhHY0lzZ3g0NWpPeGRBNjhWNlczOUlaaTZNc3IxVEc1MGJveVdlZEtQZDBEcmd6VW1MYWlUVS1lU3dORkhLckVNaDJob0JaVjhvczdIQXdBSnNzVTQtTm5oTnNRSGJ0YmFKcjJSVHFVNWl0a1oxVTNxVnA?oc=5",
+      "date": "2026-12-30T15:31:15.000Z",
+      "source": "gnews",
+      "sourceName": "Gambero Rosso",
+      "sponda": null,
+      "town": null,
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxObEFwcnhmeDZQMkpEcW43YURBR3ZndVhHY0lzZ3g0NWpPeGRBNjhWNlczOUlaaTZNc3IxVEc1MGJveVdlZEtQZDBEcmd6VW1MYWlUVS1lU3dORkhLckVNaDJob0JaVjhvczdIQXdBSnNzVTQtTm5oTnNRSGJ0YmFKcjJSVHFVNWl0a1oxVTNxVnA?oc=5\" target=\"_blank\"&gt;Nove trulli tra le campagne del Salento e un ristorante che cucina ciò che coltiva&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Gambero Rosso&lt;/font&gt;"
+    },
+    {
+      "title": "Como-Lecce: probabili formazioni e statistiche",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT0FGdGgxQ3RsaFNRbHFKWTRkN3J6LUZkRG1jVldiRWlieTR2MzAwU2kzcms1TDR0QWhzV3VKUzVMVmJBUHZySnFyVVUtR3EzUXMxZnp5bmxNZHZxeDlzdVhVcDBTcTFJSVNpdEpSOUozUGxnd3hVRklmWnlrMThNNXpfSFdwc2pja214cnNCNnZlZWVqV2tlTU9vaXl0UDNIV29vM3JwY01BUmVmVkxiYjVIVVp6V0h6UUo2SFFabzdwT2tBUzJDSXdJVjA2aGJ3RzhkZmxR?oc=5",
+      "date": "2026-12-30T12:47:19.000Z",
+      "source": "gnews",
+      "sourceName": "Eurosport.it",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT0FGdGgxQ3RsaFNRbHFKWTRkN3J6LUZkRG1jVldiRWlieTR2MzAwU2kzcms1TDR0QWhzV3VKUzVMVmJBUHZySnFyVVUtR3EzUXMxZnp5bmxNZHZxeDlzdVhVcDBTcTFJSVNpdEpSOUozUGxnd3hVRklmWnlrMThNNXpfSFdwc2pja214cnNCNnZlZWVqV2tlTU9vaXl0UDNIV29vM3JwY01BUmVmVkxiYjVIVVp6V0h6UUo2SFFabzdwT2tBUzJDSXdJVjA2aGJ3RzhkZmxR?oc=5\" target=\"_blank\"&gt;Como-Lecce: probabili formazioni e statistiche&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Eurosport.it&lt;/font&gt;"
+    },
+    {
+      "title": "Calabro plasma il Lecce",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2lSSnFBbDZHUGRUTkkzM20yeDFjQ2pPOUVWRkg0eHlsT1ltOGRIYVpSS0p5a0JQZWpjUE9lRWRxbXM0cENyZUVzdy1ZLWJZRUFZV3dlc1F4bWJlOGVyUGFUclZMWl9MVi1zTVA1VmlCWkx1Yk81TXBqa1BNYnVHajU4VlU4cldDRGYtSVBDVktkNF9DS3BiVGtZMExRVTJ2bU9hSkp1ZDByVlZIRnRxQnNSWdIBuAFBVV95cUxNSXBka3hwTi03NzlrYmY3NjVZc0Q2OVRHSGNMZ1pENUROSGk1NU55WUN5UlI5YTh4VWFyN2J2WG1aSEp0bmZSNlZ2T3pYZ2Zuck55NGlTVW0yVlBRenJHZ3h0UUxQaXBmRlYwMXJzNEV4b1hVRnhMeEY4NlZuTHEtaS14N1BDR2tXc292OGQ2cmFselBFc0s5VVF4QV9mVURQRHpqV29MeGlOalJvQkRRcllMMXJLYW5n?oc=5",
+      "date": "2026-12-30T12:44:13.000Z",
+      "source": "gnews",
+      "sourceName": "RaiNews",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2lSSnFBbDZHUGRUTkkzM20yeDFjQ2pPOUVWRkg0eHlsT1ltOGRIYVpSS0p5a0JQZWpjUE9lRWRxbXM0cENyZUVzdy1ZLWJZRUFZV3dlc1F4bWJlOGVyUGFUclZMWl9MVi1zTVA1VmlCWkx1Yk81TXBqa1BNYnVHajU4VlU4cldDRGYtSVBDVktkNF9DS3BiVGtZMExRVTJ2bU9hSkp1ZDByVlZIRnRxQnNSWdIBuAFBVV95cUxNSXBka3hwTi03NzlrYmY3NjVZc0Q2OVRHSGNMZ1pENUROSGk1NU55WUN5UlI5YTh4VWFyN2J2WG1aSEp0bmZSNlZ2T3pYZ2Zuck55NGlTVW0yVlBRenJHZ3h0UUxQaXBmRlYwMXJzNEV4b1hVRnhMeEY4NlZuTHEtaS14N1BDR2tXc292OGQ2cmFselBFc0s5VVF4QV9mVURQRHpqV29MeGlOalJvQkRRcllMMXJLYW5n?oc=5\" target=\"_blank\"&gt;Calabro plasma il Lecce&lt;/a"
+    },
+    {
+      "title": "Autovelox e telelaser nel Salento: il calendario dei controlli per il primo mese del 2027",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM3ZuQUgxWmNLYkkzT1dxdTV5Qnk2VGV2WlllWFctdnpVNHRSWVNXOXA4WHgteVd1WnFMbVpVMS1ScXJwVlJCMzZvYnVEZDU5dU5oZi05NXFwR0FpZHJYMUlsbGVKLUpfalR0S3A2QW5jS25pZmpPVXNQS3lQRy1tZDlYdVREdlBwZEE?oc=5",
+      "date": "2026-12-30T12:37:28.000Z",
+      "source": "gnews",
+      "sourceName": "LeccePrima",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPM3ZuQUgxWmNLYkkzT1dxdTV5Qnk2VGV2WlllWFctdnpVNHRSWVNXOXA4WHgteVd1WnFMbVpVMS1ScXJwVlJCMzZvYnVEZDU5dU5oZi05NXFwR0FpZHJYMUlsbGVKLUpfalR0S3A2QW5jS25pZmpPVXNQS3lQRy1tZDlYdVREdlBwZEE?oc=5\" target=\"_blank\"&gt;Autovelox e telelaser nel Salento: il calendario dei controlli per il primo mese del 2027&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;LeccePrima&lt;/font&gt;"
+    },
+    {
+      "title": "Prosegue la preparazione",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nbTRhSkpjTVV5a25mZUswWmR5YjAwSkJhejZxdlZISFFBVkw0ZGR2VERsa2p2RVZIclQzaXR4S2RFenEtUXI3dkUxMGt1dTQ0bXRabDZHZklpLXc?oc=5",
+      "date": "2026-12-30T11:31:00.000Z",
+      "source": "gnews",
+      "sourceName": "US Lecce",
+      "sponda": null,
+      "town": null,
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nbTRhSkpjTVV5a25mZUswWmR5YjAwSkJhejZxdlZISFFBVkw0ZGR2VERsa2p2RVZIclQzaXR4S2RFenEtUXI3dkUxMGt1dTQ0bXRabDZHZklpLXc?oc=5\" target=\"_blank\"&gt;Prosegue la preparazione&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;US Lecce&lt;/font&gt;"
+    },
+    {
+      "title": "Provincia di Lecce, il bilancio 2026 di Tarantino: opere, servizi e futuro del Salento",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JeWVtb1NNMHZNSDVQc2pzWjBZTGNuUVBKcDUtZl9PUlJNUmpZRGdtQWRQbFpkdkZyQ0lQMXNibzhkSWlwbHBMdzROOFUtT19yNnlGSllOQzg4aUl2ZW56Z2xZSC12bXhIUkdxY0lB?oc=5",
+      "date": "2026-12-30T11:28:51.000Z",
+      "source": "gnews",
+      "sourceName": "LeccePrima",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9JeWVtb1NNMHZNSDVQc2pzWjBZTGNuUVBKcDUtZl9PUlJNUmpZRGdtQWRQbFpkdkZyQ0lQMXNibzhkSWlwbHBMdzROOFUtT19yNnlGSllOQzg4aUl2ZW56Z2xZSC12bXhIUkdxY0lB?oc=5\" target=\"_blank\"&gt;Provincia di Lecce, il bilancio 2026 di Tarantino: opere, servizi e futuro del Salento&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;LeccePrima&lt;/font&gt;"
+    },
+    {
+      "title": "Autovelox, telelaser e postazioni fisse: i calendari di gennaio 2027",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUGk4X08zeC1KQkNaTVUzVVZUTHQyc3BrSWdpOFpMZEJwSW1MWDlaMmlyOHJCVXpoSWQzeDdoT2VfMkpVbHY5TnNUMmdqcklSLXl6OTJmLWVzU0Fsa2pvd0plQ2o4V3hjOUNsbXoySThkMUtHclB0UWJqckQ4QktpVmRpbTVENVNza3p1LTVMbUo4VjExNENpNlpuNA?oc=5",
+      "date": "2026-12-30T09:56:17.000Z",
+      "source": "gnews",
+      "sourceName": "Provincia di Lecce",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQUGk4X08zeC1KQkNaTVUzVVZUTHQyc3BrSWdpOFpMZEJwSW1MWDlaMmlyOHJCVXpoSWQzeDdoT2VfMkpVbHY5TnNUMmdqcklSLXl6OTJmLWVzU0Fsa2pvd0plQ2o4V3hjOUNsbXoySThkMUtHclB0UWJqckQ4QktpVmRpbTVENVNza3p1LTVMbUo4VjExNENpNlpuNA?oc=5\" target=\"_blank\"&gt;Autovelox, telelaser e postazioni fisse: i calendari di gennaio 2027&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Provincia di Lecce&lt;/font&gt;"
+    },
+    {
+      "title": "Oggi Le avventure di Pinocchio al Teatro Apollo a Lecce, per grandi e piccoli",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT2dLQnBqalN0anZlb3VyWWxHUWJ2ZEE5Y252RVBTR0syeHJ0MXc3T0EwRG54V29fLXpZV19nYVJGaVRYVFluQTFmaVQ5aHJSVF91T2VYaTFYQTl5WUh5NWdTUEFTV3ZzemVHZnNUREtVWUVGNDcxNkV6QXkzSV9WOTJ3eFI4clJJb1V5S0Z4S1k2YklRbFpQaFNGOWtCUVFId2hRQjlmcVI?oc=5",
+      "date": "2026-12-30T09:56:16.000Z",
+      "source": "gnews",
+      "sourceName": "Provincia di Lecce",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT2dLQnBqalN0anZlb3VyWWxHUWJ2ZEE5Y252RVBTR0syeHJ0MXc3T0EwRG54V29fLXpZV19nYVJGaVRYVFluQTFmaVQ5aHJSVF91T2VYaTFYQTl5WUh5NWdTUEFTV3ZzemVHZnNUREtVWUVGNDcxNkV6QXkzSV9WOTJ3eFI4clJJb1V5S0Z4S1k2YklRbFpQaFNGOWtCUVFId2hRQjlmcVI?oc=5\" target=\"_blank\"&gt;Oggi Le avventure di Pinocchio al Teatro Apollo a Lecce, per grandi e piccoli&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Provincia di Lecce&lt;/font&gt;"
+    },
+    {
+      "title": "Lecce, 22 spettacoli per la tredicesima edizione del festival Kids",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWkpVNG16RnZod0NZMm9SaERfaEd6Yl9lSVU4UjdVWG5sbjhnMTlBWDROSW5kSHhvRC1JTDJ2Qlk0Q05pZjA4aEItaXl1SEtLNmswbEhiTHlCLWRxVXQ1dmpFUGdaVTZQSVVPTF8xNi0tdzU5TU1DV09kRVJnOVVGWGx6YlB5WU5UZC01NWNrSnJVZ2lJd2JnU3FOc3RwdWY3dk5XUTRMdngta1dzQXhB?oc=5",
+      "date": "2026-12-30T09:01:29.000Z",
+      "source": "gnews",
+      "sourceName": "AgenziaCult",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPWkpVNG16RnZod0NZMm9SaERfaEd6Yl9lSVU4UjdVWG5sbjhnMTlBWDROSW5kSHhvRC1JTDJ2Qlk0Q05pZjA4aEItaXl1SEtLNmswbEhiTHlCLWRxVXQ1dmpFUGdaVTZQSVVPTF8xNi0tdzU5TU1DV09kRVJnOVVGWGx6YlB5WU5UZC01NWNrSnJVZ2lJd2JnU3FOc3RwdWY3dk5XUTRMdngta1dzQXhB?oc=5\" target=\"_blank\"&gt;Lecce, 22 spettacoli per la tredicesima edizione del festival Kids&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;AgenziaCult&lt;/font&gt;"
+    },
+    {
+      "title": "Il Lecce di Calabro debutta a Como",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYYlMtSTA5NDVIMC1Pb1FJaFRqSEw1TEdHS1IweEYyMkZSOHg3cHVweWtCOWFvWFoxdUJPdTExVG5KbGgzVk93R0VZdnE5b1loc1owMmFtYW41eFdrVW1hbkNfZVhrT3VJYkxjRnBZSzNQSEszVFBoem9NZ24yQQ?oc=5",
+      "date": "2026-12-30T08:04:00.000Z",
+      "source": "gnews",
+      "sourceName": "Lega Serie A",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBYYlMtSTA5NDVIMC1Pb1FJaFRqSEw1TEdHS1IweEYyMkZSOHg3cHVweWtCOWFvWFoxdUJPdTExVG5KbGgzVk93R0VZdnE5b1loc1owMmFtYW41eFdrVW1hbkNfZVhrT3VJYkxjRnBZSzNQSEszVFBoem9NZ24yQQ?oc=5\" target=\"_blank\"&gt;Il Lecce di Calabro debutta a Como&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Lega Serie A&lt;/font&gt;"
+    },
+    {
+      "title": "Concerto di fine anno dell’Orchestra Sinfonica di Lecce e del Salento",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZzBSWTV0S0NFRHBveG5aVkNvbnFMYVBNMzBrZE1TeE5GZTFEVy1WSUFydVlSNnhDRjNLcnZlbEtWRWhVR010WHpvdHFxbF93U3lSbVhaRk11bzR4NVZQby1BVThzZjlhaWdxc0E1WGF3WWZscHpFOWotSk93U3JkOXJSWmNlenRlS3ZZNlZnY3FJMlQ5Y1pHWmVpVXFLMG02emV3TE52NTdQVEVYN3ZENHU2bHFhZw?oc=5",
+      "date": "2026-12-30T07:26:54.000Z",
+      "source": "gnews",
+      "sourceName": "Spazio Aperto Salento",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQZzBSWTV0S0NFRHBveG5aVkNvbnFMYVBNMzBrZE1TeE5GZTFEVy1WSUFydVlSNnhDRjNLcnZlbEtWRWhVR010WHpvdHFxbF93U3lSbVhaRk11bzR4NVZQby1BVThzZjlhaWdxc0E1WGF3WWZscHpFOWotSk93U3JkOXJSWmNlenRlS3ZZNlZnY3FJMlQ5Y1pHWmVpVXFLMG02emV3TE52NTdQVEVYN3ZENHU2bHFhZw?oc=5\" target=\"_blank\"&gt;Concerto di fine anno dell’Orchestra Sinfonica di Lecce e del Salento&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Spazio Aperto Salento&lt;/font&gt;"
+    },
+    {
+      "title": "Auto fuori controllo sulla provinciale: abbattuti un muro e un palo della luce, grave una 26enne",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZER2b29ONldKU3FhUHI3RXRGRTZPWGxUd3V2UmZzLXM2eDl6STVwUlVUQlgycXNUb1RSMXFrSTdJN25fOXFtUFp6c2pOUlo1MzRDRkthcmxHZktXMGVlNGZUOVdaeU9qQW01OWpIaE00dkQyNEtsYjJZZVFmcVRESm5sSElLeUFSaWlEVG9TcXVvQnp2Y3ZkSjROenVFNGFIcXhwVzBmd1NJMmluZUNr?oc=5",
+      "date": "2026-12-30T07:07:49.000Z",
+      "source": "gnews",
+      "sourceName": "LeccePrima",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPZER2b29ONldKU3FhUHI3RXRGRTZPWGxUd3V2UmZzLXM2eDl6STVwUlVUQlgycXNUb1RSMXFrSTdJN25fOXFtUFp6c2pOUlo1MzRDRkthcmxHZktXMGVlNGZUOVdaeU9qQW01OWpIaE00dkQyNEtsYjJZZVFmcVRESm5sSElLeUFSaWlEVG9TcXVvQnp2Y3ZkSjROenVFNGFIcXhwVzBmd1NJMmluZUNr?oc=5\" target=\"_blank\"&gt;Auto fuori controllo sulla provinciale: abbattuti un muro e un palo della luce, grave una 26enne&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;LeccePrima&lt;/font&gt;"
+    },
+    {
+      "title": "Lecce, la città si prepara al capodanno tra musica, cultura e solidarietà",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmZ6ZFlMbWJaeWJoR2hwSmpua0dHT2w1c09SVUhnYlpCNTdTX3BnZEIxMld5WDZ3aU1aYXNPdGkxNzhWR2hSNmJ4U29MWGZTcERicFVIU3RCelJBczVJLTV5Y3FGTnJ2YTAwZGV3dDlvWWtaQjJvN1BtWEF2ekM1OVlvOEN4ME9wTjVmLXRWVVRmSzNBYWVRbTJQSndlSjd5?oc=5",
+      "date": "2026-12-29T22:41:37.000Z",
+      "source": "gnews",
+      "sourceName": "Antenna Sud",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmZ6ZFlMbWJaeWJoR2hwSmpua0dHT2w1c09SVUhnYlpCNTdTX3BnZEIxMld5WDZ3aU1aYXNPdGkxNzhWR2hSNmJ4U29MWGZTcERicFVIU3RCelJBczVJLTV5Y3FGTnJ2YTAwZGV3dDlvWWtaQjJvN1BtWEF2ekM1OVlvOEN4ME9wTjVmLXRWVVRmSzNBYWVRbTJQSndlSjd5?oc=5\" target=\"_blank\"&gt;Lecce, la città si prepara al capodanno tra musica, cultura e solidarietà&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Antenna Sud&lt;/font&gt;"
+    },
+    {
+      "title": "Dall'Età del Bronzo alle battaglie civili del '900: esce \"Universo Salento 2026\"",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOQm5ydHN6R3g4RVlRSEc3bFZwTkYyQU1GTnlDUG1IeVJlZVUzLXVlRGRaWE02RlJwLU5IQmpjb18xNTQ4WERPOHNQOUJZSVNnc3ZQa1E2Yk03RHIyV2x6cEI1ZWs3M2J1ZzRmS0tGeTd5Zi1xSVFjZHRWTVZGZTg?oc=5",
+      "date": "2026-12-29T20:14:00.000Z",
+      "source": "gnews",
+      "sourceName": "BrindisiReport",
+      "sponda": null,
+      "town": null,
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBOQm5ydHN6R3g4RVlRSEc3bFZwTkYyQU1GTnlDUG1IeVJlZVUzLXVlRGRaWE02RlJwLU5IQmpjb18xNTQ4WERPOHNQOUJZSVNnc3ZQa1E2Yk03RHIyV2x6cEI1ZWs3M2J1ZzRmS0tGeTd5Zi1xSVFjZHRWTVZGZTg?oc=5\" target=\"_blank\"&gt;Dall'Età del Bronzo alle battaglie civili del '900: esce \"Universo Salento 2026\"&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;BrindisiReport&lt;/font&gt;"
+    },
+    {
+      "title": "Notte di roghi: distrutta l’auto di un commercialista, altre tre coinvolte vicino a Parco Tafuro",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU29UbTBVZUNLSWZwQnluNVN0cFIwZWNQVFM1enRkMWdEQVN0bV9VajBrQlpaZDl2MXBZOGZETjhFSlhvVDg4NXFIYm43aHc5R3RGTXI0a0pUaTNLMUFrWnUwUXVTbUZickNtMHBkenl5czJ1N0hrbEZhS21mWXFKQU53?oc=5",
+      "date": "2026-12-29T17:15:31.000Z",
+      "source": "gnews",
+      "sourceName": "LeccePrima",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNU29UbTBVZUNLSWZwQnluNVN0cFIwZWNQVFM1enRkMWdEQVN0bV9VajBrQlpaZDl2MXBZOGZETjhFSlhvVDg4NXFIYm43aHc5R3RGTXI0a0pUaTNLMUFrWnUwUXVTbUZickNtMHBkenl5czJ1N0hrbEZhS21mWXFKQU53?oc=5\" target=\"_blank\"&gt;Notte di roghi: distrutta l’auto di un commercialista, altre tre coinvolte vicino a Parco Tafuro&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;LeccePrima&lt;/font&gt;"
+    },
+    {
+      "title": "Da Foggia a Lecce, ecco i principali concerti nelle piazze pugliesi",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb3BRMEFEX1JNY2JNQUZpVDhIV3VtSzRNUzkxX2hqWmJ3Z253ZEtmaVdOdnZpc2NpWWxWT2xJSlFhblZHWkhCNGJrRmhFc2lwVE92T2dDV0ZTRmJQb3JydGI2MnViZWxyYmtHTjFFRzZXUE5FYVBNRFMxblZOMlBON1VISW9ETXFiT2hfdlpna3B0WG9qRktwRUJYelNYcWF6XzgtdmhESXFPTHlxU3BVUDMxVXhpQk5wUmdGOXB2S2rSAcYBQVVfeXFMUFlrV0phRlhQMGl6QmpVYk9XMXNEeDFhVUIxT0VEMEVQMDgzeVg0YlRlY2d4cWZ5SnZXSElXZUNFenNNM1ZqdTdJWHdBUXRlMXBqNmY5dUhqcGw2ZzJsa1JfeUhDeFdMUUVpdzlXYm9MaUJwTWpBcEZRanFGTm5NX1N2Mkh0YWtZZ1JIOFdYVktUMGNCd0xiQkxpQ0UzTmpENkRNVTBrbkxHc05pajFOcEoyRUVMcnktRUZxZzJvby1NcmNfQU93?oc=5",
+      "date": "2026-12-29T16:54:00.000Z",
+      "source": "gnews",
+      "sourceName": "RaiNews",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb3BRMEFEX1JNY2JNQUZpVDhIV3VtSzRNUzkxX2hqWmJ3Z253ZEtmaVdOdnZpc2NpWWxWT2xJSlFhblZHWkhCNGJrRmhFc2lwVE92T2dDV0ZTRmJQb3JydGI2MnViZWxyYmtHTjFFRzZXUE5FYVBNRFMxblZOMlBON1VISW9ETXFiT2hfdlpna3B0WG9qRktwRUJYelNYcWF6XzgtdmhESXFPTHlxU3BVUDMxVXhpQk5wUmdGOXB2S2rSAcYBQVVfeXFMUFlrV0phRlhQMGl6QmpVYk9XMXNEeDFhVUIxT0VEMEVQMDgzeVg0YlRlY2d4cWZ5SnZXSElXZUNFenNNM1ZqdTdJWHdBUXRlMXBqNmY5dUhqcGw2ZzJsa1JfeUhDeFdMUUVpdzlXYm9MaUJwTWpBcEZRanFGTm5NX1N2Mkh0YWtZZ1JIOFdYVktUMGNCd0xiQkxpQ0UzTmpENkRNVTBrbkxHc05pajFOcEoyRUVMcnktRUZxZzJvby1NcmNfQU93?oc=5\" target=\"_bla"
+    },
+    {
+      "title": "Gallipoli, nasce la sezione dei Giovani democratici intitolata a Tony Piteo",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa19QbGRRZFJBMldaMU9SRjBHSnNPUDIzdW9HOWtiekhyR1hwZWdDNkxpMXpjSF9GUE9hU0dHUUw3ZlVwWkQxbnV0Sk9MMm4yUnBscnN6bVVFQXMzdmN1X285WXloQzNxREtWWDRXeWI0Rnk5NVBBUzRVMU9UakgxOVdVOEJpTFU?oc=5",
+      "date": "2026-12-29T15:35:07.000Z",
+      "source": "gnews",
+      "sourceName": "LeccePrima",
+      "sponda": "ionio",
+      "town": "Gallipoli",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNa19QbGRRZFJBMldaMU9SRjBHSnNPUDIzdW9HOWtiekhyR1hwZWdDNkxpMXpjSF9GUE9hU0dHUUw3ZlVwWkQxbnV0Sk9MMm4yUnBscnN6bVVFQXMzdmN1X285WXloQzNxREtWWDRXeWI0Rnk5NVBBUzRVMU9UakgxOVdVOEJpTFU?oc=5\" target=\"_blank\"&gt;Gallipoli, nasce la sezione dei Giovani democratici intitolata a Tony Piteo&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;LeccePrima&lt;/font&gt;"
+    },
+    {
+      "title": "Avvocati di Lecce al voto, in campo due gruppi con quindici candidati ciascuno",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PWFpwaG45U0t1c29HcEx0OEZTSFFScTFPdXhER3k0clBOX2M3SUhrSlRtbF9fVlBuQ0Vla2NfTVhGZFp2RXRtY2JvM3FMRm9rbFlYWktQYml4TjVuQ1EzeDVIcEc1MktLSnlkczdhSENVZw?oc=5",
+      "date": "2026-12-29T13:58:23.000Z",
+      "source": "gnews",
+      "sourceName": "LeccePrima",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5PWFpwaG45U0t1c29HcEx0OEZTSFFScTFPdXhER3k0clBOX2M3SUhrSlRtbF9fVlBuQ0Vla2NfTVhGZFp2RXRtY2JvM3FMRm9rbFlYWktQYml4TjVuQ1EzeDVIcEc1MktLSnlkczdhSENVZw?oc=5\" target=\"_blank\"&gt;Avvocati di Lecce al voto, in campo due gruppi con quindici candidati ciascuno&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;LeccePrima&lt;/font&gt;"
+    },
+    {
+      "title": "Lecce, in caso di partenza di un attaccante può tornare il nome di Nzola",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNWwxbnUtejc3MmJ5bVBVTUlGMHlHNUpYVy0tZDNPOVdaUWlfRWdWZWRCQWZnVUFocWg0R2FPc1J3b2Q0czlSRWcwSWQ0NUc5c1M4TVVJekF2bUxZa1EzQXUtMkVCNDNuSWg4VDhpeGJnRnVxc3YzSWd3dWVTSV95TzJBdFNEV1doT1dMYzN2VUh4clF3VzNJMA?oc=5",
+      "date": "2026-12-29T13:01:06.000Z",
+      "source": "gnews",
+      "sourceName": "Gianluca Di Marzio",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPNWwxbnUtejc3MmJ5bVBVTUlGMHlHNUpYVy0tZDNPOVdaUWlfRWdWZWRCQWZnVUFocWg0R2FPc1J3b2Q0czlSRWcwSWQ0NUc5c1M4TVVJekF2bUxZa1EzQXUtMkVCNDNuSWg4VDhpeGJnRnVxc3YzSWd3dWVTSV95TzJBdFNEV1doT1dMYzN2VUh4clF3VzNJMA?oc=5\" target=\"_blank\"&gt;Lecce, in caso di partenza di un attaccante può tornare il nome di Nzola&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Gianluca Di Marzio&lt;/font&gt;"
+    },
+    {
+      "title": "Amministrative 2027, il Salento torna al voto: 33 Comuni alle urne, 34 se cade Lequile",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZEVBUXM4eVdWNjQ0TWIyTGRMMmQwYXFyWUpRMVVYRFdfT2dod2x1NE9pVENrcE5lNTBzVGEwZzNMMkxmNHdsZkozamc3TUdRVzhrVXBadE5BcmVzblYxRENqRDhHT19Sdl9QQmUxTW5tWWNhdGFlT2xCR3YxTnZtOVBwbndqMG9ONDRXRUEtUE9YbnFTc21TLXpqdkh2dlhYTE1IbWhMQUUyeDQ5d0ttR3BmZUJHS0lfTWVoSWRtS3JGXy1sdm54cG8xZ2VvY3BCeW5YNGJlYWQ2dEdKY2s3dtIB3wFBVV95cUxQdjNDQkctVExvOVdzdEZ4aVJtaVZFaDJxQ19sOVN4ckphS1EwenNsS19GTWVPTF9CajZIYzV6MVNpNWxFVVNRUUQzTjlkWXZYaEFWUG8tYXYtZlBKN21QVzlUTVBlNFVobDFhRU9MOG1oNFJsM1QwQlhmeTdfclZ1dmJ4cFkyOTBlcVRQbnFBcUxmZnBvZDktSnIwR3dKUUFTcG1fLTlkbFRxYXJJdjZmd2g1eDVfYWRIMHk3SHpvN29uLVJPdjJfcjdmTWwzclBMNE16c2locnR0WTNMMllj?oc=5",
+      "date": "2026-12-29T12:41:59.000Z",
+      "source": "gnews",
+      "sourceName": "La Gazzetta del Mezzogiorno",
+      "sponda": null,
+      "town": null,
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZEVBUXM4eVdWNjQ0TWIyTGRMMmQwYXFyWUpRMVVYRFdfT2dod2x1NE9pVENrcE5lNTBzVGEwZzNMMkxmNHdsZkozamc3TUdRVzhrVXBadE5BcmVzblYxRENqRDhHT19Sdl9QQmUxTW5tWWNhdGFlT2xCR3YxTnZtOVBwbndqMG9ONDRXRUEtUE9YbnFTc21TLXpqdkh2dlhYTE1IbWhMQUUyeDQ5d0ttR3BmZUJHS0lfTWVoSWRtS3JGXy1sdm54cG8xZ2VvY3BCeW5YNGJlYWQ2dEdKY2s3dtIB3wFBVV95cUxQdjNDQkctVExvOVdzdEZ4aVJtaVZFaDJxQ19sOVN4ckphS1EwenNsS19GTWVPTF9CajZIYzV6MVNpNWxFVVNRUUQzTjlkWXZYaEFWUG8tYXYtZlBKN21QVzlUTVBlNFVobDFhRU9MOG1oNFJsM1QwQlhmeTdfclZ1dmJ4cFkyOTBlcVRQbnFBcUxmZnBvZDktSnIwR3dKUUFTcG1fLTlkbFRxYXJJdjZmd2g1eDV"
+    },
+    {
+      "title": "Probabile Formazione Como - Lecce - 17° Giornata",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PYXVNY3VNbnZSQkRvRE50MXlVN1FNMGRQeUE0RTNVbWhiM0VhU0RNQXJrLWJmNlBzby1aTkcwOUdDS1Q1QUhhMFdwT2hZT2pTZVJLYnIxd2JkeGZGUUxWZC1HRU5TRTdGVGM0?oc=5",
+      "date": "2026-12-29T12:36:28.000Z",
+      "source": "gnews",
+      "sourceName": "La Gazzetta dello Sport",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5PYXVNY3VNbnZSQkRvRE50MXlVN1FNMGRQeUE0RTNVbWhiM0VhU0RNQXJrLWJmNlBzby1aTkcwOUdDS1Q1QUhhMFdwT2hZT2pTZVJLYnIxd2JkeGZGUUxWZC1HRU5TRTdGVGM0?oc=5\" target=\"_blank\"&gt;Probabile Formazione Como - Lecce - 17° Giornata&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;La Gazzetta dello Sport&lt;/font&gt;"
+    },
+    {
+      "title": "Seduta mattutina a Martignano",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oNzFleTA2aENzYkk4QVc1c2xwUUJsS0pnM1lNbkNWZUNVS2h6TDNqeHJZNU5idEZOeXhodmtVNHN0NUsxaU1HeUdaZHF2OXZCVVJGNU9KMTNqQTA1aXBRWFF3?oc=5",
+      "date": "2026-12-29T12:26:00.000Z",
+      "source": "gnews",
+      "sourceName": "US Lecce",
+      "sponda": null,
+      "town": null,
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oNzFleTA2aENzYkk4QVc1c2xwUUJsS0pnM1lNbkNWZUNVS2h6TDNqeHJZNU5idEZOeXhodmtVNHN0NUsxaU1HeUdaZHF2OXZCVVJGNU9KMTNqQTA1aXBRWFF3?oc=5\" target=\"_blank\"&gt;Seduta mattutina a Martignano&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;US Lecce&lt;/font&gt;"
+    },
+    {
+      "title": "Como – Lecce: la designazione arbitrale",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jbnZrMy1Rbk9XbjREeDdwd3JFLV83N3ZDQjNKU2lSWG1SVy0zWVlMS3lFem4yVTVfZzlQUjNQTHVKR2czRTZWbFcwSTBFalYxMURWMlM3aER3Ym9zbnFCWVRiX1RhWVU?oc=5",
+      "date": "2026-12-29T12:06:00.000Z",
+      "source": "gnews",
+      "sourceName": "US Lecce",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jbnZrMy1Rbk9XbjREeDdwd3JFLV83N3ZDQjNKU2lSWG1SVy0zWVlMS3lFem4yVTVfZzlQUjNQTHVKR2czRTZWbFcwSTBFalYxMURWMlM3aER3Ym9zbnFCWVRiX1RhWVU?oc=5\" target=\"_blank\"&gt;Como – Lecce: la designazione arbitrale&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;US Lecce&lt;/font&gt;"
+    },
+    {
+      "title": "Fine anno al Castello Carlo V di Lecce: martedì 29 dicembre il concerto di Maria Mazzotta per Binario sud",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQb21VM200UUdibHVlYVpteUdYNTNxdU5fZ1g2TUEzOWVFck5GWDE4RkZhbjlEdUl6alp6TE9UcXdXb09heVN4bXNKTEQxT0RINGtsZ3lSYnVjMThfMXZHT1RNN0g5NF9zQlJCLWNkeEhLMEJ1TlVKTXplb3JVR0JSUkQ5OFVHOVZPcmxWa0ZXWlNNRktjWXlVTTFSLS03cUd0cmlYQ2RyQkU4UURoSUhzVG5yUHpZOEIyUktENjVmZzg2MmZhMGhIZWwzQ0phMXVkam5rcVlMZlJERFc4TnRkN3I5dXpOZw?oc=5",
+      "date": "2026-12-29T10:46:53.000Z",
+      "source": "gnews",
+      "sourceName": "LeccePrima",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQb21VM200UUdibHVlYVpteUdYNTNxdU5fZ1g2TUEzOWVFck5GWDE4RkZhbjlEdUl6alp6TE9UcXdXb09heVN4bXNKTEQxT0RINGtsZ3lSYnVjMThfMXZHT1RNN0g5NF9zQlJCLWNkeEhLMEJ1TlVKTXplb3JVR0JSUkQ5OFVHOVZPcmxWa0ZXWlNNRktjWXlVTTFSLS03cUd0cmlYQ2RyQkU4UURoSUhzVG5yUHpZOEIyUktENjVmZzg2MmZhMGhIZWwzQ0phMXVkam5rcVlMZlJERFc4TnRkN3I5dXpOZw?oc=5\" target=\"_blank\"&gt;Fine anno al Castello Carlo V di Lecce: martedì 29 dicembre il concerto di Maria Mazzotta per Binario sud&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;LeccePrima&lt;/font&gt;"
+    },
+    {
+      "title": "Gallipoli, Fratelli d’Italia sospende Minutello e Magno. Un segnale anche per Fasano",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWmdSRHlkZm5jYnoyV3pVT25naUcwVF9yM0hFSzN5MXc0M2hVV0MzckI2alZIYWRyWF93RWZocU5yUFNja1RZMFM0UnN1aUFLbVVTVUlJZEhyMklvUGhhSUVHNE02NC05X2xUdFhWU0N3NERpVDYzNERPMUtxS2IwenNGdUdoNGlKNEg0OFo4OGNsTDhWOU95ZkotZ1NHYUs2NzIySjh6Q0JiZw?oc=5",
+      "date": "2026-12-29T10:45:42.000Z",
+      "source": "gnews",
+      "sourceName": "LeccePrima",
+      "sponda": "ionio",
+      "town": "Gallipoli",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWmdSRHlkZm5jYnoyV3pVT25naUcwVF9yM0hFSzN5MXc0M2hVV0MzckI2alZIYWRyWF93RWZocU5yUFNja1RZMFM0UnN1aUFLbVVTVUlJZEhyMklvUGhhSUVHNE02NC05X2xUdFhWU0N3NERpVDYzNERPMUtxS2IwenNGdUdoNGlKNEg0OFo4OGNsTDhWOU95ZkotZ1NHYUs2NzIySjh6Q0JiZw?oc=5\" target=\"_blank\"&gt;Gallipoli, Fratelli d’Italia sospende Minutello e Magno. Un segnale anche per Fasano&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;LeccePrima&lt;/font&gt;"
+    },
+    {
+      "title": "Sticchi Damiani smaschera Bonucci: \"È bello incensare se stessi dicendo di aver rifiutato il Lecce quando non è vero\"",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR24zVmFpeTRJR2FHRkdyVDl2bzNNWF9tZ3FPRVBkbXNybGFqRHZ4MnlHRV93RmVZWmd5TndrQkhzaGNMQndQWXRVUUxfM1JkZDUtUjRqbm52ZEVrbE9rYVNYY1BIT0hQcHBaeEhPTjNuM0FqZFNWM2xGOHNFQU1VaXc3OTN3SEl5cGRZQWdBcVE2SXhXTi1ERlM0Y19oc2RpbzRrZ09JWjVNeE4zN2ZsVDFubnZWTUVjS2hMR2tPdW03WUFpQnFZS1ZJczZDV2IwUVRxM2IwdzdhWXVfTTMydFNaMUhPQQ?oc=5",
+      "date": "2026-12-29T10:37:07.000Z",
+      "source": "gnews",
+      "sourceName": "Fanpage",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR24zVmFpeTRJR2FHRkdyVDl2bzNNWF9tZ3FPRVBkbXNybGFqRHZ4MnlHRV93RmVZWmd5TndrQkhzaGNMQndQWXRVUUxfM1JkZDUtUjRqbm52ZEVrbE9rYVNYY1BIT0hQcHBaeEhPTjNuM0FqZFNWM2xGOHNFQU1VaXc3OTN3SEl5cGRZQWdBcVE2SXhXTi1ERlM0Y19oc2RpbzRrZ09JWjVNeE4zN2ZsVDFubnZWTUVjS2hMR2tPdW03WUFpQnFZS1ZJczZDV2IwUVRxM2IwdzdhWXVfTTMydFNaMUhPQQ?oc=5\" target=\"_blank\"&gt;Sticchi Damiani smaschera Bonucci: \"È bello incensare se stessi dicendo di aver rifiutato il Lecce quando non è vero\"&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Fanpage&lt;/font&gt;"
+    },
+    {
+      "title": "Lecce, cambia la guida tecnica ma non si azzera lo staff: restano i preparatori",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa0htb2ctWVNwSTNvZ2s3VVR4Wkp4aFNCV3lRTzgtY29qeFg4cmY4TEEzb0EyU2Fkc3RSdTRPN3liUTlNNmFJQTNqMVZnbE1ueEFNb2cxWm1jRVFYVmVKOEpEZG1OaEg0VmM3OWZ5WVpzU3JCQ2RmZUF5dGJUNlhUMjVEZnYzRTA?oc=5",
+      "date": "2026-12-29T09:06:00.000Z",
+      "source": "gnews",
+      "sourceName": "LeccePrima",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPa0htb2ctWVNwSTNvZ2s3VVR4Wkp4aFNCV3lRTzgtY29qeFg4cmY4TEEzb0EyU2Fkc3RSdTRPN3liUTlNNmFJQTNqMVZnbE1ueEFNb2cxWm1jRVFYVmVKOEpEZG1OaEg0VmM3OWZ5WVpzU3JCQ2RmZUF5dGJUNlhUMjVEZnYzRTA?oc=5\" target=\"_blank\"&gt;Lecce, cambia la guida tecnica ma non si azzera lo staff: restano i preparatori&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;LeccePrima&lt;/font&gt;"
+    },
+    {
+      "title": "Teatro Apollo, in scena \"Le avventure di Pinocchio\"",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbTEzVngzMEhWeVkyaGZMRmVKa2h4TlJJMlVPWC00Q2NzTi1yZy1aXzdoYWNLZGZkSl9JVF82enNPNExMOUtmMWE3OUdJeWJGT18zakNUdzVIcG0yb3F0OHRYTGpsSXdwM0paTmpnTTkyZ0VycEphOWphZURrS2FHenlQS1YzYlMyV0czMVpSdUpQNXM?oc=5",
+      "date": "2026-12-29T07:05:53.000Z",
+      "source": "gnews",
+      "sourceName": "Spazio Aperto Salento",
+      "sponda": null,
+      "town": null,
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQbTEzVngzMEhWeVkyaGZMRmVKa2h4TlJJMlVPWC00Q2NzTi1yZy1aXzdoYWNLZGZkSl9JVF82enNPNExMOUtmMWE3OUdJeWJGT18zakNUdzVIcG0yb3F0OHRYTGpsSXdwM0paTmpnTTkyZ0VycEphOWphZURrS2FHenlQS1YzYlMyV0czMVpSdUpQNXM?oc=5\" target=\"_blank\"&gt;Teatro Apollo, in scena \"Le avventure di Pinocchio\"&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Spazio Aperto Salento&lt;/font&gt;"
+    },
+    {
+      "title": "Gallipoli si prepara ad ospitare il Cross del Salento: in arrivo centinaia di atleti da ogni angolo d'Italia",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkZ6ZnRFdDl3T1h2WDBqc0ZDeVJCRUdKTmxCUzRHUzExcmdXWmZJTUNqNjAybVZNN0VFMENjLVBDa3lVejlHTUNOZk9idVU4ZHVjYm5mNVRhZlhHa2NfY0lHSFdqa3M5alBGLTFhV0s1VDB2WEZUZXV2WktFR3dXcDQxTi0xcXYzWml1OW5FZVVfeFJKQ01hdWdFblFDQVhQX1hwb19qNVZIZUFFU0o00gGuAUFVX3lxTE1oTlJSSXdVYTIzV2NrSnUyYUhsS1JNUTFfV1JXMXpZME0waVNPS3ZBNVFHcjNIbkZBQ1dGRG44WV9Tc2F3Nlhtb25XYmZwRUtrS2VwYTFNeDNwUDRPU1ZrSkVSd3dvN1ZJX3dWOGlBUE1TV2JGTFFYY01BTGp1WXVoRi04X1ltZ2l1aVRaUUQ1RDFUNExrZXJqUm1lQnQ3VVdXb2o1NXRfTkFaZVpIQQ?oc=5",
+      "date": "2026-12-29T04:00:05.000Z",
+      "source": "gnews",
+      "sourceName": "Quotidiano Di Puglia",
+      "sponda": "ionio",
+      "town": "Gallipoli",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkZ6ZnRFdDl3T1h2WDBqc0ZDeVJCRUdKTmxCUzRHUzExcmdXWmZJTUNqNjAybVZNN0VFMENjLVBDa3lVejlHTUNOZk9idVU4ZHVjYm5mNVRhZlhHa2NfY0lHSFdqa3M5alBGLTFhV0s1VDB2WEZUZXV2WktFR3dXcDQxTi0xcXYzWml1OW5FZVVfeFJKQ01hdWdFblFDQVhQX1hwb19qNVZIZUFFU0o00gGuAUFVX3lxTE1oTlJSSXdVYTIzV2NrSnUyYUhsS1JNUTFfV1JXMXpZME0waVNPS3ZBNVFHcjNIbkZBQ1dGRG44WV9Tc2F3Nlhtb25XYmZwRUtrS2VwYTFNeDNwUDRPU1ZrSkVSd3dvN1ZJX3dWOGlBUE1TV2JGTFFYY01BTGp1WXVoRi04X1ltZ2l1aVRaUUQ1RDFUNExrZXJqUm1lQnQ3VVdXb2o1NXRfTkFaZVpIQQ?oc=5\" target=\"_blank\"&gt;Gallipoli si prepara ad ospitare il Cross del S"
+    },
+    {
+      "title": "Lecce, Inchiesta su un concordato, coinvolti un magistrato, avvocati e commercialisti: scattano le perquisizioni",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsaFUydFFpOW02eUlHbGcwdmlER2RQcGRjeTNQNDd3b3oxOHExWUZnYVBkamlOV3JWUldBUk1lUGc2NzlTX1otcDNNb1BOd1AwdklremtNd3FCREpVZURGd1V4NA?oc=5",
+      "date": "2026-12-28T21:42:19.000Z",
+      "source": "gnews",
+      "sourceName": "Antenna Sud",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsaFUydFFpOW02eUlHbGcwdmlER2RQcGRjeTNQNDd3b3oxOHExWUZnYVBkamlOV3JWUldBUk1lUGc2NzlTX1otcDNNb1BOd1AwdklremtNd3FCREpVZURGd1V4NA?oc=5\" target=\"_blank\"&gt;Lecce, Inchiesta su un concordato, coinvolti un magistrato, avvocati e commercialisti: scattano le perquisizioni&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Antenna Sud&lt;/font&gt;"
+    },
+    {
+      "title": "Capodanno in piazza Sant’Oronzo 2026–2027",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZGFIOFloMjFmR25PQW1kRGE3elJCRTRVRVNJdXVWVEtaZXA1OFpkMm5EU2RpcVctcmdMeEpfQjZFTHBzWjlyaEpkWHNmQnEzMzlTNzNXN0Jmb2UzMzVaTE8zRUZXMmsyaTFKalpjTzRKZUhjWmdXQTMtVmhVcVBIbHJUNGpNTjkwVy1XSTh3VVoxUVp2c1p6OHJFVQ?oc=5",
+      "date": "2026-12-28T20:32:34.000Z",
+      "source": "gnews",
+      "sourceName": "Comune di Lecce",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQZGFIOFloMjFmR25PQW1kRGE3elJCRTRVRVNJdXVWVEtaZXA1OFpkMm5EU2RpcVctcmdMeEpfQjZFTHBzWjlyaEpkWHNmQnEzMzlTNzNXN0Jmb2UzMzVaTE8zRUZXMmsyaTFKalpjTzRKZUhjWmdXQTMtVmhVcVBIbHJUNGpNTjkwVy1XSTh3VVoxUVp2c1p6OHJFVQ?oc=5\" target=\"_blank\"&gt;Capodanno in piazza Sant’Oronzo 2026–2027&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Comune di Lecce&lt;/font&gt;"
+    },
+    {
+      "title": "Da Barletta alla new entry Gallipoli, motori accesi verso le urne",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT29saDVFNWdKY1R3bUl0T0ZZcVNielR1OGI4cEppVmZObGYyeFdUWjZUUjlvTUwyRVhYMDdwbVZ0dFkzRllyYUNxNDhaMlg1WW9WZGtaR1YtdXBvUTRqMlpJQy0xTTFaelB0WlNrZTRzbnE3c3k1R2FXOWllSXNDSGc0NGw0RWk1Q2d5WjdrWVhjWEUwYVBGMHJQOWFjdy15R25jUFdwT0pJbGJHQW1rNDYxWmg2YTlSTzhHYml1RVVtMGRUaHI4MdIBzgFBVV95cUxNV0hxYVZ1NC0wSU5zbS1hazFTVHcxeF9kanV1eEl3MG5fc1ZPZkFkN09wcGpvRC0tSEJfRmNNOVB0eWU4dXdwekFiTEZhei0yTVB1YWxvd3VMSGVCSmN2Y1NrN1ZsSEdBendHMXJJb3RtVVFoSkd0ZUdvS0xMTHZKVklWMGFQQU5yQzlqdTROWmstZW04aV9Qbkx0cEVqV0tsMDZKbjNRcTZzLTh5QkRPTGhWYUN4V3U3cUhKbEFUMEVELWVtQTA1dnFGSndzUQ?oc=5",
+      "date": "2026-12-28T20:21:00.000Z",
+      "source": "gnews",
+      "sourceName": "RaiNews",
+      "sponda": "ionio",
+      "town": "Gallipoli",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT29saDVFNWdKY1R3bUl0T0ZZcVNielR1OGI4cEppVmZObGYyeFdUWjZUUjlvTUwyRVhYMDdwbVZ0dFkzRllyYUNxNDhaMlg1WW9WZGtaR1YtdXBvUTRqMlpJQy0xTTFaelB0WlNrZTRzbnE3c3k1R2FXOWllSXNDSGc0NGw0RWk1Q2d5WjdrWVhjWEUwYVBGMHJQOWFjdy15R25jUFdwT0pJbGJHQW1rNDYxWmg2YTlSTzhHYml1RVVtMGRUaHI4MdIBzgFBVV95cUxNV0hxYVZ1NC0wSU5zbS1hazFTVHcxeF9kanV1eEl3MG5fc1ZPZkFkN09wcGpvRC0tSEJfRmNNOVB0eWU4dXdwekFiTEZhei0yTVB1YWxvd3VMSGVCSmN2Y1NrN1ZsSEdBendHMXJJb3RtVVFoSkd0ZUdvS0xMTHZKVklWMGFQQU5yQzlqdTROWmstZW04aV9Qbkx0cEVqV0tsMDZKbjNRcTZzLTh5QkRPTGhWYUN4V3U3cUhKbEFUMEVELWVtQTA1dnFGSnd"
+    },
+    {
+      "title": "«Soldi per il giudice e il commissario»: inchiesta per concussione, perquisiti uno studio legale e una commercialista a Lecce",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTjNNay1mbjdPV182V3NfNlYybTcySExkVldlaE1oRG1adWx5SUpKSnlpd0RzdVhIZ0lxOG9lcnJPQU42bks1ZHlodjlOd0ZYZWoxT1ZLRENhMkRIWXNpSDNJSUN2RWhqczRWV1IxNXNmNV9EbWY2TWNfRFhEc2NGSk94QnRtUnlzd1dpekF0ZHlqdjVndW9odzd0aExTSVh0MlVQMUk4N0k5emx3WHRYRS11Uk05cTdVNXpsT19EWmdXeEFlTFppVjFtU3JpU1o0VFZnNEZrTkxVRmIzc1o3QlFOa1BsbHZiMEhrN3pJY1lMd1BkbjU0VTVvVUU1NjRQUkU2UGQycXJYWDdJdnhvUFR6VdIBkgJBVV95cUxOWU52U0ppUDFKUWwyNTIzZVZVNGZzMVc2akt5VDdmY0ZGMnBjeWRWaFNFMjZPOFRaMDZvdUNGTEZINlN1dDVVZHAtVTRBRHI4VkVDWi1IRWUxZGxUaFFfcExyVjRSTVY2Q0FzaXhBVXhHUlVFeXFUUkJYcFJkY1FyaWpWWVFzWEF2TTJtVlRUb3FzOHF1VHI3ZnMzLVdxWVJROEZodk1NUHp0SXFRbW5MWGxLTW1ZVWZ6SF9YclFqbUFnT2VPQVJleFl1alpVV1lfRXRFVmpOQm5aaUdjNE1vZGNvZXp5R1BhdG9JR2cwWHFFeGthVHN4NDBWSUhhYmxXU3hlOHZJUlJKbzFORUpabkR3?oc=5",
+      "date": "2026-12-28T19:31:17.000Z",
+      "source": "gnews",
+      "sourceName": "La Gazzetta del Mezzogiorno",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxQTjNNay1mbjdPV182V3NfNlYybTcySExkVldlaE1oRG1adWx5SUpKSnlpd0RzdVhIZ0lxOG9lcnJPQU42bks1ZHlodjlOd0ZYZWoxT1ZLRENhMkRIWXNpSDNJSUN2RWhqczRWV1IxNXNmNV9EbWY2TWNfRFhEc2NGSk94QnRtUnlzd1dpekF0ZHlqdjVndW9odzd0aExTSVh0MlVQMUk4N0k5emx3WHRYRS11Uk05cTdVNXpsT19EWmdXeEFlTFppVjFtU3JpU1o0VFZnNEZrTkxVRmIzc1o3QlFOa1BsbHZiMEhrN3pJY1lMd1BkbjU0VTVvVUU1NjRQUkU2UGQycXJYWDdJdnhvUFR6VdIBkgJBVV95cUxOWU52U0ppUDFKUWwyNTIzZVZVNGZzMVc2akt5VDdmY0ZGMnBjeWRWaFNFMjZPOFRaMDZvdUNGTEZINlN1dDVVZHAtVTRBRHI4VkVDWi1IRWUxZGxUaFFfcExyVjRSTVY2Q0FzaXhBVXhHUlVFeXFUUkJYcFJkY1FyaWp"
+    },
+    {
+      "title": "Alba dei Popoli a Otranto: da martedì 29 dicembre fino a Piovani al sorgere del primo sole del nuovo anno",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmZ4SjFCX3Jya2JMWWhycHdxS0pKLU9CMmlQdUhQQlFyVTdIZUhMcFhQekl6MU44N2Jaa0Vmd3ZDS1YtUGNrN2pvMUlqWWRFVEtzU0d3MmxBLW83VjBHSDNiekZzVjFiT2RRR3J2OHR5SVJBbFd4NmN2UmxXNDFIb3NUY2dHUQ?oc=5",
+      "date": "2026-12-28T19:22:42.000Z",
+      "source": "gnews",
+      "sourceName": "LeccePrima",
+      "sponda": "adriatico",
+      "town": "Otranto",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmZ4SjFCX3Jya2JMWWhycHdxS0pKLU9CMmlQdUhQQlFyVTdIZUhMcFhQekl6MU44N2Jaa0Vmd3ZDS1YtUGNrN2pvMUlqWWRFVEtzU0d3MmxBLW83VjBHSDNiekZzVjFiT2RRR3J2OHR5SVJBbFd4NmN2UmxXNDFIb3NUY2dHUQ?oc=5\" target=\"_blank\"&gt;Alba dei Popoli a Otranto: da martedì 29 dicembre fino a Piovani al sorgere del primo sole del nuovo anno&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;LeccePrima&lt;/font&gt;"
+    },
+    {
+      "title": "La Finanza torna all’Università del Salento: acquisite altre carte sui finanziamenti della Regione a Eka",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxONnY0YXV2RVBXR0p2RGttSWJMaVdpSmRZTnRVZUYzUW5id1pVbXNoQnVBcVRQXzMwZnp2dUhBRnFEM244eU56VzhBbnl1OGt5dk53XzYweEVRbXpDNVhxeFZhMUxGTTVHbFpDWkF4X2Z1WHA3azczSHdrNnB5czRpbjhaSE5lSGJ2aUJUd3ZiWEdTRlZDZ3pEVDNNcjJjcnlnVTFRR3NrWllQOV9neGNvVUNvV240SkZmaFNRbzk2QzgzSzFTb3ptOTktUEpvb2VIZllReE9pbzQ3bmZUVzJGSzhySVIwRllia011Vk9KcWFkOTd1RXdzbjZWN19MSFpCV09v0gGCAkFVX3lxTFB0UGQxbHM0NnhkdTlkLWZkNkdFLXZkTFVRci13dzBLV05jR3FwQUN0ekU4Sm4xaXU5aWlia3lmdF90M252cFJDUWwzbHJIOE13dG9uSlRteUd1QjZicHY4OVdBRjlCOG5NR1BXcElGZTVUeGU5UEM5YUtnNkV4S2lVNGFnNUJJY3BsbFZzUktYUjlYN3ZkYk1DVGEtSmNTR3hQT3AxUkFRNHAyNTRTSzRGaGNlVDJLMldzYUdCNlc1aDVPZ0hZOFE4bE1fN0VTanBiSjNEMlVadF94NnE4N2RFT1Y1WkFWT0tpc3MzYXhvcVNCNWtyY0F2MHZMTnlOOXY5QQ?oc=5",
+      "date": "2026-12-28T18:28:00.000Z",
+      "source": "gnews",
+      "sourceName": "La Gazzetta del Mezzogiorno",
+      "sponda": null,
+      "town": null,
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxONnY0YXV2RVBXR0p2RGttSWJMaVdpSmRZTnRVZUYzUW5id1pVbXNoQnVBcVRQXzMwZnp2dUhBRnFEM244eU56VzhBbnl1OGt5dk53XzYweEVRbXpDNVhxeFZhMUxGTTVHbFpDWkF4X2Z1WHA3azczSHdrNnB5czRpbjhaSE5lSGJ2aUJUd3ZiWEdTRlZDZ3pEVDNNcjJjcnlnVTFRR3NrWllQOV9neGNvVUNvV240SkZmaFNRbzk2QzgzSzFTb3ptOTktUEpvb2VIZllReE9pbzQ3bmZUVzJGSzhySVIwRllia011Vk9KcWFkOTd1RXdzbjZWN19MSFpCV09v0gGCAkFVX3lxTFB0UGQxbHM0NnhkdTlkLWZkNkdFLXZkTFVRci13dzBLV05jR3FwQUN0ekU4Sm4xaXU5aWlia3lmdF90M252cFJDUWwzbHJIOE13dG9uSlRteUd1QjZicHY4OVdBRjlCOG5NR1BXcElGZTVUeGU5UEM5YUtnNkV4S2lVNGFnNUJJY3BsbFZzUktYUjl"
+    },
+    {
+      "title": "La composizione dello Staff Tecnico",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kTFliUDhKZDBRSEotQ0ZvT3BMUlNQbktDdjlqRE5vVHBfdHJoem9JOWNKVVY1S1ZRM0ljS2hqNWlmbUVqdXF1dUx1Z25tYnNmOWRRdEJHYlk5RVhfb2dXZDNVODNxdw?oc=5",
+      "date": "2026-12-28T16:33:47.000Z",
+      "source": "gnews",
+      "sourceName": "US Lecce",
+      "sponda": null,
+      "town": null,
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kTFliUDhKZDBRSEotQ0ZvT3BMUlNQbktDdjlqRE5vVHBfdHJoem9JOWNKVVY1S1ZRM0ljS2hqNWlmbUVqdXF1dUx1Z25tYnNmOWRRdEJHYlk5RVhfb2dXZDNVODNxdw?oc=5\" target=\"_blank\"&gt;La composizione dello Staff Tecnico&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;US Lecce&lt;/font&gt;"
+    },
+    {
+      "title": "Nozze da Formula 1 in Salento, il pilota Bearman tra gli invitati balla la pizzica",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObGdRWDU3V1J0Y1RqUVA1TVJBUWo1MHYzNzc4dEUtS2ZUaS10bldLaS02Skgzd3lYam93ZkhOUDJrYnNjSW03Sy1LN2FrUTBQSTVtb2RubTdaUUJ2ZWE4X1FGRS1Rd2NTX01DTVZMYjRablU2N0RETUlwQVNHTlZEVUFrY3lsYnN0Y0swWTRyWV92SmkzajBtLUFPUlctWkNZSjBkSkxsa2ZIeTlFMW41RkpIaWhpVTNqQ0QyUkhjTncyQ3prSkZ1X2JlT0VjbTU2VWdiVUJfd1RfbnYwcEHSAdwBQVVfeXFMT2ZseTlfV25ySllVNzVXZG1aSGNpbktOT05LLW9fSFZsY2VTNlBsczZsWUl4eTVuOC1QYU9nUG4xYXMzSnhEd3dYSmxrWHZONkFuSDFZNmNSOWFNckFyN3JYZE9nX19INDBnSHA5Y2pzaHRXb3p3Q2tqYXUyR3p6MFJUVmJ0YmtobzZmOWdVSzJqODNMaGxmUkw1d3piek9vb3JvUkhHVk83X0ZOVmlzRWNpSE5YdTFJUXBfQzJiMGxTTl9jbE9ubF9hSlZCZ0tneV9jTWtJbkR0eFBiSg?oc=5",
+      "date": "2026-12-28T15:55:00.000Z",
+      "source": "gnews",
+      "sourceName": "La Gazzetta del Mezzogiorno",
+      "sponda": null,
+      "town": null,
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxObGdRWDU3V1J0Y1RqUVA1TVJBUWo1MHYzNzc4dEUtS2ZUaS10bldLaS02Skgzd3lYam93ZkhOUDJrYnNjSW03Sy1LN2FrUTBQSTVtb2RubTdaUUJ2ZWE4X1FGRS1Rd2NTX01DTVZMYjRablU2N0RETUlwQVNHTlZEVUFrY3lsYnN0Y0swWTRyWV92SmkzajBtLUFPUlctWkNZSjBkSkxsa2ZIeTlFMW41RkpIaWhpVTNqQ0QyUkhjTncyQ3prSkZ1X2JlT0VjbTU2VWdiVUJfd1RfbnYwcEHSAdwBQVVfeXFMT2ZseTlfV25ySllVNzVXZG1aSGNpbktOT05LLW9fSFZsY2VTNlBsczZsWUl4eTVuOC1QYU9nUG4xYXMzSnhEd3dYSmxrWHZONkFuSDFZNmNSOWFNckFyN3JYZE9nX19INDBnSHA5Y2pzaHRXb3p3Q2tqYXUyR3p6MFJUVmJ0YmtobzZmOWdVSzJqODNMaGxmUkw1d3piek9vb3JvUkhHVk83X0ZOVmlzRWNpSE5YdTF"
+    },
+    {
+      "title": "Come giocherà il Lecce di Antonio Calabro: modulo, titolari e le parole del nuovo allenatore",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNDdacGswaTRIZ3l6QkVLeUM4ZVlGNk1feDYxYzBfWnptdWdIbFFNNk5MTGpnMEVrNmJwTlZCcFBTMEFoMVZHak5JWE41NzhnZDhJdkEyVDJ0VVl0bDVSMVY4NDdnUTVyVUNoWkxNSWx4MExvS1JWY2Q0dThQX3FKdjVlRTFjRnM4QmhxMi12RHlTTFhUZC1CMGM4STNGNzd5c0ZRZlAwOHdaNVU1dnRkOFNDRmY3R2d5QWJWSkNzZGxJMXdNd1N0cThBRllPTDRFNXhVY0NTTHBtQQ?oc=5",
+      "date": "2026-12-28T15:15:11.000Z",
+      "source": "gnews",
+      "sourceName": "Goal.com",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNDdacGswaTRIZ3l6QkVLeUM4ZVlGNk1feDYxYzBfWnptdWdIbFFNNk5MTGpnMEVrNmJwTlZCcFBTMEFoMVZHak5JWE41NzhnZDhJdkEyVDJ0VVl0bDVSMVY4NDdnUTVyVUNoWkxNSWx4MExvS1JWY2Q0dThQX3FKdjVlRTFjRnM4QmhxMi12RHlTTFhUZC1CMGM4STNGNzd5c0ZRZlAwOHdaNVU1dnRkOFNDRmY3R2d5QWJWSkNzZGxJMXdNd1N0cThBRllPTDRFNXhVY0NTTHBtQQ?oc=5\" target=\"_blank\"&gt;Come giocherà il Lecce di Antonio Calabro: modulo, titolari e le parole del nuovo allenatore&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Goal.com&lt;/font&gt;"
+    },
+    {
+      "title": "Primo allenamento agli ordini di mister Calabro",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hNFFBTm5UaVI4NGstTnA3NWVNbE1sNlVmOGV6WHhqTklpcmxkcmhQVjJLUVZBTGs5ejU0ODRRb2NfRmtsSFQ0QVdMdnhmc29pVkd6QUpBOHRoUU1hRG91eWVmTUNkclhpX2EwSHRma1Atd2JYdUE?oc=5",
+      "date": "2026-12-28T15:08:00.000Z",
+      "source": "gnews",
+      "sourceName": "US Lecce",
+      "sponda": null,
+      "town": null,
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1hNFFBTm5UaVI4NGstTnA3NWVNbE1sNlVmOGV6WHhqTklpcmxkcmhQVjJLUVZBTGs5ejU0ODRRb2NfRmtsSFQ0QVdMdnhmc29pVkd6QUpBOHRoUU1hRG91eWVmTUNkclhpX2EwSHRma1Atd2JYdUE?oc=5\" target=\"_blank\"&gt;Primo allenamento agli ordini di mister Calabro&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;US Lecce&lt;/font&gt;"
+    },
+    {
+      "title": "Oliver Bearman in Salento: il pilota della Haas al matrimonio del preparatore a Otranto e Casarano",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkRES2liODl5c1VqRW1YN09GY0VYeEp4WGhGaWtpWWFJb3JDNjkzMm80dlQ4cXpsa0dKMUc1U2w4MG5oWk9wdVZhaE9QaU9icmdoRS1DYUhwajdGc1lZV29KX3ZFcnRLbEpxNG5QTmRTVS1HRUZCX2FzQ1BPSEViWjg2anFrb0JzbGtiS003Tm92amFnbTdaV3FoUkwzNmEwWkR0cHd1OTQ3ekpqVnpQTVJkMU1Zd0RyRlpkZDUyS1JVdnI4ZGV30gHMAUFVX3lxTE1nZ0FSczJMdGx2c2JyZVFtWFR6TUJCSHVPdk5iVGFMRHJVcXpPX2ZxdXJ1c2xzQldXdjVQNEd4V3pnZGZMalh6RkN5Y3BUc0JQZ25MTF95eTU5dWROM2xUZGtrczZCMlBWUDJwVUVESGhsYmhjQXI5T0lTczlWR3I3cUhaZkZ2alVNNFZBdm02SU5uU0hNSDVfSTFra3h5dThFTkh0WENaeEhrUTNGR01rVGVyN3BJaXZ1WGZxRm0tWXR6UDlRQWxmQWZTOA?oc=5",
+      "date": "2026-12-28T14:53:44.000Z",
+      "source": "gnews",
+      "sourceName": "Quotidiano Di Puglia",
+      "sponda": "adriatico",
+      "town": "Otranto",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkRES2liODl5c1VqRW1YN09GY0VYeEp4WGhGaWtpWWFJb3JDNjkzMm80dlQ4cXpsa0dKMUc1U2w4MG5oWk9wdVZhaE9QaU9icmdoRS1DYUhwajdGc1lZV29KX3ZFcnRLbEpxNG5QTmRTVS1HRUZCX2FzQ1BPSEViWjg2anFrb0JzbGtiS003Tm92amFnbTdaV3FoUkwzNmEwWkR0cHd1OTQ3ekpqVnpQTVJkMU1Zd0RyRlpkZDUyS1JVdnI4ZGV30gHMAUFVX3lxTE1nZ0FSczJMdGx2c2JyZVFtWFR6TUJCSHVPdk5iVGFMRHJVcXpPX2ZxdXJ1c2xzQldXdjVQNEd4V3pnZGZMalh6RkN5Y3BUc0JQZ25MTF95eTU5dWROM2xUZGtrczZCMlBWUDJwVUVESGhsYmhjQXI5T0lTczlWR3I3cUhaZkZ2alVNNFZBdm02SU5uU0hNSDVfSTFra3h5dThFTkh0WENaeEhrUTNGR01rVGVyN3BJaXZ1WGZxRm0tWXR6UDlRQWxmQWZTOA?"
+    },
+    {
+      "title": "Prof a riposo senza pensione a 67 anni, il ricorso a Lecce e la svolta: in cattedra fino a 71 anni",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQVh2YzNuZ1FBRWZnVmpNYlRKT3UxcUo5QmtxV0RucUNkTGF2SDRabXBVTlI4QkkwRzFzTjROZzJab0QwWnRnMUV0VlF5Z01ZRlRCMzEwT3d2QUlxMG5DRWhkMnFjX0c3dkU0Zk9FUW5Ia3ByTDBwQjFjTDZkWVlxSHFMTzBkMUlablRoRkpMNmVBQ0c5MTVXVm5KSF9peVdzakRQY2ROaHLSAa4BQVVfeXFMTXNQdTNhaXUtcHBhNWxmWXpkbEN5WGxoRHNZYklsRFJ6Z0F2UHFhU2JRaUw2RmVlMnRQcWpLSFEtYk1KSHRiUkdTUVd2bWhZaDQ0bHJ2all6T2RGazFELTBDdzJMaVpfQ1JMdC1oenZicWVVUGZpM1I1bDBMcVJsMGI2UVZPX0RoNFlRenBRWF9hVi1LUUtvS3RjWTh5bmlQRjFBd2RmbjIwcEtBR1h3?oc=5",
+      "date": "2026-12-28T14:25:38.000Z",
+      "source": "gnews",
+      "sourceName": "Il Messaggero",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQVh2YzNuZ1FBRWZnVmpNYlRKT3UxcUo5QmtxV0RucUNkTGF2SDRabXBVTlI4QkkwRzFzTjROZzJab0QwWnRnMUV0VlF5Z01ZRlRCMzEwT3d2QUlxMG5DRWhkMnFjX0c3dkU0Zk9FUW5Ia3ByTDBwQjFjTDZkWVlxSHFMTzBkMUlablRoRkpMNmVBQ0c5MTVXVm5KSF9peVdzakRQY2ROaHLSAa4BQVVfeXFMTXNQdTNhaXUtcHBhNWxmWXpkbEN5WGxoRHNZYklsRFJ6Z0F2UHFhU2JRaUw2RmVlMnRQcWpLSFEtYk1KSHRiUkdTUVd2bWhZaDQ0bHJ2all6T2RGazFELTBDdzJMaVpfQ1JMdC1oenZicWVVUGZpM1I1bDBMcVJsMGI2UVZPX0RoNFlRenBRWF9hVi1LUUtvS3RjWTh5bmlQRjFBd2RmbjIwcEtBR1h3?oc=5\" target=\"_blank\"&gt;Prof a riposo senza pensione a 67 anni, il ricorso a Lecc"
+    },
+    {
+      "title": "Lecce, la bellezza di venirci fuori stagione",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55OHNPTDNsSS1sZk5DVVNBM29Ja2xuOV84aGY3ZzR4WlhqQ2YteHVKeEJPNDRQU01WeGQtSDRBRGZjZ1JKOTFjYWstOXJ3QXBlcVFkYTNYajBNRTM2V0FQRGdpT3I0ZUV4X3dIeUNkcm4?oc=5",
+      "date": "2026-12-28T14:24:47.000Z",
+      "source": "gnews",
+      "sourceName": "Dove Viaggi Corriere",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE55OHNPTDNsSS1sZk5DVVNBM29Ja2xuOV84aGY3ZzR4WlhqQ2YteHVKeEJPNDRQU01WeGQtSDRBRGZjZ1JKOTFjYWstOXJ3QXBlcVFkYTNYajBNRTM2V0FQRGdpT3I0ZUV4X3dIeUNkcm4?oc=5\" target=\"_blank\"&gt;Lecce, la bellezza di venirci fuori stagione&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Dove Viaggi Corriere&lt;/font&gt;"
+    },
+    {
+      "title": "Gallipoli saluta il 2026 tra tradizione, musica e spettacolo: torna la Notte dei Pupi e il cielo sul mare si illumina con il Drone Light Show",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWUU0Q0VERFhWRzB1TW00anExcUhqeDJSdVVoU2RHYnloeS14cnRNWDZqVzAzS3lnY1NBbE04b25welIxU3hWWExNZGFya242Vl9oZGRtSXlwMGg3UHRhRi1xX0E2QlpfSlhmYmt1TWlxTXBsMG5lZzNPT0tDbzdDSkdRQi10YjFMWEx1R3RTdmVCRmg3N0NzN19ydEs0Qm5XYjczSk1xR3gxbjU0WE1vb0ZtSEZFRlItNnhrd3ozd1RIeThYT2FwREdscGQ1ZjRWM25jUXQwVUt0WWE2LUlBRkpkUjk3MXZFdE5yQndxUlRoR1hXcTRWNWVJQzJBZmNobWV5OVc1eldNeFZPUnc?oc=5",
+      "date": "2026-12-28T14:03:29.000Z",
+      "source": "gnews",
+      "sourceName": "Corriere Salentino",
+      "sponda": "ionio",
+      "town": "Gallipoli",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxNWUU0Q0VERFhWRzB1TW00anExcUhqeDJSdVVoU2RHYnloeS14cnRNWDZqVzAzS3lnY1NBbE04b25welIxU3hWWExNZGFya242Vl9oZGRtSXlwMGg3UHRhRi1xX0E2QlpfSlhmYmt1TWlxTXBsMG5lZzNPT0tDbzdDSkdRQi10YjFMWEx1R3RTdmVCRmg3N0NzN19ydEs0Qm5XYjczSk1xR3gxbjU0WE1vb0ZtSEZFRlItNnhrd3ozd1RIeThYT2FwREdscGQ1ZjRWM25jUXQwVUt0WWE2LUlBRkpkUjk3MXZFdE5yQndxUlRoR1hXcTRWNWVJQzJBZmNobWV5OVc1eldNeFZPUnc?oc=5\" target=\"_blank\"&gt;Gallipoli saluta il 2026 tra tradizione, musica e spettacolo: torna la Notte dei Pupi e il cielo sul mare si illumina con il Drone Light Show&lt;/a&gt;&nbsp;&"
+    },
+    {
+      "title": "Nozze da Formula 1 in Salento, Bearman tra gli invitati balla la pizzica",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWkJzbk9CVTd1UVZhUEViRXlwcmhrRVlCRUdEREpfaUFhTWNLYW93clotQlROYzVrYzdMTWRaTmtYdWlpUlFVb1lVQXc0MDZvbWJtT2l5QzRqVmVkMlZPVG5tMnJQaTVWa0VoOXJyVUtzTVM4a1pWMGlRNUZ2dU42dGpsWGpGTF9RdzNacHQyMXdvQTA5VmlsZWVjR2VuSFh5Tk9vOWdydWtZYVFILWEzWWhmQTFzWDZERmxZcmtvOUo4ejE2SHJaSHFZelVFN2I3YnRGdDdOVWR4ZkNVd096UElyaDQ3eGZ3WjJoTVJCZmjSAfYBQVVfeXFMUGdNWVAzYm9YWXdsMGNsdXJ1MkpBNk9hTlVYWHN5QlV4RXlNMHpLUjd5OGMyY1AwMi01QUpoVUE3QmRNX0NYaTJDMGpPWEFDelFYLWR3NmRsZnp2b29aRE96SjhpcDFtanlQeWtHc3JWTlFxc0FYRU9ZY3J2c3ZQTWd3MlllZGV1THptVGY1cGVVb1hqczZGWThSeklHYTllaFc1dWwya2RfWnEtQUU0SXF1Y056alFSTW90T1pTNC1TaUU0TVVfN29QWnFrMkYtTkFZNGZFRGt0OVlZVEIzeXh5U0hrQUxHZ0JhWlZ2Yjhwd2JWamR3?oc=5",
+      "date": "2026-12-28T13:49:00.000Z",
+      "source": "gnews",
+      "sourceName": "ANSA",
+      "sponda": null,
+      "town": null,
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWkJzbk9CVTd1UVZhUEViRXlwcmhrRVlCRUdEREpfaUFhTWNLYW93clotQlROYzVrYzdMTWRaTmtYdWlpUlFVb1lVQXc0MDZvbWJtT2l5QzRqVmVkMlZPVG5tMnJQaTVWa0VoOXJyVUtzTVM4a1pWMGlRNUZ2dU42dGpsWGpGTF9RdzNacHQyMXdvQTA5VmlsZWVjR2VuSFh5Tk9vOWdydWtZYVFILWEzWWhmQTFzWDZERmxZcmtvOUo4ejE2SHJaSHFZelVFN2I3YnRGdDdOVWR4ZkNVd096UElyaDQ3eGZ3WjJoTVJCZmjSAfYBQVVfeXFMUGdNWVAzYm9YWXdsMGNsdXJ1MkpBNk9hTlVYWHN5QlV4RXlNMHpLUjd5OGMyY1AwMi01QUpoVUE3QmRNX0NYaTJDMGpPWEFDelFYLWR3NmRsZnp2b29aRE96SjhpcDFtanlQeWtHc3JWTlFxc0FYRU9ZY3J2c3ZQTWd3MlllZGV1THptVGY1cGVVb1hqczZGWThSeklHYTllaFc1dWw"
+    },
+    {
+      "title": "Lecce, tutta l'emozione del neo tecnico Antonio Calabro: «Ho realizzato il mio sogno»",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUWpabjlNamt6VzN1dnA4TmRMX1Y0RHZ1QlZrck5QNU9lV2QxUWJfYm4xY3Z0TnFkdU9oM0NEUEtGOE4xRnZacXpzSVBMVktUSTJScFVfdl9hVXZyWXNQdUlqZm1yenN3V1VCQ1p5RGFmbFNCMEFMRF9GM0E3d083UXlkd2tIZmJqYUdjOXFYUDN1Rkc5VE9VQTdGM2ZRZDByMW5xTXBZbGFoN3V0UHVPVUs0RjhBNHpvc0tSb1kyQWZnMzJvUDRVSHR3bUtaTXR6QTE2RENMM2RSVzVqRk1lXzN2REltN2fSAeYBQVVfeXFMTnNLQ25nNFdldmVlWkJnUUpPRmszQXRJdnlSa1RQY2RCUHMxdTNmX2RiNEFQcjNoMGtxcXpjVDZ4NDhndVJPSlB5M25kUVNqTFQ1clByMVpEWnBLR25Db3pxTXdybE5QbzBWYU1XTkV0TTNuRGRPVC1XS2NtN21BVGxpZHBxeWRiMVpkMUZwLUxTNFpOUnVwZjNFaUxNQWJoY1pHUjVfTlowa0Z5eDZuT3lyekJYdkFKOGJiaThqWkdodlR2Smg1cFlLLURRVTlxNF9pdk5HcGdMQUVsM19jaV83UV80akE?oc=5",
+      "date": "2026-12-28T12:52:54.000Z",
+      "source": "gnews",
+      "sourceName": "La Gazzetta del Mezzogiorno",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUWpabjlNamt6VzN1dnA4TmRMX1Y0RHZ1QlZrck5QNU9lV2QxUWJfYm4xY3Z0TnFkdU9oM0NEUEtGOE4xRnZacXpzSVBMVktUSTJScFVfdl9hVXZyWXNQdUlqZm1yenN3V1VCQ1p5RGFmbFNCMEFMRF9GM0E3d083UXlkd2tIZmJqYUdjOXFYUDN1Rkc5VE9VQTdGM2ZRZDByMW5xTXBZbGFoN3V0UHVPVUs0RjhBNHpvc0tSb1kyQWZnMzJvUDRVSHR3bUtaTXR6QTE2RENMM2RSVzVqRk1lXzN2REltN2fSAeYBQVVfeXFMTnNLQ25nNFdldmVlWkJnUUpPRmszQXRJdnlSa1RQY2RCUHMxdTNmX2RiNEFQcjNoMGtxcXpjVDZ4NDhndVJPSlB5M25kUVNqTFQ1clByMVpEWnBLR25Db3pxTXdybE5QbzBWYU1XTkV0TTNuRGRPVC1XS2NtN21BVGxpZHBxeWRiMVpkMUZwLUxTNFpOUnVwZjNFaUxNQWJoY1pHUjVfTlowa0Z5eDZ"
+    },
+    {
+      "title": "Lecce, Calabro: \"Deve tornare la bava alla bocca\"",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWTBYNkhGRkY2WnlnWFVOYzlfZGNGUF9LZllxYng2SkRVeGlVQlUyNzhQM3k1WHlZTVZ4VzNvdEhXSTU1RUJjX1BhTHhWaDdDNVhxX0xnY0tNODd4VVlkc2xfRURXbjV0c2dNc3A3WXl6ZTB5Zng2YzJ0N0dOVWplQ3ZVSk40ZWxGcjgw?oc=5",
+      "date": "2026-12-28T10:23:06.000Z",
+      "source": "gnews",
+      "sourceName": "Gianluca Di Marzio",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWTBYNkhGRkY2WnlnWFVOYzlfZGNGUF9LZllxYng2SkRVeGlVQlUyNzhQM3k1WHlZTVZ4VzNvdEhXSTU1RUJjX1BhTHhWaDdDNVhxX0xnY0tNODd4VVlkc2xfRURXbjV0c2dNc3A3WXl6ZTB5Zng2YzJ0N0dOVWplQ3ZVSk40ZWxGcjgw?oc=5\" target=\"_blank\"&gt;Lecce, Calabro: \"Deve tornare la bava alla bocca\"&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Gianluca Di Marzio&lt;/font&gt;"
+    },
+    {
+      "title": "EX PADOVA | Calabro si presenta a Lecce. E otto giorni dopo l'esonero pensava già al futuro",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQODhKd09qOGZNbEtPZkZHLWM5VTZ0TFd0TG5sQ3hmVWIzZzZVMHhUa1ZSWVlCUnJ2cDc2R3lWak9xTlNwNk9UMExTMm1jbXJuM0p3M2Vob3JraW5HODlGZGZiUDJ1RUhGVEM3S2E0WVBRWE9MRUs4Zk42MVRMR0VUTm5tUy0tN1RHT3BpVTg4Z3NvcWlKVktzU2ZqWnZONkUzSXVJMEpjUjZpSGZCS25qYU9BQXdNZllMd0xhZDRwakU0cWtfbGIwTHc3ZXRXWG8wNm1kUkdYbU0xZWNOdjY3ZHZsbw?oc=5",
+      "date": "2026-12-28T03:22:00.000Z",
+      "source": "gnews",
+      "sourceName": "TgBiancoscudato",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxQODhKd09qOGZNbEtPZkZHLWM5VTZ0TFd0TG5sQ3hmVWIzZzZVMHhUa1ZSWVlCUnJ2cDc2R3lWak9xTlNwNk9UMExTMm1jbXJuM0p3M2Vob3JraW5HODlGZGZiUDJ1RUhGVEM3S2E0WVBRWE9MRUs4Zk42MVRMR0VUTm5tUy0tN1RHT3BpVTg4Z3NvcWlKVktzU2ZqWnZONkUzSXVJMEpjUjZpSGZCS25qYU9BQXdNZllMd0xhZDRwakU0cWtfbGIwTHc3ZXRXWG8wNm1kUkdYbU0xZWNOdjY3ZHZsbw?oc=5\" target=\"_blank\"&gt;EX PADOVA | Calabro si presenta a Lecce. E otto giorni dopo l'esonero pensava già al futuro&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;TgBiancoscudato&lt;/font&gt;"
+    },
+    {
+      "title": "Lecce quote retrocessione con Antonio Calabro allenatore",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0xwZnhhVHVtVGYxN2l1VGxneFVIY3EtVnhmRUNLUi05di1DUXNGWV9HbjJRbHBhUE4xNEE1OGJYR2VtMUhGYUNNV3RTdEpJdEg4VDh3TFhXNnN6MDl1eTRhZDJ4VVhRSDc2R0RFUW9hSnFXVGNOY3hpSmhPUDVKbERRM0VtUVBIa2YwWXI1Q1B2V2Rsdmt5YjhNblVjVXJQYnRmY1pfVjBud2JJYjcyb2xXc3N5b3c?oc=5",
+      "date": "2026-12-27T10:27:56.000Z",
+      "source": "gnews",
+      "sourceName": "La Gazzetta dello Sport",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0xwZnhhVHVtVGYxN2l1VGxneFVIY3EtVnhmRUNLUi05di1DUXNGWV9HbjJRbHBhUE4xNEE1OGJYR2VtMUhGYUNNV3RTdEpJdEg4VDh3TFhXNnN6MDl1eTRhZDJ4VVhRSDc2R0RFUW9hSnFXVGNOY3hpSmhPUDVKbERRM0VtUVBIa2YwWXI1Q1B2V2Rsdmt5YjhNblVjVXJQYnRmY1pfVjBud2JJYjcyb2xXc3N5b3c?oc=5\" target=\"_blank\"&gt;Lecce quote retrocessione con Antonio Calabro allenatore&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;La Gazzetta dello Sport&lt;/font&gt;"
+    },
+    {
+      "title": "Il Lecce sceglie Antonio Calabro: è lui il nuovo allenatore. Contratto fino a giugno 2028",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLU5TWjVWcldILUlESTVjamI1c3czcmdkQkpQVjExcU5qR3ZmbnNwZmg4U0RCQVFzZzI0YVl3OU1fWTQzaWR2a0dzMVFDV2xnYnF0dUNPM2czRjFodzl4bzIwNnBpd1IyVkp1Zl9NVmI4QmI0MFBWQVNhLXpjZmZFbUw4d2VkcmFQZ3NzRTRCUDJISFdTaEQ3U1pSOWlHMnpodFk3X1VEWVZvVEMxUTZnWXZ2SWlOckZmT2U2WEViR1JSR3JYVWNWQkpfRQ?oc=5",
+      "date": "2026-12-26T18:10:45.000Z",
+      "source": "gnews",
+      "sourceName": "LeccePrima",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPLU5TWjVWcldILUlESTVjamI1c3czcmdkQkpQVjExcU5qR3ZmbnNwZmg4U0RCQVFzZzI0YVl3OU1fWTQzaWR2a0dzMVFDV2xnYnF0dUNPM2czRjFodzl4bzIwNnBpd1IyVkp1Zl9NVmI4QmI0MFBWQVNhLXpjZmZFbUw4d2VkcmFQZ3NzRTRCUDJISFdTaEQ3U1pSOWlHMnpodFk3X1VEWVZvVEMxUTZnWXZ2SWlOckZmT2U2WEViR1JSR3JYVWNWQkpfRQ?oc=5\" target=\"_blank\"&gt;Il Lecce sceglie Antonio Calabro: è lui il nuovo allenatore. Contratto fino a giugno 2028&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;LeccePrima&lt;/font&gt;"
+    },
+    {
+      "title": "La Fede profonda, Padre Pio, la tesi su Antonio Conte e... chi è Calabro, nuovo allenatore del Lecce",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcFBDeTF2ZnlqQTV2Ui0wdFRzaHVISEJqckZPckFBWVBGRUpSZGYtSEZBWnc3cjhjVGlIbWZCQ2dDMWxGUE9pUVJmeEhhdWdRX0ktbUl4RVp1elFJMlJSRTVyZHFmeWhPdU94bVpEX09RdnFickx0TEE1RXhRX0ZGdnRVN0hNcXEwcnRTUTg0dmRwckNOalNqR1lvcWlsYkNkYmF0b1NBM0dKWlBxQ0tIR1RFMNIBuAFBVV95cUxQaVZubUtSTHdieFRUUHZ3Y191Rno0SmNib2lINVVrX2E5YTV5bFN6Q3d4RVJ3M3hUZ0dNZW1wV3RHSDlHYUxYV1FkTE9sZWVzSGRBSU9MQ2haMXQwQXNJRk93dl9hemdxVFlyeWhzU1lJWDJSSUlqQVNIRFphUW9CblhncG9lZ2FxVTZmN0x4azZ2b25RRkVrU1I2ejVnQmVFSjdFVGQ2R19lUTIyU25RbWFLWW15RE5x?oc=5",
+      "date": "2026-12-26T18:05:16.000Z",
+      "source": "gnews",
+      "sourceName": "La Gazzetta dello Sport",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQcFBDeTF2ZnlqQTV2Ui0wdFRzaHVISEJqckZPckFBWVBGRUpSZGYtSEZBWnc3cjhjVGlIbWZCQ2dDMWxGUE9pUVJmeEhhdWdRX0ktbUl4RVp1elFJMlJSRTVyZHFmeWhPdU94bVpEX09RdnFickx0TEE1RXhRX0ZGdnRVN0hNcXEwcnRTUTg0dmRwckNOalNqR1lvcWlsYkNkYmF0b1NBM0dKWlBxQ0tIR1RFMNIBuAFBVV95cUxQaVZubUtSTHdieFRUUHZ3Y191Rno0SmNib2lINVVrX2E5YTV5bFN6Q3d4RVJ3M3hUZ0dNZW1wV3RHSDlHYUxYV1FkTE9sZWVzSGRBSU9MQ2haMXQwQXNJRk93dl9hemdxVFlyeWhzU1lJWDJSSUlqQVNIRFphUW9CblhncG9lZ2FxVTZmN0x4azZ2b25RRkVrU1I2ejVnQmVFSjdFVGQ2R19lUTIyU25RbWFLWW15RE5x?oc=5\" target=\"_blank\"&gt;La Fede profonda, Padre Pio, "
+    },
+    {
+      "title": "Lecce, Antonio Calabro è il nuovo allenatore",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdXhLZGJyZTZ2Zi13Yk1uaGYtREZmT25xRmpOR0w1dGJaZHVGMFV2QlNiNFRoTkRna18yel9pd2tJcUE2REMwZG9TTEJVeHhDNUFqUFp6V0FjeTdiWE11WEJQUkJwUVNIektsWS1sX2I1TkFEejlsSHVRQkdLekVOck9zWEhYb3JfYWFsbWlveVhyb0ZtWFZ3eA?oc=5",
+      "date": "2026-12-26T17:43:34.000Z",
+      "source": "gnews",
+      "sourceName": "Adnkronos",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQdXhLZGJyZTZ2Zi13Yk1uaGYtREZmT25xRmpOR0w1dGJaZHVGMFV2QlNiNFRoTkRna18yel9pd2tJcUE2REMwZG9TTEJVeHhDNUFqUFp6V0FjeTdiWE11WEJQUkJwUVNIektsWS1sX2I1TkFEejlsSHVRQkdLekVOck9zWEhYb3JfYWFsbWlveVhyb0ZtWFZ3eA?oc=5\" target=\"_blank\"&gt;Lecce, Antonio Calabro è il nuovo allenatore&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Adnkronos&lt;/font&gt;"
+    },
+    {
+      "title": "Antonio Calabro è il nuovo tecnico della Prima Squadra",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yaDRJdGxtT2RLRTYzRERTdW1QTER2c2JpZ2NfM0V1R0huRC1tbW5Ud29fSnA2YWkxV0FxVlhWU01fdHR2Ty1xeUFEOG1TcnAxSTYwUDgyZlYxNVBOOERXajdBR1FkOE9QckhLUVFQMWtETnFFV1dUZjQ0WHd1ams?oc=5",
+      "date": "2026-12-26T17:04:00.000Z",
+      "source": "gnews",
+      "sourceName": "US Lecce",
+      "sponda": null,
+      "town": null,
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE0yaDRJdGxtT2RLRTYzRERTdW1QTER2c2JpZ2NfM0V1R0huRC1tbW5Ud29fSnA2YWkxV0FxVlhWU01fdHR2Ty1xeUFEOG1TcnAxSTYwUDgyZlYxNVBOOERXajdBR1FkOE9QckhLUVFQMWtETnFFV1dUZjQ0WHd1ams?oc=5\" target=\"_blank\"&gt;Antonio Calabro è il nuovo tecnico della Prima Squadra&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;US Lecce&lt;/font&gt;"
+    },
+    {
+      "title": "Antonio Calabro al Lecce, quanto risparmierà il Padova",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMWJhR3VrdnM0Wm9SWWdXVGt2NnY4ZHc0NjE4Z0RKQ25qWlpYbFVGVlJlUHZua3JCN0JHc1dVdHFSN3lrOGdIOGJQM19BU3NmTDkwbmV1QVpJVGh4YTBMY1BZUHB2c2FqVHlJdlFHdDQ3dnFhbkEyczFYS3F5X0tsTGJZWWJqdGhuRi1EeWZZLThiODlyVWNLSzNLcnFOU2fSAaQBQVVfeXFMTnF6b21QblZjbXQwamloSV82bDk3TXBSclVqYUFTQ1FacTB3NHJUUncyM0ZRYVN6X0FHUkk0dDJ1VGxJNmNNcjR4VVBvaDJ1NDF3ekFwUmNleXpyYm9GYjFKMEh3OW92b0owcnJHbkNINVQ5TlBjOEMtdDN3dDBhMVNvQ0pqai12TTVCUzFDZGFnaDBJa28tUkN2YUVGTG9jcEJaWWM?oc=5",
+      "date": "2026-12-26T15:13:54.000Z",
+      "source": "gnews",
+      "sourceName": "Padova Sport",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNMWJhR3VrdnM0Wm9SWWdXVGt2NnY4ZHc0NjE4Z0RKQ25qWlpYbFVGVlJlUHZua3JCN0JHc1dVdHFSN3lrOGdIOGJQM19BU3NmTDkwbmV1QVpJVGh4YTBMY1BZUHB2c2FqVHlJdlFHdDQ3dnFhbkEyczFYS3F5X0tsTGJZWWJqdGhuRi1EeWZZLThiODlyVWNLSzNLcnFOU2fSAaQBQVVfeXFMTnF6b21QblZjbXQwamloSV82bDk3TXBSclVqYUFTQ1FacTB3NHJUUncyM0ZRYVN6X0FHUkk0dDJ1VGxJNmNNcjR4VVBvaDJ1NDF3ekFwUmNleXpyYm9GYjFKMEh3OW92b0owcnJHbkNINVQ5TlBjOEMtdDN3dDBhMVNvQ0pqai12TTVCUzFDZGFnaDBJa28tUkN2YUVGTG9jcEJaWWM?oc=5\" target=\"_blank\"&gt;Antonio Calabro al Lecce, quanto risparmierà il Padova&lt;/a&gt;&nbsp;&nbsp;&lt;fo"
+    },
+    {
+      "title": "Antonio Calabro al Lecce: chi è il tecnico tra filosofia, gabbiano Jonathan Livingston e le imprese di Francavilla e Carrara",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjVzTTJYN21aRFpCandvZktRZlEwWW1kdTBzYUhvNjZPR2c4TF83cXljME9JbF9qSTdTUXh3dFluejNZS0I2N0xReHlQaW5WQ1hmUTlWU0ZDdVdxbjBaWE16OE91V1pEc25xYlFENEI4bGxxU3FhZW5rZ2FWbkYxUWFZLWpyektxQkpWRVFQeWExcktONk1ONU5fbFBqbHBpczN5N1VFcUl4ZFRpZUhmNXF1QXY5MExpTHBOb0tKejY5WjVSUzdGT05n0gHPAUFVX3lxTFBDazExakRrbWxxRnVoazdYQ2pFcFZmRmhCRG0xdFdvWGVKMFdoZzhtRHp3Ync1QjJBYTgzUWtPQVR1Qk83T1I1LXhVMXFOTkVJdVQyT0FRVU5DT2Qwak50bWwxUVJzRHNoQkR6QjdhQmJRc19oVDJ3UFZ6Z3hFRlMybGdoeFdNaHJDeHUwQnZEOXB0TWpTeGRCS3RsWWwyQWxleVR4M0tSZ3hGUVQyTnZ3ZmdZNVBieDVLeEtSQkRPQ0NmdFNLakNBOXFlbWxHOA?oc=5",
+      "date": "2026-12-26T14:39:00.000Z",
+      "source": "gnews",
+      "sourceName": "Corriere della Sera",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjVzTTJYN21aRFpCandvZktRZlEwWW1kdTBzYUhvNjZPR2c4TF83cXljME9JbF9qSTdTUXh3dFluejNZS0I2N0xReHlQaW5WQ1hmUTlWU0ZDdVdxbjBaWE16OE91V1pEc25xYlFENEI4bGxxU3FhZW5rZ2FWbkYxUWFZLWpyektxQkpWRVFQeWExcktONk1ONU5fbFBqbHBpczN5N1VFcUl4ZFRpZUhmNXF1QXY5MExpTHBOb0tKejY5WjVSUzdGT05n0gHPAUFVX3lxTFBDazExakRrbWxxRnVoazdYQ2pFcFZmRmhCRG0xdFdvWGVKMFdoZzhtRHp3Ync1QjJBYTgzUWtPQVR1Qk83T1I1LXhVMXFOTkVJdVQyT0FRVU5DT2Qwak50bWwxUVJzRHNoQkR6QjdhQmJRc19oVDJ3UFZ6Z3hFRlMybGdoeFdNaHJDeHUwQnZEOXB0TWpTeGRCS3RsWWwyQWxleVR4M0tSZ3hGUVQyTnZ3ZmdZNVBieDVLeEtSQkRPQ0NmdFNLakNBOXF"
+    },
+    {
+      "title": "Lecce, ecco il nuovo allenatore: scelto Calabro dopo i no di Cannavaro e Bonucci",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeG1qa3FvUGNwWTVnYTl6Qm5IX2RENTdETWpBVkN1U2RXSjgzaFdQSjczTzVQSk9fbVYyRy1QWmg0SFY3ME0ySzBza3daY2UtTVZtaGFFQWIwNi0zRGFXd1JtUHI1OUZobElHNnRoUHQ2N2s1aHpkSUFVUEdEWVZsOGgwbjhqUUZCMVJHWGgxWFMxNFN1VFkwWEhzRGRRbi1mU0NaY2h4ZndURWs30gGyAUFVX3lxTE5zR0N5bE94WlFzbU5VS2R6QTBnNU50ZU5UQ3V3YlgxdExHM0lPWVRhcUp1VjJCbG0yRWZRN19Mc2NadFBxZUlIVW16TEZVSWs3MzlUejZrRGZGY1ZoSkptWUFwaHh2aUQ5Y2tLOXIwU2JGbHprQ01fdkN5d0poYXlscUUxWDZ2VnczTVlvbGx2MjBiQ0hqTjgwb055cndFVWlybWVpRE84ZFJJRktSVC1DUXc?oc=5",
+      "date": "2026-12-26T13:56:48.000Z",
+      "source": "gnews",
+      "sourceName": "La Gazzetta dello Sport",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOeG1qa3FvUGNwWTVnYTl6Qm5IX2RENTdETWpBVkN1U2RXSjgzaFdQSjczTzVQSk9fbVYyRy1QWmg0SFY3ME0ySzBza3daY2UtTVZtaGFFQWIwNi0zRGFXd1JtUHI1OUZobElHNnRoUHQ2N2s1aHpkSUFVUEdEWVZsOGgwbjhqUUZCMVJHWGgxWFMxNFN1VFkwWEhzRGRRbi1mU0NaY2h4ZndURWs30gGyAUFVX3lxTE5zR0N5bE94WlFzbU5VS2R6QTBnNU50ZU5UQ3V3YlgxdExHM0lPWVRhcUp1VjJCbG0yRWZRN19Mc2NadFBxZUlIVW16TEZVSWs3MzlUejZrRGZGY1ZoSkptWUFwaHh2aUQ5Y2tLOXIwU2JGbHprQ01fdkN5d0poYXlscUUxWDZ2VnczTVlvbGx2MjBiQ0hqTjgwb055cndFVWlybWVpRE84ZFJJRktSVC1DUXc?oc=5\" target=\"_blank\"&gt;Lecce, ecco il nuovo allenatore: scelto Calabr"
+    },
+    {
+      "title": "Chi è Antonio Calabro, il nuovo allenatore del Lecce",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdnNSaXRncUI4bWt6X3RpczIwczFjRVR1U3lZVE5ubVlPMUtEWDUzbnNLUHpKM05lV2NYekRIU0lORjJBakx6WXI3VTMyVjEyM2xlbmNwdy1qNVVCZkhjeWJmemJXQXdhWW04eUVqWHM4cGR2YkFvbTlXSkxwaTdNYm5xOUdMWUt0Tnh6LXNR?oc=5",
+      "date": "2026-12-26T13:34:10.000Z",
+      "source": "gnews",
+      "sourceName": "Sky Sport",
+      "sponda": "lecce",
+      "town": "Lecce",
+      "excerpt": "&lt;a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOdnNSaXRncUI4bWt6X3RpczIwczFjRVR1U3lZVE5ubVlPMUtEWDUzbnNLUHpKM05lV2NYekRIU0lORjJBakx6WXI3VTMyVjEyM2xlbmNwdy1qNVVCZkhjeWJmemJXQXdhWW04eUVqWHM4cGR2YkFvbTlXSkxwaTdNYm5xOUdMWUt0Tnh6LXNR?oc=5\" target=\"_blank\"&gt;Chi è Antonio Calabro, il nuovo allenatore del Lecce&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Sky Sport&lt;/font&gt;"
+    }
+  ],
   "network": {
-    "updated": "2026-12-30T22:02:19.462Z",
+    "updated": "2026-12-31T06:10:18.398Z",
     "live": 23,
     "items": {
       "it": [
         {
           "p": "lovegarda",
-          "t": "Lazise inizia il 2027 tra cinema e racconti sulle sue origini",
-          "s": "Sabato 2 gennaio alle 17 la Dogana Veneta ospita un film con il regista, un libro sulla storia del paese e un intervento sul Medioevo. L'ingresso è libero.",
+          "t": "San Silvestro sul Garda: dove cambia il traffico il 31 dicembre",
+          "s": "Giovedì 31 dicembre stop sul lungolago a Desenzano e in parte a Bardolino per il Capodanno. Sensi unici alternati per lavori a Malcesine, Lazise e in altri comuni.",
           "d": "2026-12-30",
-          "u": "https://lovegarda.eu/notizie/lazise-inizia-il-2027-tra-cinema-e-racconti-sulle-sue-origini/",
-          "i": "https://lovegarda.eu/img/sp-malcesine.jpg"
+          "u": "https://lovegarda.eu/notizie/san-silvestro-sul-garda-dove-cambia-il-traffico-il-31-dicembre/",
+          "i": "https://lovegarda.eu/img/news-desenzano.jpg"
         },
         {
           "p": "lovecomo",
-          "t": "Como e Brunate, dal 2027 cambia chi porta l'acqua: i nuovi numeri utili",
-          "s": "Dal 1° gennaio 2027 Como Acqua gestirà l'acquedotto di Como e Brunate. Nessun nuovo contratto per gli utenti, ma nuovi riferimenti per guasti e assistenza.",
+          "t": "Lago di Como, che tempo farà per salutare il 2027",
+          "s": "Nuvole e qualche pioggia debole tra San Silvestro e il 2 gennaio, neve possibile sui monti. Domenica 3 attese più schiarite.",
           "d": "2026-12-30",
-          "u": "https://lovecomo.eu/notizie/como-e-brunate-dal-2027-cambia-chi-porta-l-acqua-i-nuovi-numeri-utili/",
+          "u": "https://lovecomo.eu/notizie/lago-di-como-che-tempo-fara-per-salutare-il-2027/",
           "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
@@ -32,18 +633,18 @@
         },
         {
           "p": "loveportofino",
-          "t": "Teatro Sociale di Camogli, riflettori sulla nuova stagione",
-          "s": "A Camogli è tempo di presentare la nuova stagione del Teatro Sociale. Ecco cosa sapere e cosa verificare prima di organizzare una serata.",
+          "t": "Santa Margherita Ligure saluta il 2027 in musica sul mare",
+          "s": "Per Capodanno i Giardini a Mare di Santa Margherita Ligure ospitano una festa con musica dal vivo e dj set.",
           "d": "2026-12-30",
-          "u": "https://loveportofino.eu/notizie/teatro-sociale-di-camogli-riflettori-sulla-nuova-stagione/",
-          "i": "https://loveportofino.eu/img/hero-2.jpg"
+          "u": "https://loveportofino.eu/notizie/santa-margherita-ligure-saluta-il-2027-in-musica-sul-mare/",
+          "i": "https://loveportofino.eu/img/hero-4.jpg"
         },
         {
           "p": "lovesanremo",
-          "t": "Rifiuti ingombranti a Ventimiglia, il servizio continua nel 2027",
-          "s": "Confermato anche per il nuovo anno il servizio per conferire gli ingombranti, con un calendario da consultare prima di muoversi.",
+          "t": "Ventimiglia, nuovi cantieri per la Cattedrale e le chiese della Diocesi",
+          "s": "Annunciato l'avvio di altri restauri e interventi di messa in sicurezza per la Cattedrale di Ventimiglia e per diverse chiese del territorio diocesano.",
           "d": "2026-12-30",
-          "u": "https://lovesanremo.eu/notizie/rifiuti-ingombranti-a-ventimiglia-il-servizio-continua-nel-2027/",
+          "u": "https://lovesanremo.eu/notizie/ventimiglia-nuovi-cantieri-per-la-cattedrale-e-le-chiese-della-diocesi/",
           "i": "https://lovesanremo.eu/img/loc-ventimiglia.jpg"
         },
         {
@@ -72,11 +673,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Turismo ad Atrani, per il consigliere Napoli il 2026 segna un forte balzo",
-          "s": "Secondo il bilancio del consigliere Antonio Napoli, nel 2026 le presenze ad Atrani sono più che raddoppiate.",
+          "t": "Zeppola d'Oro 2026: a Positano la sagra parte bene",
+          "s": "La prima giornata della Sagra della Zeppola è stata un successo. Nell'occasione si parla anche dei vincitori della Zeppola d'Oro 2026.",
           "d": "2026-12-30",
-          "u": "https://loveamalfi.eu/notizie/turismo-ad-atrani-per-il-consigliere-napoli-il-2026-segna-un-forte-bal/",
-          "i": "https://loveamalfi.eu/img/hero-4.jpg"
+          "u": "https://loveamalfi.eu/notizie/zeppola-d-oro-2026-a-positano-la-sagra-parte-bene/",
+          "i": "https://loveamalfi.eu/img/hero-2.jpg"
         },
         {
           "p": "lovecapri",
@@ -111,6 +712,14 @@
           "i": "https://lovecortina.eu/img/loc-cortina.jpg"
         },
         {
+          "p": "lovecampiglio",
+          "t": "Campiglio aspetta Le Donatella come ospiti speciali",
+          "s": "Le Donatella sono annunciate a Madonna di Campiglio come ospiti speciali di un appuntamento presentato come da non perdere.",
+          "d": "2026-12-30",
+          "u": "https://lovecampiglio.eu/notizie/campiglio-aspetta-le-donatella-come-ospiti-speciali/",
+          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
+        },
+        {
           "p": "lovelivigno",
           "t": "Sci di giorno e fiaccole la sera: il 29 dicembre di Livigno",
           "s": "Tanti sciatori sulle piste di Livigno e, nella serata di martedì 29 dicembre, l'appuntamento con la fiaccolata.",
@@ -128,27 +737,27 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Ópera de Tenerife porta in primo piano l'Orlando di Händel",
-          "s": "Il titolo del compositore barocco è legato a Ópera de Tenerife, con uno sguardo sul lato più fragile dell'eroe.",
+          "t": "Tenerife, il numero uno di Ryanair controlla di persona i bagagli a mano",
+          "s": "L'amministratore delegato della compagnia aerea è arrivato sull'isola e ha verificato le borse dei passeggeri prima dell'imbarco.",
           "d": "2026-12-30",
-          "u": "https://lovetenerife.eu/it/notizie/opera-de-tenerife-porta-in-primo-piano-l-orlando-di-handel/",
-          "i": "https://lovetenerife.eu/img/hero-3.jpg"
+          "u": "https://lovetenerife.eu/it/notizie/tenerife-il-numero-uno-di-ryanair-controlla-di-persona-i-bagagli-a-man/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
         },
         {
           "p": "loveformentera",
-          "t": "Residenti in crescita a Formentera: la soglia dei 12.000 è vicina",
-          "s": "L'isola registra 236 iscritti in più all'anagrafe. Per arrivare a quota 12.000 ne mancano solo 103.",
+          "t": "Diverespai conquista bambini e genitori a Formentera",
+          "s": "A fine dicembre le famiglie dell'isola si godono il Diverespai, e i più piccoli vorrebbero restarci per tutta la giornata.",
           "d": "2026-12-30",
-          "u": "https://loveformentera.eu/it/notizie/residenti-in-crescita-a-formentera-la-soglia-dei-12-000-e-vicina/",
-          "i": "https://loveformentera.eu/img/hero-4.jpg"
+          "u": "https://loveformentera.eu/it/notizie/diverespai-conquista-bambini-e-genitori-a-formentera/",
+          "i": "https://loveformentera.eu/img/hero-2.jpg"
         },
         {
           "p": "lovesantorini",
-          "t": "Kolumbo, il vulcano che Santorini ha accanto e non si vede",
-          "s": "Un approfondimento porta l'attenzione su Kolumbo, vulcano sottomarino vicino a Santorini, e su come \"respira\" sotto la superficie.",
+          "t": "Santorini e Naxos, le pietre vulcaniche parlano di antichi scambi",
+          "s": "Alcune pietre di origine vulcanica indicano che in antichità le due isole delle Cicladi erano legate da rapporti commerciali.",
           "d": "2026-12-30",
-          "u": "https://lovesantorini.eu/it/notizie/kolumbo-il-vulcano-che-santorini-ha-accanto-e-non-si-vede/",
-          "i": "https://lovesantorini.eu/img/hero-1.jpg"
+          "u": "https://lovesantorini.eu/it/notizie/santorini-e-naxos-le-pietre-vulcaniche-parlano-di-antichi-scambi/",
+          "i": "https://lovesantorini.eu/img/hero-2.jpg"
         },
         {
           "p": "loveiseo",
@@ -165,14 +774,6 @@
           "d": "2026-12-29",
           "u": "https://loveforte.eu/notizie/armando-angelini-seravezza-ne-rinnova-la-memoria/",
           "i": "https://loveforte.eu/img/loc-seravezza.jpg"
-        },
-        {
-          "p": "lovecampiglio",
-          "t": "Orso Bruno, un rifugio da segnare tra le piste del Brenta",
-          "s": "Il rifugio Orso Bruno viene indicato come una perla nel cuore della skiarea Dolomiti di Brenta.",
-          "d": "2026-12-29",
-          "u": "https://lovecampiglio.eu/notizie/orso-bruno-un-rifugio-da-segnare-tra-le-piste-del-brenta/",
-          "i": "https://lovecampiglio.eu/img/loc-brenta.jpg"
         },
         {
           "p": "lovecervinia",
@@ -192,18 +793,18 @@
         },
         {
           "p": "lovegarda",
-          "t": "Vittoriale, ancora Guerri alla guida dopo un anno da primato",
-          "s": "Il presidente è stato confermato il 29 dicembre. La casa museo di Gabriele d'Annunzio a Gardone Riviera ha già raggiunto i 305 mila visitatori nel 2026.",
+          "t": "Lazise inizia il 2027 tra cinema e racconti sulle sue origini",
+          "s": "Sabato 2 gennaio alle 17 la Dogana Veneta ospita un film con il regista, un libro sulla storia del paese e un intervento sul Medioevo. L'ingresso è libero.",
           "d": "2026-12-30",
-          "u": "https://lovegarda.eu/notizie/vittoriale-ancora-guerri-alla-guida-dopo-un-anno-da-primato/",
-          "i": "https://lovegarda.eu/img/sp-gardone.jpg"
+          "u": "https://lovegarda.eu/notizie/lazise-inizia-il-2027-tra-cinema-e-racconti-sulle-sue-origini/",
+          "i": "https://lovegarda.eu/img/sp-malcesine.jpg"
         },
         {
           "p": "lovecomo",
-          "t": "Como, un giardino per la cultura accanto a Palazzo Lucini",
-          "s": "In via Balestra l'area Ex Combattenti diventerà uno spazio verde per concerti e spettacoli, con un angolo caffetteria. Investimento di 520mila euro, lavori attesi in primavera.",
+          "t": "Como e Brunate, dal 2027 cambia chi porta l'acqua: i nuovi numeri utili",
+          "s": "Dal 1° gennaio 2027 Como Acqua gestirà l'acquedotto di Como e Brunate. Nessun nuovo contratto per gli utenti, ma nuovi riferimenti per guasti e assistenza.",
           "d": "2026-12-30",
-          "u": "https://lovecomo.eu/notizie/como-un-giardino-per-la-cultura-accanto-a-palazzo-lucini/",
+          "u": "https://lovecomo.eu/notizie/como-e-brunate-dal-2027-cambia-chi-porta-l-acqua-i-nuovi-numeri-utili/",
           "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
@@ -216,19 +817,19 @@
         },
         {
           "p": "loveportofino",
-          "t": "Rapallo, a Capodanno il lungomare dice no al vetro",
-          "s": "Per la notte di fine anno sul lungomare di Rapallo non sono ammesse bevande in contenitori di vetro.",
+          "t": "Teatro Sociale di Camogli, riflettori sulla nuova stagione",
+          "s": "A Camogli è tempo di presentare la nuova stagione del Teatro Sociale. Ecco cosa sapere e cosa verificare prima di organizzare una serata.",
           "d": "2026-12-30",
-          "u": "https://loveportofino.eu/notizie/rapallo-a-capodanno-il-lungomare-dice-no-al-vetro/",
-          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
+          "u": "https://loveportofino.eu/notizie/teatro-sociale-di-camogli-riflettori-sulla-nuova-stagione/",
+          "i": "https://loveportofino.eu/img/hero-2.jpg"
         },
         {
           "p": "lovesanremo",
-          "t": "Bordighera, l'Epifania raddoppia con il ritorno di Christmas Quest",
-          "s": "Torna la Bordighera Christmas Quest: due giornate di eventi per celebrare l'Epifania nella città della Riviera dei Fiori.",
+          "t": "Rifiuti ingombranti a Ventimiglia, il servizio continua nel 2027",
+          "s": "Confermato anche per il nuovo anno il servizio per conferire gli ingombranti, con un calendario da consultare prima di muoversi.",
           "d": "2026-12-30",
-          "u": "https://lovesanremo.eu/notizie/bordighera-l-epifania-raddoppia-con-il-ritorno-di-christmas-quest/",
-          "i": "https://lovesanremo.eu/img/loc-bordighera.jpg"
+          "u": "https://lovesanremo.eu/notizie/rifiuti-ingombranti-a-ventimiglia-il-servizio-continua-nel-2027/",
+          "i": "https://lovesanremo.eu/img/loc-ventimiglia.jpg"
         },
         {
           "p": "lovericcione",
@@ -256,11 +857,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Jazz in terrazza ad Amalfi con Cyranó Vatel e Felice Chiaravalle",
-          "s": "Il rooftop del Marina Riviera ospita la musica d'autore di Cyranó Vatel e Felice Chiaravalle. Ecco cosa sapere prima di andare.",
+          "t": "Via mare da Salerno a Capri: Alicost allunga il servizio con scali a Maiori e Amalfi",
+          "s": "La compagnia Alicost ha deciso di prorogare il collegamento marittimo che unisce Salerno, Maiori, Amalfi e Capri. Prima di partire conviene verificare date e orari.",
           "d": "2026-12-30",
-          "u": "https://loveamalfi.eu/notizie/jazz-in-terrazza-ad-amalfi-con-cyrano-vatel-e-felice-chiaravalle/",
-          "i": "https://loveamalfi.eu/img/loc-amalfi.jpg"
+          "u": "https://loveamalfi.eu/notizie/via-mare-da-salerno-a-capri-alicost-allunga-il-servizio-con-scali-a-ma/",
+          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
         },
         {
           "p": "lovecapri",
@@ -304,30 +905,214 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Tenerife Cook Music Fest 2027: in arrivo Arcángel e il suo trap latino",
-          "s": "L'artista, tra i primi nomi del trap latino, si esibirà nell'edizione 2027 del festival sull'isola.",
+          "t": "Bus e tram a Tenerife: in arrivo l'assistenza telefonica giorno e notte",
+          "s": "Il trasporto pubblico dell'isola avrà un servizio di assistenza al telefono attivo 24 ore su 24, per le guaguas e per il tram.",
           "d": "2026-12-30",
-          "u": "https://lovetenerife.eu/it/notizie/tenerife-cook-music-fest-2027-in-arrivo-arcangel-e-il-suo-trap-latino/",
-          "i": "https://lovetenerife.eu/img/hero-2.jpg"
+          "u": "https://lovetenerife.eu/it/notizie/bus-e-tram-a-tenerife-in-arrivo-l-assistenza-telefonica-giorno-e-notte/",
+          "i": "https://lovetenerife.eu/img/hero-4.jpg"
         },
         {
           "p": "loveformentera",
-          "t": "Vino a Formentera, la produzione fa un balzo del 58,8%",
-          "s": "La produzione di vino di Formentera cresce del 58,8%. Anche Ibiza è in aumento, ma si ferma al 2,9%.",
+          "t": "Nel DNA della lucertola di Formentera: ora c'è una mappa",
+          "s": "Uno dei piccoli abitanti più familiari dell'isola ha adesso una mappa genetica tutta sua. Ecco che cosa significa, in parole semplici.",
           "d": "2026-12-30",
-          "u": "https://loveformentera.eu/it/notizie/vino-a-formentera-la-produzione-fa-un-balzo-del-58-8/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
+          "u": "https://loveformentera.eu/it/notizie/nel-dna-della-lucertola-di-formentera-ora-c-e-una-mappa/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
         },
         {
-          "p": "loveiseo",
-          "t": "Battelli per Monte Isola: famiglie, ricontrollate le tariffe",
-          "s": "C'è una novità sui rincari dei battelli che riguarda i conti delle famiglie in visita a Monte Isola. I dettagli non sono ancora noti alla redazione: meglio verificare i prezzi prima di partire.",
-          "d": "2026-12-29",
-          "u": "https://loveiseo.eu/notizie/battelli-per-monte-isola-famiglie-ricontrollate-le-tariffe/",
-          "i": "https://loveiseo.eu/img/is-montisola.jpg"
+          "p": "lovesantorini",
+          "t": "Kolumbo, il vulcano che Santorini ha accanto e non si vede",
+          "s": "Un approfondimento porta l'attenzione su Kolumbo, vulcano sottomarino vicino a Santorini, e su come \"respira\" sotto la superficie.",
+          "d": "2026-12-30",
+          "u": "https://lovesantorini.eu/it/notizie/kolumbo-il-vulcano-che-santorini-ha-accanto-e-non-si-vede/",
+          "i": "https://lovesantorini.eu/img/hero-1.jpg"
         }
       ],
       "fr": [
+        {
+          "p": "lovegarda",
+          "t": "New Year's Eve on Lake Garda: where traffic changes on 31 December",
+          "s": "On Thursday 31 December, New Year celebrations close the lakefront in Desenzano and part of it in Bardolino. Roadworks bring alternating one-way traffic to Malcesine, Lazise and elsewhere.",
+          "d": "2026-12-30",
+          "u": "https://lovegarda.eu/en/news/san-silvestro-sul-garda-dove-cambia-il-traffico-il-31-dicembre/",
+          "i": "https://lovegarda.eu/img/news-desenzano.jpg"
+        },
+        {
+          "p": "lovecomo",
+          "t": "New Year on Lake Como: clouds, light rain and mountain snow",
+          "s": "Changeable weather from New Year's Eve to 2 January, with possible snow in the mountains. Sunday 3 January looks brighter.",
+          "d": "2026-12-30",
+          "u": "https://lovecomo.eu/en/news/lago-di-como-che-tempo-fara-per-salutare-il-2027/",
+          "i": "https://lovecomo.eu/img/co-como.jpg"
+        },
+        {
+          "p": "lovemaggiore",
+          "t": "Arona looks at a large park by the old Fogliotti quarry",
+          "s": "A 17-hectare green space is in prospect next to the Rocca di Arona. The figure linked to the former Fogliotti quarry is 1.3 million euros.",
+          "d": "2026-12-30",
+          "u": "https://lovemaggiore.eu/en/news/arona-per-l-ex-cava-fogliotti-si-parla-di-un-grande-parco/",
+          "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
+        },
+        {
+          "p": "loveportofino",
+          "t": "Santa Margherita Ligure to welcome 2027 with music by the sea",
+          "s": "The Giardini a Mare in Santa Margherita Ligure will host a New Year's Eve party with live music and a DJ set.",
+          "d": "2026-12-30",
+          "u": "https://loveportofino.eu/en/news/santa-margherita-ligure-saluta-il-2027-in-musica-sul-mare/",
+          "i": "https://loveportofino.eu/img/hero-4.jpg"
+        },
+        {
+          "p": "lovesanremo",
+          "t": "Vintimille : de nouveaux travaux pour la cathédrale et les églises du diocèse",
+          "s": "De nouvelles restaurations et mises en sécurité sont lancées pour la cathédrale de Vintimille et les églises du diocèse.",
+          "d": "2026-12-30",
+          "u": "https://lovesanremo.eu/fr/actualites/ventimiglia-nuovi-cantieri-per-la-cattedrale-e-le-chiese-della-diocesi/",
+          "i": "https://lovesanremo.eu/img/loc-ventimiglia.jpg"
+        },
+        {
+          "p": "lovericcione",
+          "t": "Mud, sand and title jerseys: young cyclocross riders head to Cattolica and Misano",
+          "s": "Italy's youth cyclocross championships take place on 5 and 6 January between Cattolica and Misano Adriatico, with a warm-up race on the same course on 3 January.",
+          "d": "2026-12-30",
+          "u": "https://lovericcione.eu/en/news/tricolori-di-ciclocross-il-5-e-6-gennaio-i-giovani-si-sfidano-tra-catt/",
+          "i": "https://lovericcione.eu/img/rc-misano.jpg"
+        },
+        {
+          "p": "lovejesolo",
+          "t": "Coastal protection in Jesolo: focus on the dunes and the Piave river mouth",
+          "s": "A two million scheme aims to protect the area where the Piave river meets the sea and to strengthen Jesolo's dunes.",
+          "d": "2026-12-30",
+          "u": "https://lovejesolo.eu/en/news/jesolo-fondi-per-la-difesa-della-costa-al-centro-dune-e-foce-del-piave/",
+          "i": "https://lovejesolo.eu/img/loc-lido.jpg"
+        },
+        {
+          "p": "lovelignano",
+          "t": "The Nativity takes shape in sand at Lignano Sabbiadoro",
+          "s": "A sand nativity scene in Lignano Sabbiadoro links the story told in the Gospels with everyday life.",
+          "d": "2026-12-30",
+          "u": "https://lovelignano.eu/en/news/a-lignano-sabbiadoro-la-nativita-prende-forma-nella-sabbia/",
+          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
+        },
+        {
+          "p": "loveamalfi",
+          "t": "Golden Zeppola 2026: Positano's sweet festival starts well",
+          "s": "The first day of Positano's zeppola festival was a success. The winners of the Zeppola d'Oro 2026 award are also in the spotlight.",
+          "d": "2026-12-30",
+          "u": "https://loveamalfi.eu/en/news/zeppola-d-oro-2026-a-positano-la-sagra-parte-bene/",
+          "i": "https://loveamalfi.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovecapri",
+          "t": "Capri honours Malkovich and Jeon Do-yeon, with talent in the spotlight",
+          "s": "The island pays tribute to the American actor and the South Korean actress. Riotta stresses the value of human talent in the face of artificial intelligence.",
+          "d": "2026-12-30",
+          "u": "https://lovecapri.eu/en/news/malkovich-e-jeon-do-yeon-i-premi-di-capri-nel-segno-del-talento/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
+          "p": "lovetaormina",
+          "t": "A Christmas cake marks a fresh start for Da Nino in Letojanni",
+          "s": "After Cyclone Harry, local business Da Nino links its recovery to a panettone and thanks those who stood by it.",
+          "d": "2026-12-30",
+          "u": "https://lovetaormina.eu/en/news/a-letojanni-un-dolce-di-natale-per-ripartire-il-grazie-di-da-nino/",
+          "i": "https://lovetaormina.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Epiphany in Porto Cervo: the Beatles meet puppets",
+          "s": "For the Befana holiday, Porto Cervo pairs the name of the Beatles with Nadia Imperio's puppets.",
+          "d": "2026-12-30",
+          "u": "https://lovesmeralda.eu/en/news/befana-a-porto-cervo-tra-le-note-dei-beatles-e-i-burattini/",
+          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
+        },
+        {
+          "p": "lovecortina",
+          "t": "Lunch at altitude: making a Cortina mountain hut your destination",
+          "s": "In Cortina d'Ampezzo a mountain hut can be the highlight of the day, with good food and views of the Dolomites. Here is how to choose the right one.",
+          "d": "2026-12-30",
+          "u": "https://lovecortina.eu/en/news/pranzo-in-quota-a-cortina-il-rifugio-come-meta/",
+          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
+        },
+        {
+          "p": "lovecampiglio",
+          "t": "Le Donatella announced as special guests in Madonna di Campiglio",
+          "s": "Le Donatella are set to appear as special guests at an event in Madonna di Campiglio. Further details have yet to be given.",
+          "d": "2026-12-30",
+          "u": "https://lovecampiglio.eu/en/news/campiglio-aspetta-le-donatella-come-ospiti-speciali/",
+          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
+        },
+        {
+          "p": "lovelivigno",
+          "t": "Skiing by day, torches by night: December 29 in Livigno",
+          "s": "Livigno's ski slopes are busy, and a torchlight procession is planned for the evening of Tuesday, December 29.",
+          "d": "2026-12-30",
+          "u": "https://lovelivigno.eu/en/news/sci-di-giorno-e-fiaccole-la-sera-il-29-dicembre-di-livigno/",
+          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
+        },
+        {
+          "p": "lovecourmayeur",
+          "t": "No more Saturday classes: Courmayeur leads the switch to a five-day school week",
+          "s": "Lessons will run Monday to Friday with two afternoons at school. Courmayeur starts in the 2027/2028 school year, Morgex a year later.",
+          "d": "2026-12-30",
+          "u": "https://lovecourmayeur.eu/en/news/scuole-medie-in-valdigne-sabato-libero-courmayeur-apre-la-strada-dal-2/",
+          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "Ryanair boss checks cabin bags himself in Tenerife",
+          "s": "The airline's chief executive flew to the island and inspected passengers' hand luggage before boarding.",
+          "d": "2026-12-30",
+          "u": "https://lovetenerife.eu/news/tenerife-il-numero-uno-di-ryanair-controlla-di-persona-i-bagagli-a-man/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Diverespai wins over children and parents in Formentera",
+          "s": "In late December, island families are enjoying Diverespai, and the little ones would happily stay all day.",
+          "d": "2026-12-30",
+          "u": "https://loveformentera.eu/news/diverespai-conquista-bambini-e-genitori-a-formentera/",
+          "i": "https://loveformentera.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovesantorini",
+          "t": "Volcanic rock points to old trading ties between Santorini and Naxos",
+          "s": "Stones of volcanic origin suggest that the two Cycladic islands were connected by trade in ancient times.",
+          "d": "2026-12-30",
+          "u": "https://lovesantorini.eu/news/santorini-e-naxos-le-pietre-vulcaniche-parlano-di-antichi-scambi/",
+          "i": "https://lovesantorini.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "loveiseo",
+          "t": "Francesca's books link Scotland and Lake Iseo to help children",
+          "s": "A story of books and support for children that stretches from Scotland to Lake Iseo.",
+          "d": "2026-12-29",
+          "u": "https://loveiseo.eu/en/news/i-libri-di-francesca-uniscono-scozia-e-sebino-per-i-piu-piccoli/",
+          "i": "https://loveiseo.eu/img/is-iseo.jpg"
+        },
+        {
+          "p": "loveforte",
+          "t": "Seravezza keeps the memory of Armando Angelini alive",
+          "s": "The town of Seravezza is remembering Armando Angelini 135 years after his birth.",
+          "d": "2026-12-29",
+          "u": "https://loveforte.eu/en/news/armando-angelini-seravezza-ne-rinnova-la-memoria/",
+          "i": "https://loveforte.eu/img/loc-seravezza.jpg"
+        },
+        {
+          "p": "lovecervinia",
+          "t": "Park the car and ride up for free: a village at 2,100 metres facing the Matterhorn",
+          "s": "An Italian village at 2,100 metres is reached by leaving your car and taking a free lift with views of the Matterhorn.",
+          "d": "2026-12-29",
+          "u": "https://lovecervinia.eu/en/news/auto-ferma-e-salita-gratuita-il-borgo-a-2-100-metri-che-guarda-il-cerv/",
+          "i": "https://lovecervinia.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovemykonos",
+          "t": "McIntyre in as Olympiacos prepare to face Mykonos",
+          "s": "The Piraeus club will have McIntyre available against Mykonos, while one player misses out.",
+          "d": "2026-12-29",
+          "u": "https://lovemykonos.eu/news/olympiacos-mcintyre-c-e-per-la-sfida-con-mykonos/",
+          "i": "https://lovemykonos.eu/img/hero-1.jpg"
+        },
         {
           "p": "lovegarda",
           "t": "Film and history: an afternoon on the origins of Lazise",
@@ -346,10 +1131,10 @@
         },
         {
           "p": "lovemaggiore",
-          "t": "Arona looks at a large park by the old Fogliotti quarry",
-          "s": "A 17-hectare green space is in prospect next to the Rocca di Arona. The figure linked to the former Fogliotti quarry is 1.3 million euros.",
+          "t": "Lakeside browsing in Arona: a hundred stallholders open the market year",
+          "s": "Arona's first market of the year is called \"I ricordi della soffitta\" and brings a hundred exhibitors to the lakefront.",
           "d": "2026-12-30",
-          "u": "https://lovemaggiore.eu/en/news/arona-per-l-ex-cava-fogliotti-si-parla-di-un-grande-parco/",
+          "u": "https://lovemaggiore.eu/en/news/arona-apre-l-anno-tra-le-bancarelle-cento-espositori-in-riva-al-lago/",
           "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
         },
         {
@@ -370,190 +1155,6 @@
         },
         {
           "p": "lovericcione",
-          "t": "Mud, sand and title jerseys: young cyclocross riders head to Cattolica and Misano",
-          "s": "Italy's youth cyclocross championships take place on 5 and 6 January between Cattolica and Misano Adriatico, with a warm-up race on the same course on 3 January.",
-          "d": "2026-12-30",
-          "u": "https://lovericcione.eu/en/news/tricolori-di-ciclocross-il-5-e-6-gennaio-i-giovani-si-sfidano-tra-catt/",
-          "i": "https://lovericcione.eu/img/rc-misano.jpg"
-        },
-        {
-          "p": "lovejesolo",
-          "t": "Coastal protection in Jesolo: focus on the dunes and the Piave river mouth",
-          "s": "A two million scheme aims to protect the area where the Piave river meets the sea and to strengthen Jesolo's dunes.",
-          "d": "2026-12-30",
-          "u": "https://lovejesolo.eu/en/news/jesolo-fondi-per-la-difesa-della-costa-al-centro-dune-e-foce-del-piave/",
-          "i": "https://lovejesolo.eu/img/loc-lido.jpg"
-        },
-        {
-          "p": "lovelignano",
-          "t": "The Nativity takes shape in sand at Lignano Sabbiadoro",
-          "s": "A sand nativity scene in Lignano Sabbiadoro links the story told in the Gospels with everyday life.",
-          "d": "2026-12-30",
-          "u": "https://lovelignano.eu/en/news/a-lignano-sabbiadoro-la-nativita-prende-forma-nella-sabbia/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
-          "p": "loveamalfi",
-          "t": "Atrani tourism: councillor Napoli reports a sharp rise in 2026",
-          "s": "According to councillor Antonio Napoli's review of the year, tourist numbers in Atrani more than doubled in 2026.",
-          "d": "2026-12-30",
-          "u": "https://loveamalfi.eu/en/news/turismo-ad-atrani-per-il-consigliere-napoli-il-2026-segna-un-forte-bal/",
-          "i": "https://loveamalfi.eu/img/hero-4.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Capri honours Malkovich and Jeon Do-yeon, with talent in the spotlight",
-          "s": "The island pays tribute to the American actor and the South Korean actress. Riotta stresses the value of human talent in the face of artificial intelligence.",
-          "d": "2026-12-30",
-          "u": "https://lovecapri.eu/en/news/malkovich-e-jeon-do-yeon-i-premi-di-capri-nel-segno-del-talento/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "A Christmas cake marks a fresh start for Da Nino in Letojanni",
-          "s": "After Cyclone Harry, local business Da Nino links its recovery to a panettone and thanks those who stood by it.",
-          "d": "2026-12-30",
-          "u": "https://lovetaormina.eu/en/news/a-letojanni-un-dolce-di-natale-per-ripartire-il-grazie-di-da-nino/",
-          "i": "https://lovetaormina.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Epiphany in Porto Cervo: the Beatles meet puppets",
-          "s": "For the Befana holiday, Porto Cervo pairs the name of the Beatles with Nadia Imperio's puppets.",
-          "d": "2026-12-30",
-          "u": "https://lovesmeralda.eu/en/news/befana-a-porto-cervo-tra-le-note-dei-beatles-e-i-burattini/",
-          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
-        },
-        {
-          "p": "lovecortina",
-          "t": "Lunch at altitude: making a Cortina mountain hut your destination",
-          "s": "In Cortina d'Ampezzo a mountain hut can be the highlight of the day, with good food and views of the Dolomites. Here is how to choose the right one.",
-          "d": "2026-12-30",
-          "u": "https://lovecortina.eu/en/news/pranzo-in-quota-a-cortina-il-rifugio-come-meta/",
-          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
-        },
-        {
-          "p": "lovelivigno",
-          "t": "Skiing by day, torches by night: December 29 in Livigno",
-          "s": "Livigno's ski slopes are busy, and a torchlight procession is planned for the evening of Tuesday, December 29.",
-          "d": "2026-12-30",
-          "u": "https://lovelivigno.eu/en/news/sci-di-giorno-e-fiaccole-la-sera-il-29-dicembre-di-livigno/",
-          "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
-        },
-        {
-          "p": "lovecourmayeur",
-          "t": "No more Saturday classes: Courmayeur leads the switch to a five-day school week",
-          "s": "Lessons will run Monday to Friday with two afternoons at school. Courmayeur starts in the 2027/2028 school year, Morgex a year later.",
-          "d": "2026-12-30",
-          "u": "https://lovecourmayeur.eu/en/news/scuole-medie-in-valdigne-sabato-libero-courmayeur-apre-la-strada-dal-2/",
-          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
-        },
-        {
-          "p": "lovetenerife",
-          "t": "A vulnerable hero: Handel's Orlando at Ópera de Tenerife",
-          "s": "The island's opera programme turns to Handel's work, with a focus on the more fragile side of its hero.",
-          "d": "2026-12-30",
-          "u": "https://lovetenerife.eu/news/opera-de-tenerife-porta-in-primo-piano-l-orlando-di-handel/",
-          "i": "https://lovetenerife.eu/img/hero-3.jpg"
-        },
-        {
-          "p": "loveformentera",
-          "t": "Formentera's population grows and edges towards 12,000",
-          "s": "The island has added 236 registered residents. It is now just 103 short of the 12,000 mark.",
-          "d": "2026-12-30",
-          "u": "https://loveformentera.eu/news/residenti-in-crescita-a-formentera-la-soglia-dei-12-000-e-vicina/",
-          "i": "https://loveformentera.eu/img/hero-4.jpg"
-        },
-        {
-          "p": "lovesantorini",
-          "t": "Kolumbo, the neighbour Santorini keeps out of sight",
-          "s": "A feature turns the spotlight on Kolumbo, an underwater volcano near Santorini, and on how it \"breathes\" beneath the surface.",
-          "d": "2026-12-30",
-          "u": "https://lovesantorini.eu/news/kolumbo-il-vulcano-che-santorini-ha-accanto-e-non-si-vede/",
-          "i": "https://lovesantorini.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "loveiseo",
-          "t": "Francesca's books link Scotland and Lake Iseo to help children",
-          "s": "A story of books and support for children that stretches from Scotland to Lake Iseo.",
-          "d": "2026-12-29",
-          "u": "https://loveiseo.eu/en/news/i-libri-di-francesca-uniscono-scozia-e-sebino-per-i-piu-piccoli/",
-          "i": "https://loveiseo.eu/img/is-iseo.jpg"
-        },
-        {
-          "p": "loveforte",
-          "t": "Seravezza keeps the memory of Armando Angelini alive",
-          "s": "The town of Seravezza is remembering Armando Angelini 135 years after his birth.",
-          "d": "2026-12-29",
-          "u": "https://loveforte.eu/en/news/armando-angelini-seravezza-ne-rinnova-la-memoria/",
-          "i": "https://loveforte.eu/img/loc-seravezza.jpg"
-        },
-        {
-          "p": "lovecampiglio",
-          "t": "Orso Bruno: a mountain hut to note in the Brenta ski area",
-          "s": "The Orso Bruno mountain hut is described as a gem at the heart of the Dolomiti di Brenta ski area.",
-          "d": "2026-12-29",
-          "u": "https://lovecampiglio.eu/en/news/orso-bruno-un-rifugio-da-segnare-tra-le-piste-del-brenta/",
-          "i": "https://lovecampiglio.eu/img/loc-brenta.jpg"
-        },
-        {
-          "p": "lovecervinia",
-          "t": "Park the car and ride up for free: a village at 2,100 metres facing the Matterhorn",
-          "s": "An Italian village at 2,100 metres is reached by leaving your car and taking a free lift with views of the Matterhorn.",
-          "d": "2026-12-29",
-          "u": "https://lovecervinia.eu/en/news/auto-ferma-e-salita-gratuita-il-borgo-a-2-100-metri-che-guarda-il-cerv/",
-          "i": "https://lovecervinia.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovemykonos",
-          "t": "McIntyre in as Olympiacos prepare to face Mykonos",
-          "s": "The Piraeus club will have McIntyre available against Mykonos, while one player misses out.",
-          "d": "2026-12-29",
-          "u": "https://lovemykonos.eu/news/olympiacos-mcintyre-c-e-per-la-sfida-con-mykonos/",
-          "i": "https://lovemykonos.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "lovegarda",
-          "t": "Guerri stays at the helm of the Vittoriale after a record year",
-          "s": "Giordano Bruno Guerri was confirmed as president on 29 December. The house museum of poet Gabriele d'Annunzio has already reached 305,000 visitors in 2026.",
-          "d": "2026-12-30",
-          "u": "https://lovegarda.eu/en/news/vittoriale-ancora-guerri-alla-guida-dopo-un-anno-da-primato/",
-          "i": "https://lovegarda.eu/img/sp-gardone.jpg"
-        },
-        {
-          "p": "lovecomo",
-          "t": "A new culture garden is planned beside Como's Palazzo Lucini",
-          "s": "The Ex Combattenti area on Via Balestra is set to become a green venue for concerts and shows, with space for a café. The budget is 520,000 euros and work should start in spring.",
-          "d": "2026-12-30",
-          "u": "https://lovecomo.eu/en/news/como-un-giardino-per-la-cultura-accanto-a-palazzo-lucini/",
-          "i": "https://lovecomo.eu/img/co-como.jpg"
-        },
-        {
-          "p": "lovemaggiore",
-          "t": "Lakeside browsing in Arona: a hundred stallholders open the market year",
-          "s": "Arona's first market of the year is called \"I ricordi della soffitta\" and brings a hundred exhibitors to the lakefront.",
-          "d": "2026-12-30",
-          "u": "https://lovemaggiore.eu/en/news/arona-apre-l-anno-tra-le-bancarelle-cento-espositori-in-riva-al-lago/",
-          "i": "https://lovemaggiore.eu/img/loc-arona.jpg"
-        },
-        {
-          "p": "loveportofino",
-          "t": "New Year's Eve in Rapallo: leave the glass at home",
-          "s": "Drinks in glass containers are not allowed on Rapallo's seafront for New Year's Eve.",
-          "d": "2026-12-30",
-          "u": "https://loveportofino.eu/en/news/rapallo-a-capodanno-il-lungomare-dice-no-al-vetro/",
-          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
-        },
-        {
-          "p": "lovesanremo",
-          "t": "À Bordighera, la Christmas Quest revient pour fêter l'Épiphanie",
-          "s": "La Bordighera Christmas Quest est de retour avec deux jours d'animations pour célébrer l'Épiphanie sur la Riviera des Fleurs.",
-          "d": "2026-12-30",
-          "u": "https://lovesanremo.eu/fr/actualites/bordighera-l-epifania-raddoppia-con-il-ritorno-di-christmas-quest/",
-          "i": "https://lovesanremo.eu/img/loc-bordighera.jpg"
-        },
-        {
-          "p": "lovericcione",
           "t": "Art for the New Year: photography and sculpture in Riccione's villas",
           "s": "Joel Meyerowitz at Villa Mussolini and sculpture at Villa Franceschi: here are the holiday opening hours.",
           "d": "2026-12-30",
@@ -578,11 +1179,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Rooftop jazz in Amalfi with Cyranó Vatel and Felice Chiaravalle",
-          "s": "The rooftop at Marina Riviera becomes a stage for Cyranó Vatel and Felice Chiaravalle. Here is what to know before you go.",
+          "t": "Salerno to Capri by sea: Alicost extends its route calling at Maiori and Amalfi",
+          "s": "Ferry operator Alicost has decided to extend the sea link between Salerno, Maiori, Amalfi and Capri. Check dates and times before you travel.",
           "d": "2026-12-30",
-          "u": "https://loveamalfi.eu/en/news/jazz-in-terrazza-ad-amalfi-con-cyrano-vatel-e-felice-chiaravalle/",
-          "i": "https://loveamalfi.eu/img/loc-amalfi.jpg"
+          "u": "https://loveamalfi.eu/en/news/via-mare-da-salerno-a-capri-alicost-allunga-il-servizio-con-scali-a-ma/",
+          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
         },
         {
           "p": "lovecapri",
@@ -626,44 +1227,44 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Latin trap heads to Tenerife as Arcángel joins Cook Music Fest 2027",
-          "s": "The artist, one of the early names in Latin trap, will perform at the island festival in 2027.",
+          "t": "Tenerife buses and tram to offer phone support day and night",
+          "s": "Public transport on the island is set to get a telephone help service available 24 hours a day, covering both buses and the tram.",
           "d": "2026-12-30",
-          "u": "https://lovetenerife.eu/news/tenerife-cook-music-fest-2027-in-arrivo-arcangel-e-il-suo-trap-latino/",
-          "i": "https://lovetenerife.eu/img/hero-2.jpg"
+          "u": "https://lovetenerife.eu/news/bus-e-tram-a-tenerife-in-arrivo-l-assistenza-telefonica-giorno-e-notte/",
+          "i": "https://lovetenerife.eu/img/hero-4.jpg"
         },
         {
           "p": "loveformentera",
-          "t": "Formentera's wine output jumps by 58.8%",
-          "s": "Wine production on Formentera is up 58.8%. Neighbouring Ibiza also grew, but only by 2.9%.",
+          "t": "Inside the DNA of the Formentera lizard: a map at last",
+          "s": "One of the island's most familiar little residents now has a genetic map of its own. Here is what that means in plain words.",
           "d": "2026-12-30",
-          "u": "https://loveformentera.eu/news/vino-a-formentera-la-produzione-fa-un-balzo-del-58-8/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
+          "u": "https://loveformentera.eu/news/nel-dna-della-lucertola-di-formentera-ora-c-e-una-mappa/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
         },
         {
-          "p": "loveiseo",
-          "t": "Taking the children to Monte Isola? Check boat fares first",
-          "s": "There is news about boat fare increases to Monte Isola that matters for family budgets. Details are not yet available to our editors, so check prices before you go.",
-          "d": "2026-12-29",
-          "u": "https://loveiseo.eu/en/news/battelli-per-monte-isola-famiglie-ricontrollate-le-tariffe/",
-          "i": "https://loveiseo.eu/img/is-montisola.jpg"
+          "p": "lovesantorini",
+          "t": "Kolumbo, the neighbour Santorini keeps out of sight",
+          "s": "A feature turns the spotlight on Kolumbo, an underwater volcano near Santorini, and on how it \"breathes\" beneath the surface.",
+          "d": "2026-12-30",
+          "u": "https://lovesantorini.eu/news/kolumbo-il-vulcano-che-santorini-ha-accanto-e-non-si-vede/",
+          "i": "https://lovesantorini.eu/img/hero-1.jpg"
         }
       ],
       "en": [
         {
           "p": "lovegarda",
-          "t": "Film and history: an afternoon on the origins of Lazise",
-          "s": "On Saturday 2 January at 5 pm, the Dogana Veneta hosts a film with its director, a book on the town's history and a talk on the Middle Ages. Admission is free.",
+          "t": "New Year's Eve on Lake Garda: where traffic changes on 31 December",
+          "s": "On Thursday 31 December, New Year celebrations close the lakefront in Desenzano and part of it in Bardolino. Roadworks bring alternating one-way traffic to Malcesine, Lazise and elsewhere.",
           "d": "2026-12-30",
-          "u": "https://lovegarda.eu/en/news/lazise-inizia-il-2027-tra-cinema-e-racconti-sulle-sue-origini/",
-          "i": "https://lovegarda.eu/img/sp-malcesine.jpg"
+          "u": "https://lovegarda.eu/en/news/san-silvestro-sul-garda-dove-cambia-il-traffico-il-31-dicembre/",
+          "i": "https://lovegarda.eu/img/news-desenzano.jpg"
         },
         {
           "p": "lovecomo",
-          "t": "New water operator for Como and Brunate from 2027: numbers to save",
-          "s": "From 1 January 2027, Como Acqua will run the water supply in Como and Brunate. No new contract is needed, but there are new contacts for faults and customer service.",
+          "t": "New Year on Lake Como: clouds, light rain and mountain snow",
+          "s": "Changeable weather from New Year's Eve to 2 January, with possible snow in the mountains. Sunday 3 January looks brighter.",
           "d": "2026-12-30",
-          "u": "https://lovecomo.eu/en/news/como-e-brunate-dal-2027-cambia-chi-porta-l-acqua-i-nuovi-numeri-utili/",
+          "u": "https://lovecomo.eu/en/news/lago-di-como-che-tempo-fara-per-salutare-il-2027/",
           "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
@@ -676,18 +1277,18 @@
         },
         {
           "p": "loveportofino",
-          "t": "Camogli's Teatro Sociale turns to its new season",
-          "s": "The new season of the Teatro Sociale in Camogli is being presented. Here is what to check before planning a night at the theatre.",
+          "t": "Santa Margherita Ligure to welcome 2027 with music by the sea",
+          "s": "The Giardini a Mare in Santa Margherita Ligure will host a New Year's Eve party with live music and a DJ set.",
           "d": "2026-12-30",
-          "u": "https://loveportofino.eu/en/news/teatro-sociale-di-camogli-riflettori-sulla-nuova-stagione/",
-          "i": "https://loveportofino.eu/img/hero-2.jpg"
+          "u": "https://loveportofino.eu/en/news/santa-margherita-ligure-saluta-il-2027-in-musica-sul-mare/",
+          "i": "https://loveportofino.eu/img/hero-4.jpg"
         },
         {
           "p": "lovesanremo",
-          "t": "Ventimiglia keeps its bulky waste service going in 2027",
-          "s": "The service for disposing of large items is confirmed for the new year, with a calendar to check before making plans.",
+          "t": "Ventimiglia: new works ahead for the Cathedral and diocesan churches",
+          "s": "A new round of restoration and safety work is getting under way at Ventimiglia Cathedral and churches across the diocese.",
           "d": "2026-12-30",
-          "u": "https://lovesanremo.eu/en/news/rifiuti-ingombranti-a-ventimiglia-il-servizio-continua-nel-2027/",
+          "u": "https://lovesanremo.eu/en/news/ventimiglia-nuovi-cantieri-per-la-cattedrale-e-le-chiese-della-diocesi/",
           "i": "https://lovesanremo.eu/img/loc-ventimiglia.jpg"
         },
         {
@@ -716,11 +1317,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Atrani tourism: councillor Napoli reports a sharp rise in 2026",
-          "s": "According to councillor Antonio Napoli's review of the year, tourist numbers in Atrani more than doubled in 2026.",
+          "t": "Golden Zeppola 2026: Positano's sweet festival starts well",
+          "s": "The first day of Positano's zeppola festival was a success. The winners of the Zeppola d'Oro 2026 award are also in the spotlight.",
           "d": "2026-12-30",
-          "u": "https://loveamalfi.eu/en/news/turismo-ad-atrani-per-il-consigliere-napoli-il-2026-segna-un-forte-bal/",
-          "i": "https://loveamalfi.eu/img/hero-4.jpg"
+          "u": "https://loveamalfi.eu/en/news/zeppola-d-oro-2026-a-positano-la-sagra-parte-bene/",
+          "i": "https://loveamalfi.eu/img/hero-2.jpg"
         },
         {
           "p": "lovecapri",
@@ -755,6 +1356,14 @@
           "i": "https://lovecortina.eu/img/loc-cortina.jpg"
         },
         {
+          "p": "lovecampiglio",
+          "t": "Le Donatella announced as special guests in Madonna di Campiglio",
+          "s": "Le Donatella are set to appear as special guests at an event in Madonna di Campiglio. Further details have yet to be given.",
+          "d": "2026-12-30",
+          "u": "https://lovecampiglio.eu/en/news/campiglio-aspetta-le-donatella-come-ospiti-speciali/",
+          "i": "https://lovecampiglio.eu/img/loc-campiglio.jpg"
+        },
+        {
           "p": "lovelivigno",
           "t": "Skiing by day, torches by night: December 29 in Livigno",
           "s": "Livigno's ski slopes are busy, and a torchlight procession is planned for the evening of Tuesday, December 29.",
@@ -772,27 +1381,27 @@
         },
         {
           "p": "lovetenerife",
-          "t": "A vulnerable hero: Handel's Orlando at Ópera de Tenerife",
-          "s": "The island's opera programme turns to Handel's work, with a focus on the more fragile side of its hero.",
+          "t": "Ryanair boss checks cabin bags himself in Tenerife",
+          "s": "The airline's chief executive flew to the island and inspected passengers' hand luggage before boarding.",
           "d": "2026-12-30",
-          "u": "https://lovetenerife.eu/news/opera-de-tenerife-porta-in-primo-piano-l-orlando-di-handel/",
-          "i": "https://lovetenerife.eu/img/hero-3.jpg"
+          "u": "https://lovetenerife.eu/news/tenerife-il-numero-uno-di-ryanair-controlla-di-persona-i-bagagli-a-man/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
         },
         {
           "p": "loveformentera",
-          "t": "Formentera's population grows and edges towards 12,000",
-          "s": "The island has added 236 registered residents. It is now just 103 short of the 12,000 mark.",
+          "t": "Diverespai wins over children and parents in Formentera",
+          "s": "In late December, island families are enjoying Diverespai, and the little ones would happily stay all day.",
           "d": "2026-12-30",
-          "u": "https://loveformentera.eu/news/residenti-in-crescita-a-formentera-la-soglia-dei-12-000-e-vicina/",
-          "i": "https://loveformentera.eu/img/hero-4.jpg"
+          "u": "https://loveformentera.eu/news/diverespai-conquista-bambini-e-genitori-a-formentera/",
+          "i": "https://loveformentera.eu/img/hero-2.jpg"
         },
         {
           "p": "lovesantorini",
-          "t": "Kolumbo, the neighbour Santorini keeps out of sight",
-          "s": "A feature turns the spotlight on Kolumbo, an underwater volcano near Santorini, and on how it \"breathes\" beneath the surface.",
+          "t": "Volcanic rock points to old trading ties between Santorini and Naxos",
+          "s": "Stones of volcanic origin suggest that the two Cycladic islands were connected by trade in ancient times.",
           "d": "2026-12-30",
-          "u": "https://lovesantorini.eu/news/kolumbo-il-vulcano-che-santorini-ha-accanto-e-non-si-vede/",
-          "i": "https://lovesantorini.eu/img/hero-1.jpg"
+          "u": "https://lovesantorini.eu/news/santorini-e-naxos-le-pietre-vulcaniche-parlano-di-antichi-scambi/",
+          "i": "https://lovesantorini.eu/img/hero-2.jpg"
         },
         {
           "p": "loveiseo",
@@ -809,14 +1418,6 @@
           "d": "2026-12-29",
           "u": "https://loveforte.eu/en/news/armando-angelini-seravezza-ne-rinnova-la-memoria/",
           "i": "https://loveforte.eu/img/loc-seravezza.jpg"
-        },
-        {
-          "p": "lovecampiglio",
-          "t": "Orso Bruno: a mountain hut to note in the Brenta ski area",
-          "s": "The Orso Bruno mountain hut is described as a gem at the heart of the Dolomiti di Brenta ski area.",
-          "d": "2026-12-29",
-          "u": "https://lovecampiglio.eu/en/news/orso-bruno-un-rifugio-da-segnare-tra-le-piste-del-brenta/",
-          "i": "https://lovecampiglio.eu/img/loc-brenta.jpg"
         },
         {
           "p": "lovecervinia",
@@ -836,18 +1437,18 @@
         },
         {
           "p": "lovegarda",
-          "t": "Guerri stays at the helm of the Vittoriale after a record year",
-          "s": "Giordano Bruno Guerri was confirmed as president on 29 December. The house museum of poet Gabriele d'Annunzio has already reached 305,000 visitors in 2026.",
+          "t": "Film and history: an afternoon on the origins of Lazise",
+          "s": "On Saturday 2 January at 5 pm, the Dogana Veneta hosts a film with its director, a book on the town's history and a talk on the Middle Ages. Admission is free.",
           "d": "2026-12-30",
-          "u": "https://lovegarda.eu/en/news/vittoriale-ancora-guerri-alla-guida-dopo-un-anno-da-primato/",
-          "i": "https://lovegarda.eu/img/sp-gardone.jpg"
+          "u": "https://lovegarda.eu/en/news/lazise-inizia-il-2027-tra-cinema-e-racconti-sulle-sue-origini/",
+          "i": "https://lovegarda.eu/img/sp-malcesine.jpg"
         },
         {
           "p": "lovecomo",
-          "t": "A new culture garden is planned beside Como's Palazzo Lucini",
-          "s": "The Ex Combattenti area on Via Balestra is set to become a green venue for concerts and shows, with space for a café. The budget is 520,000 euros and work should start in spring.",
+          "t": "New water operator for Como and Brunate from 2027: numbers to save",
+          "s": "From 1 January 2027, Como Acqua will run the water supply in Como and Brunate. No new contract is needed, but there are new contacts for faults and customer service.",
           "d": "2026-12-30",
-          "u": "https://lovecomo.eu/en/news/como-un-giardino-per-la-cultura-accanto-a-palazzo-lucini/",
+          "u": "https://lovecomo.eu/en/news/como-e-brunate-dal-2027-cambia-chi-porta-l-acqua-i-nuovi-numeri-utili/",
           "i": "https://lovecomo.eu/img/co-como.jpg"
         },
         {
@@ -860,19 +1461,19 @@
         },
         {
           "p": "loveportofino",
-          "t": "New Year's Eve in Rapallo: leave the glass at home",
-          "s": "Drinks in glass containers are not allowed on Rapallo's seafront for New Year's Eve.",
+          "t": "Camogli's Teatro Sociale turns to its new season",
+          "s": "The new season of the Teatro Sociale in Camogli is being presented. Here is what to check before planning a night at the theatre.",
           "d": "2026-12-30",
-          "u": "https://loveportofino.eu/en/news/rapallo-a-capodanno-il-lungomare-dice-no-al-vetro/",
-          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
+          "u": "https://loveportofino.eu/en/news/teatro-sociale-di-camogli-riflettori-sulla-nuova-stagione/",
+          "i": "https://loveportofino.eu/img/hero-2.jpg"
         },
         {
           "p": "lovesanremo",
-          "t": "Bordighera Christmas Quest returns for Epiphany",
-          "s": "Two days of events are back in Bordighera, on Italy's Riviera dei Fiori, to celebrate Epiphany.",
+          "t": "Ventimiglia keeps its bulky waste service going in 2027",
+          "s": "The service for disposing of large items is confirmed for the new year, with a calendar to check before making plans.",
           "d": "2026-12-30",
-          "u": "https://lovesanremo.eu/en/news/bordighera-l-epifania-raddoppia-con-il-ritorno-di-christmas-quest/",
-          "i": "https://lovesanremo.eu/img/loc-bordighera.jpg"
+          "u": "https://lovesanremo.eu/en/news/rifiuti-ingombranti-a-ventimiglia-il-servizio-continua-nel-2027/",
+          "i": "https://lovesanremo.eu/img/loc-ventimiglia.jpg"
         },
         {
           "p": "lovericcione",
@@ -900,11 +1501,11 @@
         },
         {
           "p": "loveamalfi",
-          "t": "Rooftop jazz in Amalfi with Cyranó Vatel and Felice Chiaravalle",
-          "s": "The rooftop at Marina Riviera becomes a stage for Cyranó Vatel and Felice Chiaravalle. Here is what to know before you go.",
+          "t": "Salerno to Capri by sea: Alicost extends its route calling at Maiori and Amalfi",
+          "s": "Ferry operator Alicost has decided to extend the sea link between Salerno, Maiori, Amalfi and Capri. Check dates and times before you travel.",
           "d": "2026-12-30",
-          "u": "https://loveamalfi.eu/en/news/jazz-in-terrazza-ad-amalfi-con-cyrano-vatel-e-felice-chiaravalle/",
-          "i": "https://loveamalfi.eu/img/loc-amalfi.jpg"
+          "u": "https://loveamalfi.eu/en/news/via-mare-da-salerno-a-capri-alicost-allunga-il-servizio-con-scali-a-ma/",
+          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
         },
         {
           "p": "lovecapri",
@@ -948,27 +1549,27 @@
         },
         {
           "p": "lovetenerife",
-          "t": "Latin trap heads to Tenerife as Arcángel joins Cook Music Fest 2027",
-          "s": "The artist, one of the early names in Latin trap, will perform at the island festival in 2027.",
+          "t": "Tenerife buses and tram to offer phone support day and night",
+          "s": "Public transport on the island is set to get a telephone help service available 24 hours a day, covering both buses and the tram.",
           "d": "2026-12-30",
-          "u": "https://lovetenerife.eu/news/tenerife-cook-music-fest-2027-in-arrivo-arcangel-e-il-suo-trap-latino/",
-          "i": "https://lovetenerife.eu/img/hero-2.jpg"
+          "u": "https://lovetenerife.eu/news/bus-e-tram-a-tenerife-in-arrivo-l-assistenza-telefonica-giorno-e-notte/",
+          "i": "https://lovetenerife.eu/img/hero-4.jpg"
         },
         {
           "p": "loveformentera",
-          "t": "Formentera's wine output jumps by 58.8%",
-          "s": "Wine production on Formentera is up 58.8%. Neighbouring Ibiza also grew, but only by 2.9%.",
+          "t": "Inside the DNA of the Formentera lizard: a map at last",
+          "s": "One of the island's most familiar little residents now has a genetic map of its own. Here is what that means in plain words.",
           "d": "2026-12-30",
-          "u": "https://loveformentera.eu/news/vino-a-formentera-la-produzione-fa-un-balzo-del-58-8/",
-          "i": "https://loveformentera.eu/img/hero-3.jpg"
+          "u": "https://loveformentera.eu/news/nel-dna-della-lucertola-di-formentera-ora-c-e-una-mappa/",
+          "i": "https://loveformentera.eu/img/hero-1.jpg"
         },
         {
-          "p": "loveiseo",
-          "t": "Taking the children to Monte Isola? Check boat fares first",
-          "s": "There is news about boat fare increases to Monte Isola that matters for family budgets. Details are not yet available to our editors, so check prices before you go.",
-          "d": "2026-12-29",
-          "u": "https://loveiseo.eu/en/news/battelli-per-monte-isola-famiglie-ricontrollate-le-tariffe/",
-          "i": "https://loveiseo.eu/img/is-montisola.jpg"
+          "p": "lovesantorini",
+          "t": "Kolumbo, the neighbour Santorini keeps out of sight",
+          "s": "A feature turns the spotlight on Kolumbo, an underwater volcano near Santorini, and on how it \"breathes\" beneath the surface.",
+          "d": "2026-12-30",
+          "u": "https://lovesantorini.eu/news/kolumbo-il-vulcano-che-santorini-ha-accanto-e-non-si-vede/",
+          "i": "https://lovesantorini.eu/img/hero-1.jpg"
         }
       ]
     }

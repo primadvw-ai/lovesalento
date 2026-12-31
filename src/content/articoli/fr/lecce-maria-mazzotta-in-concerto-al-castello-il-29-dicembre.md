@@ -8,6 +8,7 @@ image: "/img/loc-lecce.jpg"
 source: "LeccePrima"
 sourceUrl: "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQb21VM200UUdibHVlYVpteUdYNTNxdU5fZ1g2TUEzOWVFck5GWDE4RkZhbjlEdUl6alp6TE9UcXdXb09heVN4bXNKTEQxT0RINGtsZ3lSYnVjMThfMXZHT1RNN0g5NF9zQlJCLWNkeEhLMEJ1TlVKTXplb3JVR0JSUkQ5OFVHOVZPcmxWa0ZXWlNNRktjWXlVTTFSLS03cUd0cmlYQ2RyQkU4UURoSUhzVG5yUHpZOEIyUktENjVmZzg2MmZhMGhIZWwzQ0phMXVkam5rcVlMZlJERFc4TnRkN3I5dXpOZw?oc=5"
 news: true
+draft: true
 ---
 La musique accompagne les derniers jours de l'année à Lecce, la principale ville du Salento, à la pointe sud des Pouilles. Mardi 29 décembre, Maria Mazzotta donnera un concert au Castello Carlo V, le château qui porte le nom de l'empereur Charles Quint. La soirée est proposée sous la bannière de Binario sud.
 

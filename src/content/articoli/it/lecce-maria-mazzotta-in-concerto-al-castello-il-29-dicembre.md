@@ -8,6 +8,7 @@ image: "/img/loc-lecce.jpg"
 source: "LeccePrima"
 sourceUrl: "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQb21VM200UUdibHVlYVpteUdYNTNxdU5fZ1g2TUEzOWVFck5GWDE4RkZhbjlEdUl6alp6TE9UcXdXb09heVN4bXNKTEQxT0RINGtsZ3lSYnVjMThfMXZHT1RNN0g5NF9zQlJCLWNkeEhLMEJ1TlVKTXplb3JVR0JSUkQ5OFVHOVZPcmxWa0ZXWlNNRktjWXlVTTFSLS03cUd0cmlYQ2RyQkU4UURoSUhzVG5yUHpZOEIyUktENjVmZzg2MmZhMGhIZWwzQ0phMXVkam5rcVlMZlJERFc4TnRkN3I5dXpOZw?oc=5"
 news: true
+draft: true
 ---
 La musica accompagna gli ultimi giorni dell'anno a Lecce. Martedì 29 dicembre Maria Mazzotta sarà in concerto al Castello Carlo V, in un appuntamento che porta la firma di Binario sud.
 

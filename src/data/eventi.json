@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:44:32.634Z",
+ "updated": "2027-01-01T16:38:20.676Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -483,6 +483,19 @@
    "sourceName": "Redazione Lovesalento"
   },
   {
+   "id": "antonio-ricatti-in-miserabili-stand-up-comedy-show-a-lecce-2027-01-12",
+   "category": "altro",
+   "title": "Antonio Ricatti in \"Miserabili\" - stand up comedy show a Lecce",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "town": "Lecce",
+   "place": "Officine Cantelmo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/342331.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
    "id": "il-ritratto-di-dorian-gray-federica-luna-vincenti-e-alessio-vassallo-2027-01-14",
    "category": "altro",
    "title": "Il ritratto di Dorian Gray Federica Luna Vincenti e Alessio Vassallo",
@@ -557,6 +570,19 @@
    "place": "Teatro Apollo",
    "sponda": "lecce",
    "url": "https://iltaccodibacco.it/puglia/eventi/329024.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "xhuliano-dule-in-remuntada-stand-up-comedy-show-a-lecce-2027-01-20",
+   "category": "altro",
+   "title": "Xhuliano Dule in \"Remuntada\" - stand up comedy show a Lecce",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "town": "Lecce",
+   "place": "Officine Cantelmo",
+   "sponda": "lecce",
+   "url": "https://iltaccodibacco.it/puglia/eventi/342332.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

@@ -1,72 +1,6 @@
 {
  "items": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUnVJdlBCMXdhQ3U0b0V4dEFpMlQ5QnFwVE1JRTRtYl9WUDNaTmFZT294X05JN3E5M3M1azhsN3BydWdfN2cxa0pnVDE3alAzWUtrNnB0QS1oR2F2WE5zQ3hyQTRuWmVDZ2tRR0c0QXM4U2hZamRfeHFkVHVLd2VaeXdUYVMydmRvam5rMmZJSkc0QzdONjRuYnJmaGtFOEpqb25DTjJBU05GbDE3TU1DQ2RKeVNVYkJ60gG4AUFVX3lxTE5SdUl2UEIxd2FDdTRvRXh0QWkyVDlCcXBUTUlFNG1iX1ZQM1pOYVlPb3hfTkk3cTkzczVrOGw3cHJ1Z183ZzFrSmdUMTdqUDNZS2s2cHRBLWhHYXZYTnNDeHJBNG5aZUNna1FHRzRBczhTaFlqZF94cWRUdUt3ZVp5d1RhUzJ2ZG9qbmsyZklKRzRDN042NG5icmZoa0U4SmpvbkNOMkFTTkZsMTdNTUNDZEp5U1ViQno?oc=5",
-   "title": "Alle 20.45 Napoli-Lecce, la cronaca testuale in diretta",
-   "day": "2026-12-05",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWkx5NE1HcDdvNGJjVWtORndIOS1lOWZSR09ORGMwbFgtaHVGQkEzRGxBMDdVTWFnNUZReThLTUwyQU9WcFdQUWtwOWpQRVVkRzJ1WEc3WkM1R3FmTGMwWGZESWliMGxjN295V1U2OXk2bUxXNVF0bFlaS3RnMUFXNFZQZnl5VUd1UngxTC1ZdzBuQQ?oc=5",
-   "title": "Napoli-Lecce: attesi 40mila spettatori sabato sera al Maradona",
-   "day": "2026-12-05",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNODVlVThLNGpaelJZMGI2WWlMRnhTWGJwZHhLekJvc0ZDd3FnX09tY3l3ZDI3TjdIbmJOMTlIbHZPMDhvb0JWUXlSazE2bVVIVnAzOGEybk9obXA5ckpscHZuLURDaUtqTm9INXhwYUdmRGJINmZIMWFOd0hwQlUtVTc4TFluM2xLMGUyb296bzZoTlZVdTBfM3NjdkpWQ1NfdlZhTkljaEVSNW5fcElKUVZKSG5jSy1wcG84RnJrOTVycXdNM1FZWjdRZWtXRGxaZklyTEI2R1dCbW1PTGpuR0VoZFg4dHNrLUJaWmY4X2dfMkNNR2JV0gH8AUFVX3lxTE1zbGRpUXg1emZpNXhiWE9ERGpONEdyUGduakh4UWlaWHBuWHh3S1dZSXdNc1NUR0k3a0hYbi1zZVg5TjdQbUlySEw2QUZPRHI1U04tR0JWM3B1SDVnSjRQYTVuMlI3RWliUnpFRW1fLWVGRGtybnNPVG05bWFmcTVkMTIxM205YW1zYzR3MVdjeWViek9zelJ0bnNzODlDU0tMcDc3TWV3c3M0ejU5LTNzcGI1bmdqbV9VS3hmQzB6MzhXUmhOM2RmczlidUNaeFdJVFVqNEVIY0xUUU8zZUVBajY2cWF3QkN3LWg0a1lBUWRyb0d1eFEtdmJrSg?oc=5",
-   "title": "Allegri si affida a Hojlund per scacciare i fantasmi: le probabili formazioni di Napoli-Lecce",
-   "day": "2026-12-05",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWUl0TzF0QUxpRWZ5aXhOVWRtNlZSNUxwVE41VnRZOGNnbl9QRktNb3FwcGoxd3YydVFHTllGM0VsZHhMOG5VYy1qUDJiSkY1VkM2ZnJuZVNXYVljZkdBQjY3blgxNGZpTnlNSXlTRy1YY1V1bnktZVdSODJ6SUhxQmRhT1dqNFdfOFVpQ3lpVDBLOGpkRlR1eVdwbURtNi02TC1LUTJJVnRKQ2FnWHRGc2ZZVGpFTThrYUktSmZJN2VIbjIwU3ZfLTNicjF0anI0Y0V3VnpxcmlWdDRESDlMSmFmS3N2YWV0REHSAewBQVVfeXFMUEdsLUM3RUljbkFVVnJacnJiZEQteFVpZXdZdzgwSG5kcDFoMlpGaF92WVp5c3VWbm1ueVpjX3QtWi00Z3FXeXpBdks3T3ducFBmbzBONFpjenIweEdZZWhQRXZ0dVU4MkRzWS1uemU0WUFId3lkMXF2dURmWnlZVlVxVXFVenF2RFNMVDhMT0EtRWotQll0bk56eDRsdzdPQkMxaXFRSV9VV1BZQXY2VUt0d242Q2dMU3ZSSDNEVjhXVmlLSXV1bkdtUE52cVRxU0lzVFV5NVFqMy1xMHRLRmpwM18xY3dDYmdhSG4?oc=5",
-   "title": "Napoli-Lecce, la probabile formazione di Allegri: idea Favasuli in attacco",
-   "day": "2026-12-05",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSlZyZUlJckZsX1hVbmFzTG1vbXE3bG04dC1Oby1MV3h0WlN1RUg4cmw4SXhDeC12WUdLS2U5UkFPWmZHblRleVR4WV9LdFhRNDI3TDFuSFdkYkVoLU9iSzMtNEVjandHSmpOOWlZby02Smh0NFFKbnJoTlg2S1AzUWM5c2fSAYoBQVVfeXFMTVcwb3lrQjBhdE1sV0FNeW1kWkg4NE80eHFyUHBLekFWUFBCN2NZV2Y3emJRcDRPQk5FZ2Y2REVaVWk1MTNkZWNZb0ZPZDdCRVhpVlJZOGVuc3Q3M3pVQUpTekpNTXI0Y3pJTHVEUDJPMkJPbUoyR2ZERmtqWVMzOThwZ1QyOUd4akl3?oc=5",
-   "title": "GPS Lecce: quanti sono in graduatoria e fino a che punteggio sono arrivate le nomine",
-   "day": "2026-12-05",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzAwdTd3Y2oybVFTMzRGdlB1azB1R2pGczNFSkNNZGtyUjUzenpEVTc0NU5ROHIyckFlUEhqMU52UkN2Unl4QklRdDlwZHpIclgtWW1KeFRxZEFOOU1zb1FuYWFNY19rc21IVUkyNXYtbTRHd0ZBejBQZ2pLSTZTMWRVTHY5Wng2M3c4N2dHNndhc1RtQThHUXNVd2RjcGFfMFE?oc=5",
-   "title": "Lecce, nasce \"Svolta\": più giovani nelle decisioni riguardanti la città",
-   "day": "2026-12-05",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd0RTT2NnNEFIdG1aUVg4UVdoQmVha2k2VGtINmFJRkxXSkZaYlhySXJJT1hfT19CdGY1UWF6WFl1REh4WXdra2FYeU9Wc1JPQVdiWWpLSUkwSENuSGdQN2hGaXp5WE4tVko5Nks1YzZ1dHR5a2RVOTNrVmlZcF9nY09jdG9OYmJlZWRGT2gteEkzZF9JRGpVMENQNEh3OWp3WTQ4eWRMdWpRSm9HdXNGZ2xZWmFYd3YyTHN0elJsaWZmUjgwZ1pBNHNNLS1WSU1JRWlWaWVZOGVKbGd1Y0dPTE13YVdlaTNWQ3doQXp3?oc=5",
-   "title": "Natale a Lecce, svelato il cartellone: domani si accende l'albero in piazza Sant'Oronzo, a Capodanno arriva Mario Biondi",
-   "day": "2026-12-05",
-   "slug": "lecce-si-prepara-al-natale-albero-in-piazza-e-concerto-di-mario-biondi"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM1JMMDcyaTdyRVN4NzRLSkJzeEJudXR0R1k3dU9CRHpfU2RTR1FzeE5iZnA0dy1hYXU0bDBwMng2OTJxN3lubERUZWYxRTZvV1hDZjNZeXNFNkY3U3Baa09faU9Rb1BOZVByNk4wVk9wbkQtZjRBVlNWN2xzV245cmNKRlZtbnNPQnEtOGRhQWg2M3F1WEHSAZsBQVVfeXFMTkxGM3FzU0tHWFJNWmt6VzhMazFJSWdscmhYN1EyZHpZcmdoeWN4R0NMOUlIZEk3VmkwcUJlakttd1dzUnREbkhWakRxZWxDMzVqY0hWT051ell3ZFdKV0VMSkJPVGtWOTU2b1QzcUpielNpWmp5eXQxVmEtRzV5VU83aDJHUUVOZi1rcW1wWDRpWl9TM2piRkZSVkk?oc=5",
-   "title": "Vigilia dell'Immacolata a Gallipoli: la tradizione della puccia del 7 dicembre",
-   "day": "2026-12-05",
-   "slug": "gallipoli-il-7-dicembre-si-celebra-l-immacolata-con-la-puccia"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWhacHpZdEVWSFo0VXBfV1Q3M2dXemNsNWdRM1pBS3drLURkd3V6S3VvU3FKdzdOYVVWMXNHaDUwTG1YZE5vRnBqb3YxQVpyUDg0YkplMXpGSXlHSGtxSEh2cmZxYk1Md0pkTUpUajk2cGNxOWVJeWdTVEp6TzRRci1mSjFTU1N3TEswTlN4dDladjQyOThXOWxmZGhGT2s?oc=5",
-   "title": "A Castiglione d’Otranto torna la semina collettiva dei cereali tra saperi contadini e il libro “Fare Sud”",
-   "day": "2026-12-05",
-   "slug": "si-semina-insieme-a-castiglione-d-otranto-grano-memoria-contadina-e-un"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUFRFaHNHdTV2ZU9WMzFiRlh3TjdkeWsyaV90cTlNZ2tFVEZ1Y0JURkpjWHhfZjd6M01wT1gweXlYV2pFSWV4cC1XclA5TnIzWEVVTkN3b1dHdENnRW1NbXlFQlhkQXdDZ3N0M19lUEZ6cEtTbEdUZUhuc3FTdHAxNzZXMzNTa2dIVWZmSnFOTFQxeGlVWHBkX0lPSUpXaGNlTlYtVXFrRFNSRWtHMFhPRFMtR0czZDJvTl9WWGZ1aUxUYmZlME8zZDNwSHRnaGvSAdYBQVVfeXFMUENadGxWMVptR0d0RFQzSVRXV0ZoZXZuQi1ZT2NSNUlDaWdpT1drX0UzRXRDMGhmb1U4dUJDM3h4X0JzR0ZFWjdtRHNfaTBFUDcxNERVVGkxQmdmanBYRWY5WXZSTnlyNUFieDVGa2N1T2FWcHhsZWMyS1NpNmxUNUR1Q25yV2VQczUwS3ZxVXZUeTZPamhfb3hRMktnWFhjRVZkOEZUYTF3dGdMSWladVhBSG9uYUpVUGdkU1ZJS1IxNzlwU3JOZ1NDdGtrN1dDOGJwU2drQQ?oc=5",
-   "title": "Napoli-Lecce, moviola: l’arbitro inciampa sui rigori, il Var non lo aiuta, c’è anche un gol annullato",
-   "day": "2026-12-06",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOck5fUF9JaGJIbXZPUXlPVGZSamtYN2tQR1ZqUEFma3pLZEhHaTVUa3JjLTRNUEltTXZvd1VackxVNFdKcHVlUG1scFBUTlNQcTAxZ1FGcm9CbmI4UnZsQkVoOWM0RzhYSmZlaE9LSzNmbU9jUGE4M0FLMGRyWVVxbGlXN3hkUVcyX3JXU2VSUy14MlJDdXlVbXp0UWJVcl9rcy1jSUdQYlJKUENkZ3laNFlrbV9aNDlLRU42WGJOcGZoRV9EYkFSNTloVndNUmJpcmtlTHo3ZU1oYWdFeE1OcnVqcDRscHlNSUQ5Y3E4MzRRdDctUTdMR2tHdHFRbnhOZVdtYk9Kbk8?oc=5",
-   "title": "Impresa Lecce: Geubbels gela il Napoli, finisce 0-1 tra i fischi del Maradona",
-   "day": "2026-12-06",
-   "skipped": true
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90cGZVYUl4MXMwVFM3QklaU0FwQWIxM3hOOWpHQ1FLWUhib2NrcWg4UDB6WjFNME9ndmRpZDllSjVhaHJvOGNYOWJDS0JpYVVSeFVnOXBCZ3JGSVRGZlBZMThYQWJVbHJ3Vko2WHF3OENKY19JS0dOMVducw?oc=5",
    "title": "Napoli, Allegri dopo il ko con il Lecce: «Girone d’andata disastroso, non ci sono alibi»",
    "day": "2026-12-06",
@@ -3619,6 +3553,80 @@
    "title": "A Lecce il “Capodanno dei Popoli 2027” tra sapori e sonorità del Mediterraneo",
    "day": "2026-12-31",
    "slug": "lecce-il-nuovo-anno-guarda-al-mediterraneo-con-il-capodanno-dei-popoli"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQUs4dDEtT1FXTXE4eV94VlQ1WkZqazVFcTlVNDNzaTZIc0xnTXR5aG1YYm5jNVZtVy1icHRldmNfREtMNzY4LW9LajFLZllESUFZcjlTQUlMbk93a0hpc0lxSHI3ZTI3R3RnWE51MlNzOEFtQm9ZME9QeS11c1doc3JONlZLLUNxcnRtN1Exc3hadXZfMEkydVJYOVI2N3JMQXhfYjFrVTNZaWJVYVh0ZFRDSXhmTlRsZXk3SjFqZVQ4eGVoTTNRMVlSTEdtaXBrS3RiZXRyRU9GVnlPdUQ2UnAxSmtZbTRRRXfSAegBQVVfeXFMTjlKd3BYa25ZMFM4MFdXY2p6bWg1eExtU1ZFNG9uSXI4VzBkY1E1anVvS2NPNG9LU2c4cmEzX3VpZUlNLU9WVE8tWFhvTXdmNmZST0ZnOHpoUXI0Zm9HZ0xVX2FIb25GamZtLWZLRXZIeVFMSnB5U3NqUXJtb0xQc0hSbkpuNTFZMkFSNjFDSjZRNXc2cThiN2s5YnllZnRyTE9FVDdLa0s3LUdmc1EzV2wtSUlpVXh5NW5HTXFfMS1XTUdTalhjcWJ4UUxHZG9qLWp2dmNpcU5aOXYxN0VQaE10RDM1OGVmNw?oc=5",
+   "title": "Il Lecce saluta il 2026: un'annata da record, ma anche un taglio netto con il passato",
+   "day": "2027-01-01",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS3BGbEtIUE5ndThhSk9XemFuZU84NmktZ0tJSHVscWJqdkgyQ0NYd2t0TkRRUmRsU21yRzM0cFIwa3V1R2JWV20xSm02eXVqTmRKd0RaSDByb05qSzd3dGx2bkhOU29CV2VZVVJVanM3aVpjb25JcTRFSUNvRDY5czJRUWhfdkcxTkMxdXk0Zm1iUS1DenJxNEttZ2ozdTlGYUtuS2NLX3BuVEFzU1E2SWRubkthck94ckxtb1FURkIzMG80a3h3bg?oc=5",
+   "title": "Allarme e indignazione a Otranto, trovati cinque gatti avvelenati. L'appello del Comune",
+   "day": "2027-01-01",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeDJVdndkalJlam5EazE3SUVEZm9OVkctQTctSjBFcThYNzFrUEZWdWE2cGlhT0dRb0RBTnZ1cHVXdHRTMlgtN1A2N1dtNU8yTW9JaEllOGoxSVBtNG9maHk0VHVmODN1TG1YNWV1MklLTVhtQ2g3bVg3QVdfME94VFpoaDg4VEJHUWlOc1U1S21MYXZTVFp2bUg3bk1WRVZqSXNXMzVXc0lITTRObGF4YTVNMDVBNmFLS2JZdUdwOVVIVGpa?oc=5",
+   "title": "Salento e turismo, la stabilità estiva non basta più. Nazaro: “Cambio di rotta necessario”",
+   "day": "2027-01-01",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQkRSSkJaTjBBUlk3YU41c1pRWTRDUTA4bzI3SWhOWWFHSHpGa2pNUFVkVC03WFVvS3ZJbFBUT1g0VDNzbURHZmd1UzJ1eVlvUzZLSGk5aHVHZk9rSDVuMkxBaVhWdWpBQmZuUWwtMjl0TXh5eFhkUFBHeHpQcEVqZzJrU3puMjhvay1oRU9YM3F1MUxRR3E1Ym5KVHN6dWV2QVhjRW5NYmt4SmNrX1dYeEU0VTFDNkZTZWZhU0pjd0ZjbnVhSC0tVjdyVjIwZG9NTnR3OFpDNHdRa3Y3dWNjVXNrNjN0MGs?oc=5",
+   "title": "Calcio: Lecce, Berisha e Pierotti migliorano per la partita a Como",
+   "day": "2027-01-01",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSnJ2WFM5QUx4a3ZyQXNQWEdrM3l0eERnc1BVaTdhc3JvcnFoV1lzT3pWdlJmem1ONVU3S3FDOC1waGx6aGVZRjE5eVRYWGJ2cGtwSHlNS3dIS3o2RVB2QlZyMktpQ0tDWGFndWYwbF81SWs3Y2dxZmV3WFJQcVVaVmYwNlJDSmpwa0Z6MnM0dS1SN29YZHp4NTI2MHBtVUhGaEVwNHlOVXNqcGNEbDdsVTZjUExzZDBkZnhNb0RQWQ?oc=5",
+   "title": "Gallipoli, Serena Pepe rinuncia a ricandidarsi: “Ambiente politico malato, resto fuori”",
+   "day": "2027-01-01",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01YWxZV1hPZTQzYVFlZHFkNjAyUEFORGNWREZGSXZ3NUFkbEh4SnRlam9oX2dmZmVPYjJ5MTc5SVIwMEtWSmZVSmZWZGJCT21rN0VTbGo5LUc0LVg3X0JpVmp3?oc=5",
+   "title": "Napoli - Lecce 2 - 1 — foto 5",
+   "day": "2027-01-01",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQThlZjkwdGZRSGdYTXFwekNuSWhwM0FKaTlTS0xBREZ3NHdmTExhc3ZqQnNfVUJyU2NqS2lpekxGa0toYnF3am1qMWVqX3VjSk1jazJkRWNrZFpTa1ZqRWZPUVRxcVJkTi12T195bklxb1BMbVFSZ2VkblJlSUVrUDhTWklGWFNGOGl5VVY3STB6bWMyb1FtQ2NsZUhhZU8yVE5lQ2Rfbl90Tm8ycUtfSWtIdUVVb1lGYkZwUTJFcTBsYWhpejBRQkRnVU1uRzBJVnc?oc=5",
+   "title": "Bus Sgm finisce sulla rotatoria dopo malore dell’autista: paura in via Pitagora",
+   "day": "2027-01-01",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYkxiN1B0QzJTVjZfa1pTYXBfUVlEcDV4bU1JYjdrVVBTcFhrV2xEYkt2bjNOUk41MEdzaW11N243bXM3MWMxLTBlWDhoSE1oYmdUbFExNUNvQmZiSk1OVVlXMzFhVnhGcWJUOElzZWN2ejFBYi1UVHBqbHBublFkdDBySQ?oc=5",
+   "title": "“Strade Sicure”, dopo quasi tre anni si concretizza la prospettiva dei militari a Lecce",
+   "day": "2027-01-01",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUDNCSjhqVFVxTk42ZnppN0pZVXlPM2RvYldQM2dIY2ppMi1VQUZlZ3ZscnlZYzBnT29tbTN0Yl93eVZGN1ltaVl1dHlNcjZ2QjRhZFhWRWl3XzJFc0RCU0F5QUhaOEpLQ0NTdF90dUtsa001a0U3N3c5M1JDSF9yQVdGX01FbnpEYnlOSU41RG4zR3dlWEdXaGVvMnlaZnlDQjVSb2p2NVQtU1k?oc=5",
+   "title": "Otranto, \"Alba dei Popoli\" sulle note del premio oscar Nicola Piovani",
+   "day": "2027-01-01",
+   "slug": "a-otranto-la-musica-di-nicola-piovani-per-l-alba-dei-popoli"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ3J4SDJnUjc1ZWFEZXgzNUhwTjcyRzhmRW5sRDJDZkVzSjlyRGc2dlhNYkVlMGFJTUo1RC1YMTlETDUtTVZxSUc5eUhjal9ER19GaHhuRF9jRHRtQ3huWkhvZ1QzQ1JZMHA5ei1vcFZwNWthb0NOX0owVllYRVg3cC1LVGREbEIyTmlpZkoydHU3TmotMHFNSngyWk9oc0p5cGcxd0lrbTExaGM?oc=5",
+   "title": "Prima alba del 2027, Otranto e il faro più a est d’Italia: quando sorge il sole",
+   "day": "2027-01-01",
+   "slug": "capodanno-2027-a-otranto-aspettare-il-sole-al-faro-piu-orientale-d-ita"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVBPeEVVZTJxaXpLb2plM2RHYjl1ajJIRE8zREphN2NsdjF4MFVLSzdDem5fZ0tYZ0FRcktiQVFUREUxczVYMFFSNThBbEliRWdESVlobXJpOTdVenJaUHo2RENQaDk1bHJMS0h1SmxLWDFvSVZZV2FUZ0VrUFBPWjlGMXdDMVBUVXJPaTFZM01HVG9SVVRQNDZSdktGWXpGc21wZkxTS3VqSVB6VEF5NE13QkZyV1hMOVh5U3BUWlA?oc=5",
+   "title": "Lecce, “The Future Is a Sea”: evento conclusivo del festival “Il Cammino Celeste – Winter”",
+   "day": "2027-01-01",
+   "slug": "a-lecce-il-festival-il-cammino-celeste-winter-si-chiude-guardando-al-m"
   }
  ],
  "events": [
@@ -3654,17 +3662,6 @@
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaU9BeFZyYk1PR0hjNk9DRXdXSmVQcHFaQ2F3T2FrNFB5RC1kOUxZMUY4ZzltQmh5QmVINzJfM01FQUhERTB6cWxPU1YtMkxRWTFPSllIdnBwYkEyZmI2UUZKYmZUU3BJbFJGNGpxaUoyYjNQdlpzSE5LcjNHeF9kVGhmY3VndW83S1FPVi0tZEJPYVZCaEFwd1ZMNkhwZ1h5a2ZfMndqamw1ejlLRE5oRlVBTnJPc196X1AxUG1YX3hfU243VjVqZDZobWNCN3N6WVlISFppQkkxandJUFRNd3QzS1ZXaDA4enBWOEhMRFBkUlZtaHfSAfsBQVVfeXFMUC1UaW9MSkdLeDdTd21yZGowMF9fN0dVVnNQUENkbGRTb21LWWppX29yYXNmWHFaWXlaTlRidlVYNzl3UHFPa0I5NWk2SWR0Y1V2UVZhODJvOHo1ZVlDRXBCX3NBNFA5UFU5Q2JTYTF6Tkdtd0ZDc21JMjRPSS1seFdvaEhSM1RIaS1xdk5KVHFmc0NweEpBS3Rrb0FaLUlKdDlucEh2c0IzSTlObkdWQjBwUzBreGQzb3RZbGFjV0xQM1RaUjUxS2t6OTJZLWVmNnU1RVE3MEVpcmVtVnppekx5UGJCZHF1R2hlTVhqai13M3JUNXFwVEFxQjg?oc=5",
    "source": "notizie",
    "sourceName": "ANSA"
-  },
-  {
-   "title": "Notte dei Pupi a Gallipoli",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "town": "Gallipoli",
-   "place": "",
-   "sponda": "ionio",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX1E5VVozcmh2NnhVOURrV0FVUm1HT1duVFQ0cEZwdzdyTHJVeldFMWR6eDY1eFlfa3V1ZEs5WFBNa2RETjY4RW1pTXFjTG9XOHA1VGtEYkFJMWp0SWlQbVNPOWVzdEJIeVNQZTRrRWxuNzdoa1pGeWJsNTJuQ08yVGwxVUlOWmFMRURqZFNpNG4?oc=5",
-   "source": "notizie",
-   "sourceName": "LaTerradiPuglia.it"
   },
   {
    "title": "Capodanno in piazza Sant’Oronzo",
@@ -4196,6 +4193,16 @@
   "https://news.google.com/rss/articles/CBMickFVX3lxTFBzWXhQcjlvRGZ1cXk4RGxxYTFZVHYtZ0xwRUxyUkc1R2JDaElSTkNKV1NMTGRLSFJockt1RzJUeFVobElhbFdicmplTmppaEg1S2xJR2IxN2prMHZsNTRCbEVja0NXakg5RmxWc0szcXp3Zw?oc=5",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDEtRUtCbjQxd1Z5MWRzMjVLNlJNMWtMSW1VeE5abzB6MWhyT253eWxhYTZWRTZQaGNQYXVjTTloV3JsUmpHeDRTSTJzTndiclhJT25nNjRzQmE4akRlTzhsc1NJT1poOEVHemJNcU5FYmFBXzhTelkxYVQ0Q3c4REtuYm1xNVZ1SWZZOXI1TnZ0a1hsLVE0cW15Sm5OUVRETHZMelV5TTNfVHB6?oc=5",
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sT3pSUGJoMnp5aVViNGlQcHdJODA2OEJMY0w0aFVOUFhEQWE0NnJsb3VBSzdfYlZpSmF4LURBWGJoakNtUl93dUxVTmxQY3Vpb1FNTkxkbnRBSFBwUnVTbmtsNA?oc=5",
-  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMFA0d0JKaWtFYnV0aHZpaXhhb1pBNTFtNGxEcjRUTllxOXBKdFMyNHZ6b1dWRnVDZ1R3UUJ4eExzOHlyUVVVel9wRFE5NUJFUnlxUXpjZ1JxbE10MDNsLWlpTmhXX3JXajk4MFl2Zk5Tb2xNcmpBand3b3hoVjBYQXJqODZidVdWNktCd1k0WGpTbmdZQ3Y2RHdNVEpRSVhqazhCdTFZS1NYUlFlTm11UHh3THlyVllBc3Q4UmtiOWF0YU1qcllhYUw0eTBLZmx6dEs3ZVRabmo1Zw?oc=5"
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMFA0d0JKaWtFYnV0aHZpaXhhb1pBNTFtNGxEcjRUTllxOXBKdFMyNHZ6b1dWRnVDZ1R3UUJ4eExzOHlyUVVVel9wRFE5NUJFUnlxUXpjZ1JxbE10MDNsLWlpTmhXX3JXajk4MFl2Zk5Tb2xNcmpBand3b3hoVjBYQXJqODZidVdWNktCd1k0WGpTbmdZQ3Y2RHdNVEpRSVhqazhCdTFZS1NYUlFlTm11UHh3THlyVllBc3Q4UmtiOWF0YU1qcllhYUw0eTBLZmx6dEs3ZVRabmo1Zw?oc=5",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVBPeEVVZTJxaXpLb2plM2RHYjl1ajJIRE8zREphN2NsdjF4MFVLSzdDem5fZ0tYZ0FRcktiQVFUREUxczVYMFFSNThBbEliRWdESVlobXJpOTdVenJaUHo2RENQaDk1bHJMS0h1SmxLWDFvSVZZV2FUZ0VrUFBPWjlGMXdDMVBUVXJPaTFZM01HVG9SVVRQNDZSdktGWXpGc21wZkxTS3VqSVB6VEF5NE13QkZyV1hMOVh5U3BUWlA?oc=5",
+  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQUs4dDEtT1FXTXE4eV94VlQ1WkZqazVFcTlVNDNzaTZIc0xnTXR5aG1YYm5jNVZtVy1icHRldmNfREtMNzY4LW9LajFLZllESUFZcjlTQUlMbk93a0hpc0lxSHI3ZTI3R3RnWE51MlNzOEFtQm9ZME9QeS11c1doc3JONlZLLUNxcnRtN1Exc3hadXZfMEkydVJYOVI2N3JMQXhfYjFrVTNZaWJVYVh0ZFRDSXhmTlRsZXk3SjFqZVQ4eGVoTTNRMVlSTEdtaXBrS3RiZXRyRU9GVnlPdUQ2UnAxSmtZbTRRRXfSAegBQVVfeXFMTjlKd3BYa25ZMFM4MFdXY2p6bWg1eExtU1ZFNG9uSXI4VzBkY1E1anVvS2NPNG9LU2c4cmEzX3VpZUlNLU9WVE8tWFhvTXdmNmZST0ZnOHpoUXI0Zm9HZ0xVX2FIb25GamZtLWZLRXZIeVFMSnB5U3NqUXJtb0xQc0hSbkpuNTFZMkFSNjFDSjZRNXc2cThiN2s5YnllZnRyTE9FVDdLa0s3LUdmc1EzV2wtSUlpVXh5NW5HTXFfMS1XTUdTalhjcWJ4UUxHZG9qLWp2dmNpcU5aOXYxN0VQaE10RDM1OGVmNw?oc=5",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS3BGbEtIUE5ndThhSk9XemFuZU84NmktZ0tJSHVscWJqdkgyQ0NYd2t0TkRRUmRsU21yRzM0cFIwa3V1R2JWV20xSm02eXVqTmRKd0RaSDByb05qSzd3dGx2bkhOU29CV2VZVVJVanM3aVpjb25JcTRFSUNvRDY5czJRUWhfdkcxTkMxdXk0Zm1iUS1DenJxNEttZ2ozdTlGYUtuS2NLX3BuVEFzU1E2SWRubkthck94ckxtb1FURkIzMG80a3h3bg?oc=5",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ3J4SDJnUjc1ZWFEZXgzNUhwTjcyRzhmRW5sRDJDZkVzSjlyRGc2dlhNYkVlMGFJTUo1RC1YMTlETDUtTVZxSUc5eUhjal9ER19GaHhuRF9jRHRtQ3huWkhvZ1QzQ1JZMHA5ei1vcFZwNWthb0NOX0owVllYRVg3cC1LVGREbEIyTmlpZkoydHU3TmotMHFNSngyWk9oc0p5cGcxd0lrbTExaGM?oc=5",
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeDJVdndkalJlam5EazE3SUVEZm9OVkctQTctSjBFcThYNzFrUEZWdWE2cGlhT0dRb0RBTnZ1cHVXdHRTMlgtN1A2N1dtNU8yTW9JaEllOGoxSVBtNG9maHk0VHVmODN1TG1YNWV1MklLTVhtQ2g3bVg3QVdfME94VFpoaDg4VEJHUWlOc1U1S21MYXZTVFp2bUg3bk1WRVZqSXNXMzVXc0lITTRObGF4YTVNMDVBNmFLS2JZdUdwOVVIVGpa?oc=5",
+  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQkRSSkJaTjBBUlk3YU41c1pRWTRDUTA4bzI3SWhOWWFHSHpGa2pNUFVkVC03WFVvS3ZJbFBUT1g0VDNzbURHZmd1UzJ1eVlvUzZLSGk5aHVHZk9rSDVuMkxBaVhWdWpBQmZuUWwtMjl0TXh5eFhkUFBHeHpQcEVqZzJrU3puMjhvay1oRU9YM3F1MUxRR3E1Ym5KVHN6dWV2QVhjRW5NYmt4SmNrX1dYeEU0VTFDNkZTZWZhU0pjd0ZjbnVhSC0tVjdyVjIwZG9NTnR3OFpDNHdRa3Y3dWNjVXNrNjN0MGs?oc=5",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSnJ2WFM5QUx4a3ZyQXNQWEdrM3l0eERnc1BVaTdhc3JvcnFoV1lzT3pWdlJmem1ONVU3S3FDOC1waGx6aGVZRjE5eVRYWGJ2cGtwSHlNS3dIS3o2RVB2QlZyMktpQ0tDWGFndWYwbF81SWs3Y2dxZmV3WFJQcVVaVmYwNlJDSmpwa0Z6MnM0dS1SN29YZHp4NTI2MHBtVUhGaEVwNHlOVXNqcGNEbDdsVTZjUExzZDBkZnhNb0RQWQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01YWxZV1hPZTQzYVFlZHFkNjAyUEFORGNWREZGSXZ3NUFkbEh4SnRlam9oX2dmZmVPYjJ5MTc5SVIwMEtWSmZVSmZWZGJCT21rN0VTbGo5LUc0LVg3X0JpVmp3?oc=5",
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQThlZjkwdGZRSGdYTXFwekNuSWhwM0FKaTlTS0xBREZ3NHdmTExhc3ZqQnNfVUJyU2NqS2lpekxGa0toYnF3am1qMWVqX3VjSk1jazJkRWNrZFpTa1ZqRWZPUVRxcVJkTi12T195bklxb1BMbVFSZ2VkblJlSUVrUDhTWklGWFNGOGl5VVY3STB6bWMyb1FtQ2NsZUhhZU8yVE5lQ2Rfbl90Tm8ycUtfSWtIdUVVb1lGYkZwUTJFcTBsYWhpejBRQkRnVU1uRzBJVnc?oc=5",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYkxiN1B0QzJTVjZfa1pTYXBfUVlEcDV4bU1JYjdrVVBTcFhrV2xEYkt2bjNOUk41MEdzaW11N243bXM3MWMxLTBlWDhoSE1oYmdUbFExNUNvQmZiSk1OVVlXMzFhVnhGcWJUOElzZWN2ejFBYi1UVHBqbHBublFkdDBySQ?oc=5"
  ]
 }

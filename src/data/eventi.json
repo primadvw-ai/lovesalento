@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:21:25.451Z",
+ "updated": "2027-01-01T06:44:32.634Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -145,19 +145,6 @@
    "sourceName": "LeccePrima"
   },
   {
-   "id": "capodanno-in-piazza-con-tv-color-christmas-edition-2026-12-31",
-   "category": "altro",
-   "title": "Capodanno in Piazza con TV COLOR – Christmas Edition",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "town": "Nardò",
-   "place": "Piazza Salandra Nardò",
-   "sponda": "ionio",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340564.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
    "id": "capodanno-in-piazza-sant-oronzo-2026-12-31",
    "category": "cultura",
    "title": "Capodanno in piazza Sant’Oronzo",
@@ -169,45 +156,6 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZGFIOFloMjFmR25PQW1kRGE3elJCRTRVRVNJdXVWVEtaZXA1OFpkMm5EU2RpcVctcmdMeEpfQjZFTHBzWjlyaEpkWHNmQnEzMzlTNzNXN0Jmb2UzMzVaTE8zRUZXMmsyaTFKalpjTzRKZUhjWmdXQTMtVmhVcVBIbHJUNGpNTjkwVy1XSTh3VVoxUVp2c1p6OHJFVQ?oc=5",
    "source": "notizie",
    "sourceName": "Comune di Lecce"
-  },
-  {
-   "id": "concerto-di-fine-anno-dell-orchestra-sinfonica-di-lecce-e-del-salento-oles-2026-12-31",
-   "category": "cultura",
-   "title": "Concerto di fine anno dell’Orchestra Sinfonica di Lecce e del Salento – OLES",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "town": "Lecce",
-   "place": "Teatro Apollo",
-   "sponda": "lecce",
-   "url": "https://iltaccodibacco.it/puglia/eventi/341732.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "notte-dei-pupi-a-gallipoli-2026-12-31",
-   "category": "altro",
-   "title": "Notte dei Pupi a Gallipoli",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "town": "Gallipoli",
-   "place": "",
-   "sponda": "ionio",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX1E5VVozcmh2NnhVOURrV0FVUm1HT1duVFQ0cEZwdzdyTHJVeldFMWR6eDY1eFlfa3V1ZEs5WFBNa2RETjY4RW1pTXFjTG9XOHA1VGtEYkFJMWp0SWlQbVNPOWVzdEJIeVNQZTRrRWxuNzdoa1pGeWJsNTJuQ08yVGwxVUlOWmFMRURqZFNpNG4?oc=5",
-   "source": "notizie",
-   "sourceName": "LaTerradiPuglia.it"
-  },
-  {
-   "id": "san-silvestro-con-nicole-stella-valeria-caputo-lele-procida-e-simone-antonaci-2026-12-31",
-   "category": "altro",
-   "title": "San Silvestro con Nicole Stella, Valeria Caputo, Lele Procida e Simone Antonaci",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "town": "Porto Cesareo",
-   "place": "Dune Ritual Beach Porto Cesareo",
-   "sponda": "ionio",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340647.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
   },
   {
    "id": "capodanno-solidale-a-tuglie-con-l-ensemble-tito-schipa-2027-01-01",
@@ -232,6 +180,19 @@
    "place": "Dune Ritual Beach Porto Cesareo",
    "sponda": "ionio",
    "url": "https://iltaccodibacco.it/puglia/eventi/340648.html",
+   "source": "taccodibacco-le",
+   "sourceName": "Il Tacco di Bacco"
+  },
+  {
+   "id": "il-nuovo-anno-al-sixteen-aperifood-doppio-appuntamento-musicale-con-kosmiko-e-pa-2027-01-01",
+   "category": "sagra",
+   "title": "Il Nuovo Anno al Sixteen Aperifood: Doppio Appuntamento Musicale con Kosmiko e Paoma",
+   "start": "2027-01-01",
+   "end": "2027-01-02",
+   "town": "Porto Cesareo",
+   "place": "via silvio pellico 2 Porto Cesareo",
+   "sponda": "ionio",
+   "url": "https://iltaccodibacco.it/puglia/eventi/342312.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
   },

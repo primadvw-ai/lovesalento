@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:38:20.676Z",
+ "updated": "2027-01-02T05:59:57.061Z",
  "events": [
   {
    "id": "la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-2026-07-17",
@@ -132,58 +132,6 @@
    "sourceName": "Il Tacco di Bacco"
   },
   {
-   "id": "alba-dei-popoli-a-otranto-2026-12-29",
-   "category": "altro",
-   "title": "Alba dei Popoli a Otranto",
-   "start": "2026-12-29",
-   "end": "2027-01-01",
-   "town": "Otranto",
-   "place": "Otranto",
-   "sponda": "adriatico",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmZ4SjFCX3Jya2JMWWhycHdxS0pKLU9CMmlQdUhQQlFyVTdIZUhMcFhQekl6MU44N2Jaa0Vmd3ZDS1YtUGNrN2pvMUlqWWRFVEtzU0d3MmxBLW83VjBHSDNiekZzVjFiT2RRR3J2OHR5SVJBbFd4NmN2UmxXNDFIb3NUY2dHUQ?oc=5",
-   "source": "notizie",
-   "sourceName": "LeccePrima"
-  },
-  {
-   "id": "capodanno-in-piazza-sant-oronzo-2026-12-31",
-   "category": "cultura",
-   "title": "Capodanno in piazza Sant’Oronzo",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "town": "Lecce",
-   "place": "Piazza Sant’Oronzo",
-   "sponda": "lecce",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZGFIOFloMjFmR25PQW1kRGE3elJCRTRVRVNJdXVWVEtaZXA1OFpkMm5EU2RpcVctcmdMeEpfQjZFTHBzWjlyaEpkWHNmQnEzMzlTNzNXN0Jmb2UzMzVaTE8zRUZXMmsyaTFKalpjTzRKZUhjWmdXQTMtVmhVcVBIbHJUNGpNTjkwVy1XSTh3VVoxUVp2c1p6OHJFVQ?oc=5",
-   "source": "notizie",
-   "sourceName": "Comune di Lecce"
-  },
-  {
-   "id": "capodanno-solidale-a-tuglie-con-l-ensemble-tito-schipa-2027-01-01",
-   "category": "altro",
-   "title": "Capodanno solidale a Tuglie con l’Ensemble Tito Schipa",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Tuglie",
-   "place": "teatro comunale, corso Cesare vergine Tuglie",
-   "sponda": null,
-   "url": "https://iltaccodibacco.it/puglia/eventi/342248.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "eclypse-live-show-2027-01-01",
-   "category": "altro",
-   "title": "Eclypse live show",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Porto Cesareo",
-   "place": "Dune Ritual Beach Porto Cesareo",
-   "sponda": "ionio",
-   "url": "https://iltaccodibacco.it/puglia/eventi/340648.html",
-   "source": "taccodibacco-le",
-   "sourceName": "Il Tacco di Bacco"
-  },
-  {
    "id": "il-nuovo-anno-al-sixteen-aperifood-doppio-appuntamento-musicale-con-kosmiko-e-pa-2027-01-01",
    "category": "sagra",
    "title": "Il Nuovo Anno al Sixteen Aperifood: Doppio Appuntamento Musicale con Kosmiko e Paoma",
@@ -195,32 +143,6 @@
    "url": "https://iltaccodibacco.it/puglia/eventi/342312.html",
    "source": "taccodibacco-le",
    "sourceName": "Il Tacco di Bacco"
-  },
-  {
-   "id": "la-prima-alba-d-italia-2027-sulle-note-di-piovani-2027-01-01",
-   "category": "altro",
-   "title": "La prima alba d'Italia 2027 sulle note di Piovani",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Otranto",
-   "place": "Davanti al mare di Otranto, all'alba",
-   "sponda": "adriatico",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaU9BeFZyYk1PR0hjNk9DRXdXSmVQcHFaQ2F3T2FrNFB5RC1kOUxZMUY4ZzltQmh5QmVINzJfM01FQUhERTB6cWxPU1YtMkxRWTFPSllIdnBwYkEyZmI2UUZKYmZUU3BJbFJGNGpxaUoyYjNQdlpzSE5LcjNHeF9kVGhmY3VndW83S1FPVi0tZEJPYVZCaEFwd1ZMNkhwZ1h5a2ZfMndqamw1ejlLRE5oRlVBTnJPc196X1AxUG1YX3hfU243VjVqZDZobWNCN3N6WVlISFppQkkxandJUFRNd3QzS1ZXaDA4enBWOEhMRFBkUlZtaHfSAfsBQVVfeXFMUC1UaW9MSkdLeDdTd21yZGowMF9fN0dVVnNQUENkbGRTb21LWWppX29yYXNmWHFaWXlaTlRidlVYNzl3UHFPa0I5NWk2SWR0Y1V2UVZhODJvOHo1ZVlDRXBCX3NBNFA5UFU5Q2JTYTF6Tkdtd0ZDc21JMjRPSS1seFdvaEhSM1RIaS1xdk5KVHFmc0NweEpBS3Rrb0FaLUlKdDlucEh2c0IzSTlObkdWQjBwUzBreGQzb3RZbGFjV0xQM1RaUjUxS2t6OTJZLWVmNnU1RVE3MEVpcmVtVnppekx5UGJCZHF1R2hlTVhqai13M3JUNXFwVEFxQjg?oc=5",
-   "source": "notizie",
-   "sourceName": "ANSA"
-  },
-  {
-   "id": "piovani-alla-prima-alba-del-nuovo-anno-2027-01-01",
-   "category": "altro",
-   "title": "Piovani alla prima alba del nuovo anno",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Otranto",
-   "place": "Otranto, al sorgere del sole",
-   "sponda": "adriatico",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmZ4SjFCX3Jya2JMWWhycHdxS0pKLU9CMmlQdUhQQlFyVTdIZUhMcFhQekl6MU44N2Jaa0Vmd3ZDS1YtUGNrN2pvMUlqWWRFVEtzU0d3MmxBLW83VjBHSDNiekZzVjFiT2RRR3J2OHR5SVJBbFd4NmN2UmxXNDFIb3NUY2dHUQ?oc=5",
-   "source": "notizie",
-   "sourceName": "LeccePrima"
   },
   {
    "id": "presepe-vivente-di-kalos-xiii-edizione-2027-01-01",
